@@ -6,7 +6,7 @@ Last updated: 7 Dec 2026
 ## Build parts
 
 - [x] Part 1: repo, README, wish form prototype, GitHub Pages
-- [ ] Part 2: Supabase, wishes really save
+- [x] Part 2: Supabase, wishes really save
 - [ ] Part 3: Python pipeline (filter, cluster, score)
 - [ ] Part 4: Opportunity Board, launch kits, Arabic
 - [ ] Part 5: real visitors, reserve-interest test, proof collection
