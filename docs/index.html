@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dhafra Asks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <p class="kicker">Al Dhafra · الظفرة</p>
+    <h1>Dhafra Asks</h1>
+    <p class="lead">Visiting Al Dhafra? Tell us what you wish you could do, buy or see here and could not find. The best wishes go to young people and families in Al Dhafra who can make them real.</p>
+  </header>
+
+  <main>
+    <form id="wish-form" class="card">
+      <label class="big" for="wish">I wish I could…</label>
+      <textarea id="wish" name="wish" maxlength="280" required
+        placeholder="…have breakfast on a date farm at sunrise"></textarea>
+      <div class="counter"><span id="count">0</span>/280</div>
+
+      <label for="place">Where in Al Dhafra?</label>
+      <select id="place" name="place" required>
+        <option value="">Choose a place</option>
+        <option>Liwa Village / Tal Moreeb</option>
+        <option>Liwa Oasis villages</option>
+        <option>Madinat Zayed</option>
+        <option>Ghayathi</option>
+        <option>Ruwais</option>
+        <option>Sir Bani Yas Island</option>
+        <option>Al Mughaira coast</option>
+        <option>On the road to Liwa</option>
+        <option>Anywhere in Al Dhafra</option>
+      </select>
+
+      <fieldset>
+        <legend>When would you want it?</legend>
+        <div class="chips">
+          <input type="radio" name="time" id="t1" value="morning" required><label for="t1">🌅 Morning</label>
+          <input type="radio" name="time" id="t2" value="afternoon"><label for="t2">☀️ Afternoon</label>
+          <input type="radio" name="time" id="t3" value="evening"><label for="t3">🌇 Evening</label>
+          <input type="radio" name="time" id="t4" value="night"><label for="t4">🌙 Night</label>
+        </div>
+      </fieldset>
+
+      <div class="row">
+        <div>
+          <label for="group">Group size</label>
+          <select id="group" name="group" required>
+            <option value="">Choose</option>
+            <option>1</option><option>2</option><option>3 to 5</option><option>6 or more</option>
+          </select>
+        </div>
+        <div>
+          <label for="pay">I would pay (per person)</label>
+          <select id="pay" name="pay" required>
+            <option value="">Choose</option>
+            <option>Free only</option>
+            <option>Under AED 50</option>
+            <option>AED 50 to 150</option>
+            <option>AED 150 to 400</option>
+            <option>More than AED 400</option>
+          </select>
+        </div>
+      </div>
+
+      <p class="privacy">Please do not write your name, phone number or other personal details. Wishes are anonymous and only shared in summary.</p>
+      <button type="submit">Send my wish</button>
+    </form>
+
+    <section id="thanks" class="card" hidden>
+      <h2>Thank you! 🌴</h2>
+      <p>Your wish is on its way to the Opportunity Board. Know someone visiting Al Dhafra? Send them this page.</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
