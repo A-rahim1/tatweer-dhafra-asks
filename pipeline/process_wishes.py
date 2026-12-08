@@ -46,7 +46,7 @@ def main():
             fields["status"] = "approved" if fields["flag"] == "ok" else "rejected"
             fields["processed_at"] = now()
             print(f"  {item['text'][:45]!r} -> {fields['category']} / "
-                  f"{fields['business_type']} / {fields['flag']}")
+                  f"{', '.join(fields['tags'])} / {fields['flag']}")
             save(item["id"], fields)
     print("Done.")
 
