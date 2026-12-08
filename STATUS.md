@@ -22,8 +22,11 @@ Last updated: 7 Dec 2026
 
 | Measure | Count |
 |---|---|
-| Real wishes collected | 0 |
-| Real people who tested | 0 |
+| Real wishes collected | 9 |
+| Real people who tested | 3 |
 | Reserve-interest taps | 0 |
 | Local Al Dhafra entities in contact | 0 |
+
+## Log
+- 08/12/2026 Form updated from early users feedback: clearer prices, group price, anytime, send another
 

@@ -28,8 +28,12 @@ QUALITY_MODELS = [
 RETRY_CODES = {429, 500, 503}
 
 
-def ask_gemini(prompt, models=BULK_MODELS, tries_per_model=2, timeout=25):
+def ask_gemini(prompt, models=BULK_MODELS, tries_per_model=2, timeout=25, json_mode=False):
     """Return (text, model_used). Retries busy models, then falls back to the next."""
+    payload = {"contents": [{"parts": [{"text": prompt}]}]}
+    if json_mode:
+        payload["generationConfig"] = {"responseMimeType": "application/json", "temperature": 0.2}
+
     last_problem = "no attempt made"
     for model in models:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
@@ -38,11 +42,10 @@ def ask_gemini(prompt, models=BULK_MODELS, tries_per_model=2, timeout=25):
                 resp = requests.post(
                     url,
                     headers={"x-goog-api-key": KEY, "Content-Type": "application/json"},
-                    json={"contents": [{"parts": [{"text": prompt}]}]},
+                    json=payload,
                     timeout=timeout,
                 )
             except requests.exceptions.RequestException as err:
-                # Timeout or connection problem: treat like "busy"
                 last_problem = f"{model}: {type(err).__name__}"
                 print(f"  {last_problem}, retrying...")
                 time.sleep(2 * (attempt + 1))
@@ -51,14 +54,14 @@ def ask_gemini(prompt, models=BULK_MODELS, tries_per_model=2, timeout=25):
             if resp.status_code == 200:
                 parts = resp.json()["candidates"][0]["content"]["parts"]
                 return "".join(p.get("text", "") for p in parts), model
-            if resp.status_code == 404:
-                last_problem = f"{model}: model name not found"
+            if resp.status_code in (400, 404):
+                last_problem = f"{model}: HTTP {resp.status_code} {resp.text[:150]}"
                 print(f"  {last_problem}")
-                break  # try the next model
+                break  # this model cannot handle the request, try the next one
             if resp.status_code in RETRY_CODES:
                 last_problem = f"{model}: HTTP {resp.status_code}"
                 print(f"  {last_problem}, retrying...")
                 time.sleep(2 * (2 ** attempt))
                 continue
-            resp.raise_for_status()  # other errors (bad key, etc.): stop and show them
+            resp.raise_for_status()  # other errors (for example 403): stop and show them
     raise RuntimeError(f"All models failed. Last problem: {last_problem}")
