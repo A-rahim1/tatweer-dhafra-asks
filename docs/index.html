@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dhafra Asks</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
   <header class="hero">
@@ -17,9 +17,9 @@
     <form id="wish-form" class="card">
       <label class="big" for="wish">I wish I could…</label>
       <p class="hint">One wish per submission. Have more? You can send another right after this one.</p>
-      <textarea id="wish" name="wish" maxlength="280" required
+      <textarea id="wish" name="wish" minlength="5" maxlength="280" required
         placeholder="…have breakfast on a date farm at sunrise"></textarea>
-      <div class="counter"><span id="count">0</span>/280</div>
+      <div class="counter"><span id="count">0</span>/280 (at least 5 characters)</div>
 
       <label for="place">Where in Al Dhafra?</label>
       <select id="place" name="place" required>
@@ -49,7 +49,7 @@
       <label for="group">Group size</label>
       <select id="group" name="group" required>
         <option value="">Choose</option>
-        <option>1</option><option>2</option><option>3 to 5</option><option>6 or more</option>
+        <option>Solo</option><option>2</option><option>3 to 5</option><option>6 or more</option>
       </select>
 
       <fieldset>
@@ -80,6 +80,7 @@
             </select>
           </div>
         </div>
+        <p id="pay-group-note" class="hint" hidden>A group price is not needed when you are solo. Please choose a price per person.</p>
       </fieldset>
 
       <p class="privacy">Please do not write your name, phone number or other personal details. Wishes are anonymous and only shared in summary.</p>
@@ -94,8 +95,9 @@
       <p>Your wish is on its way to the Opportunity Board. Know someone visiting Al Dhafra? Send them this page.</p>
       <button type="button" id="another">Send another wish</button>
     </section>
+
   </main>
 
-  <script src="app.js"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>

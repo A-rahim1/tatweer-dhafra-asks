@@ -10,13 +10,33 @@ const thanksCount = document.getElementById("thanks-count");
 const errorBox = document.getElementById("error");
 const anotherBtn = document.getElementById("another");
 const submitBtn = form.querySelector("button[type=submit]");
+const groupSelect = document.getElementById("group");
+const payGroupSelect = document.getElementById("pay_group");
+const payGroupNote = document.getElementById("pay-group-note");
 
 let sentCount = 0;
+
+// Some phone and in-app browsers block localStorage, so never let it crash the page
+function getLastSent() {
+  try { return Number(localStorage.getItem("lastWish") || 0); } catch { return 0; }
+}
+function setLastSent() {
+  try { localStorage.setItem("lastWish", String(Date.now())); } catch { /* ignore */ }
+}
 
 function showError(message) {
   errorBox.textContent = message;
   errorBox.hidden = false;
 }
+
+// Solo visitors do not need a group price
+function syncGroupPrice() {
+  const solo = groupSelect.value === "Solo";
+  if (solo) payGroupSelect.value = "";
+  payGroupSelect.disabled = solo;
+  payGroupNote.hidden = !solo;
+}
+groupSelect.addEventListener("change", syncGroupPrice);
 
 wish.addEventListener("input", () => {
   count.textContent = wish.value.length;
@@ -30,26 +50,34 @@ form.addEventListener("submit", async (event) => {
   if (form.website.value) { form.hidden = true; thanks.hidden = false; return; }
 
   // Spam guard 2: short cooldown per browser
-  const last = Number(localStorage.getItem("lastWish") || 0);
-  if (Date.now() - last < COOLDOWN_MS) {
+  if (Date.now() - getLastSent() < COOLDOWN_MS) {
     showError("Please wait a few seconds before sending another wish.");
+    return;
+  }
+
+  if (wish.value.trim().length < 5) {
+    showError("Please write at least 5 characters for your wish.");
+    wish.focus();
     return;
   }
 
   // At least one price must be chosen
   if (!form.pay.value && !form.pay_group.value) {
-    showError("Please choose a price per person, for the whole group, or both.");
+    showError(groupSelect.value === "Solo"
+      ? "Please choose a price per person."
+      : "Please choose a price per person, for the whole group, or both.");
     form.pay.focus();
     return;
   }
 
+  const solo = groupSelect.value === "Solo";
   const data = {
     wish: wish.value.trim(),
     place: form.place.value,
     time_of_day: form.time.value,
     group_size: form.group.value,
     pay_band: form.pay.value || null,
-    pay_group_band: form.pay_group.value || null,
+    pay_group_band: solo ? null : (form.pay_group.value || null),
   };
 
   submitBtn.disabled = true;
@@ -65,16 +93,19 @@ form.addEventListener("submit", async (event) => {
       body: JSON.stringify(data),
     });
     if (!res.ok) throw new Error(`Server said ${res.status}`);
-    localStorage.setItem("lastWish", String(Date.now()));
+    setLastSent();
     sentCount += 1;
     thanksCount.textContent = sentCount === 1
       ? "You have sent 1 wish."
       : `You have sent ${sentCount} wishes. Thank you!`;
     form.hidden = true;
     thanks.hidden = false;
+    thanks.scrollIntoView({ behavior: "smooth", block: "start" });
   } catch (err) {
     console.error(err);
-    showError("Sorry, your wish did not send. Please try again.");
+    showError(String(err.message).includes("400")
+      ? "Your wish could not be saved. Please check it is between 5 and 280 characters and that all choices are filled in."
+      : "Sorry, your wish did not send. Please try again.");
   } finally {
     submitBtn.disabled = false;
     submitBtn.textContent = "Send my wish";
@@ -85,9 +116,10 @@ anotherBtn.addEventListener("click", () => {
   const keepGroup = form.group.value; // same group, so keep it
   form.reset();
   form.group.value = keepGroup;
+  syncGroupPrice();                    // reset() does not trigger the change event
   count.textContent = "0";
   errorBox.hidden = true;
   thanks.hidden = true;
   form.hidden = false;
-  wish.focus();
+  form.scrollIntoView({ behavior: "smooth", block: "start" });
 });
