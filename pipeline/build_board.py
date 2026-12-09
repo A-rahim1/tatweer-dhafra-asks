@@ -1,4 +1,6 @@
+import hashlib
 import json
+import sys
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
@@ -58,12 +60,27 @@ def assign_themes(wishes):
     return by_n, assignment
 
 
+def fingerprint(wishes):
+    keys = [(w["id"], w["wish_clean"], w.get("tags"), w["place"], w["time_of_day"],
+             w["group_size"], w.get("pay_band"), w.get("pay_group_band")) for w in wishes]
+    return hashlib.sha256(json.dumps(keys, default=str).encode()).hexdigest()[:16]
+
+
 def main():
     wishes = [w for w in fetch_approved() if w.get("wish_clean")]
     print(f"{len(wishes)} approved wishes")
     if not wishes:
         print("Nothing to publish yet.")
         return
+
+    fp = fingerprint(wishes)
+    if OUT.exists() and "--force" not in sys.argv:
+        try:
+            if json.loads(OUT.read_text(encoding="utf-8")).get("source_hash") == fp:
+                print("No change since the last build, skipping.")
+                return
+        except ValueError:
+            pass
 
     by_n, theme_of = assign_themes(wishes)
 
@@ -99,6 +116,7 @@ def main():
 
     board = {
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "source_hash": fp,
         "note": "Early data from a small group of visitors. Indicative, not representative.",
         "total": len(rows),
         "by_category": top(rows, "category", 20),

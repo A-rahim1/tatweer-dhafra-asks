@@ -1,3 +1,4 @@
+import os
 import sys
 from datetime import datetime, timezone
 from db import fetch_new_wishes, update_wish
@@ -6,6 +7,7 @@ from classify import classify_batch
 
 BATCH = 15
 DRY = "--dry" in sys.argv  # dry run: show results, save nothing
+CI = bool(os.environ.get("CI"))  # GitHub Actions sets this=
 
 
 def now():
@@ -26,7 +28,8 @@ def main():
     for w in wishes:
         text = scrub(w["wish"])
         if is_junk(text):
-            print(f"  junk -> rejected: {text[:40]!r}")
+            if not CI:
+                print(f"  junk -> rejected: {text[:40]!r}")
             save(w["id"], {"status": "rejected", "flag": "spam", "processed_at": now()})
             continue
         ready.append({"id": w["id"], "text": text, "place": w["place"], "time_of_day": w["time_of_day"]})
@@ -45,8 +48,9 @@ def main():
             fields["wish_clean"] = scrub(fields["wish_clean"])
             fields["status"] = "approved" if fields["flag"] == "ok" else "rejected"
             fields["processed_at"] = now()
-            print(f"  {item['text'][:45]!r} -> {fields['category']} / "
-                  f"{', '.join(fields['tags'])} / {fields['flag']}")
+            if not CI:
+                print(f"  {item['text'][:45]!r} -> {fields['category']} / "
+                      f"{', '.join(fields['tags'])} / {fields['flag']}")
             save(item["id"], fields)
     print("Done.")
 
