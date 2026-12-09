@@ -123,3 +123,10 @@ anotherBtn.addEventListener("click", () => {
   form.hidden = false;
   form.scrollIntoView({ behavior: "smooth", block: "start" });
 });
+
+document.querySelectorAll('input[name="time"]').forEach((radio) => {
+  radio.addEventListener("change", () => { document.body.dataset.time = radio.value; });
+});
+form.addEventListener("reset", () => {
+  setTimeout(() => { document.body.dataset.time = "anytime"; });
+});

@@ -4,14 +4,24 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>What visitors want | Dhafra Asks</title>
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
-<body>
+<body data-time="anytime">
   <header class="hero small">
-    <p class="kicker">Al Dhafra · الظفرة</p>
-    <h1>What visitors want</h1>
-    <p class="lead">Pick what your business does and see what visitors are asking for, by place, time of day, group size and price.</p>
-    <p><a class="navlink" href="./">← Send a wish</a></p>
+    <span class="sun"></span>
+    <div class="hero-in">
+      <h1>What visitors want</h1>
+      <p class="ar" lang="ar">ماذا يريد الزوار</p>
+      <p class="lead">Pick what your business does and see what visitors are asking for, by place, time of day, group size and price.</p>
+      <a class="navlink" href="./">← Send a wish</a>
+    </div>
+    <svg class="dunes" viewBox="0 0 1200 100" preserveAspectRatio="none" aria-hidden="true">
+      <path class="far" d="M0 60 C200 20 380 80 600 45 C820 10 1000 70 1200 40 L1200 100 L0 100Z"/>
+      <path class="near" d="M0 82 C240 50 420 90 680 68 C900 48 1060 88 1200 72 L1200 100 L0 100Z"/>
+    </svg>
   </header>
 
   <main class="wide">
@@ -24,14 +34,10 @@
     <section class="card">
       <h2>2. Narrow it down (optional)</h2>
       <div class="filters">
-        <div><label for="f-place">Place</label>
-          <select id="f-place"><option value="">All places</option></select></div>
-        <div><label for="f-time">Time of day</label>
-          <select id="f-time"><option value="">Any time</option></select></div>
-        <div><label for="f-group">Group size</label>
-          <select id="f-group"><option value="">Any size</option></select></div>
-        <div><label for="f-price">Price per person</label>
-          <select id="f-price"><option value="">Any price</option></select></div>
+        <div><label for="f-place">Place</label><select id="f-place"><option value="">All places</option></select></div>
+        <div><label for="f-time">Time of day</label><select id="f-time"><option value="">Any time</option></select></div>
+        <div><label for="f-group">Group size</label><select id="f-group"><option value="">Any size</option></select></div>
+        <div><label for="f-price">Price per person</label><select id="f-price"><option value="">Any price</option></select></div>
       </div>
     </section>
 
@@ -45,6 +51,6 @@
     </section>
   </main>
 
-  <script src="board.js?v=1"></script>
+  <script src="board.js?v=2"></script>
 </body>
 </html>

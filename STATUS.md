@@ -62,3 +62,4 @@ Dhafra Asks (Track 2). Solo builder. Build phase.
 - 7 Dec: chose the Dhafra Asks concept, created the repo, wish form live
 - 8 Dec: form updated from first-user feedback (clearer prices, group price, anytime, send another, solo)
 - 9 Dec: pipeline reads wishes, scrubs personal data and tags them
+- 10 Dec: Website UI redesigned to create Al Dhafra vibe.

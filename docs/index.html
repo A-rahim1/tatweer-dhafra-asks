@@ -4,13 +4,24 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dhafra Asks</title>
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
-<body>
+<body data-time="anytime">
   <header class="hero">
-    <p class="kicker">Al Dhafra · الظفرة</p>
-    <h1>Dhafra Asks</h1>
-    <p class="lead">Visiting Al Dhafra? Tell us what you wish you could do, buy or see here and could not find. The best wishes go to young people and families in Al Dhafra who can make them real.</p>
+    <span class="sun"></span>
+    <div class="hero-in">
+      <h1>Dhafra Asks</h1>
+      <p class="ar" lang="ar">الظفرة تسأل</p>
+      <p class="lead">Visiting Al Dhafra? Tell us what you wish you could do, buy or see here and could not find. The best wishes go to young people and families in Al Dhafra who can make them real.</p>
+      <a class="navlink" href="board.html">See what visitors want →</a>
+    </div>
+    <svg class="dunes" viewBox="0 0 1200 100" preserveAspectRatio="none" aria-hidden="true">
+      <path class="far" d="M0 60 C200 20 380 80 600 45 C820 10 1000 70 1200 40 L1200 100 L0 100Z"/>
+      <path class="near" d="M0 82 C240 50 420 90 680 68 C900 48 1060 88 1200 72 L1200 100 L0 100Z"/>
+    </svg>
   </header>
 
   <main>
@@ -38,11 +49,11 @@
       <fieldset>
         <legend>When would you want it?</legend>
         <div class="chips">
-          <input type="radio" name="time" id="t1" value="morning" required><label for="t1">🌅 Morning</label>
-          <input type="radio" name="time" id="t2" value="afternoon"><label for="t2">☀️ Afternoon</label>
-          <input type="radio" name="time" id="t3" value="evening"><label for="t3">🌇 Evening</label>
-          <input type="radio" name="time" id="t4" value="night"><label for="t4">🌙 Night</label>
-          <input type="radio" name="time" id="t5" value="anytime"><label for="t5">🕒 Anytime</label>
+          <input type="radio" name="time" id="t1" value="morning" required><label for="t1">Morning</label>
+          <input type="radio" name="time" id="t2" value="afternoon"><label for="t2">Afternoon</label>
+          <input type="radio" name="time" id="t3" value="evening"><label for="t3">Evening</label>
+          <input type="radio" name="time" id="t4" value="night"><label for="t4">Night</label>
+          <input type="radio" name="time" id="t5" value="anytime"><label for="t5">Anytime</label>
         </div>
       </fieldset>
 
@@ -58,24 +69,16 @@
           <div>
             <label for="pay">Per person</label>
             <select id="pay" name="pay">
-              <option value="">Skip</option>
-              <option>Free only</option>
-              <option>Under AED 50</option>
-              <option>AED 50 to 150</option>
-              <option>AED 150 to 300</option>
-              <option>AED 300 to 500</option>
+              <option value="">Skip</option><option>Free only</option><option>Under AED 50</option>
+              <option>AED 50 to 150</option><option>AED 150 to 300</option><option>AED 300 to 500</option>
               <option>More than AED 500</option>
             </select>
           </div>
           <div>
             <label for="pay_group">For the whole group</label>
             <select id="pay_group" name="pay_group">
-              <option value="">Skip</option>
-              <option>Free only</option>
-              <option>Under AED 200</option>
-              <option>AED 200 to 500</option>
-              <option>AED 500 to 1,000</option>
-              <option>AED 1,000 to 2,000</option>
+              <option value="">Skip</option><option>Free only</option><option>Under AED 200</option>
+              <option>AED 200 to 500</option><option>AED 500 to 1,000</option><option>AED 1,000 to 2,000</option>
               <option>More than AED 2,000</option>
             </select>
           </div>
@@ -90,14 +93,13 @@
     </form>
 
     <section id="thanks" class="card" hidden>
-      <h2>Thank you! 🌴</h2>
+      <h2>Thank you</h2>
       <p id="thanks-count"></p>
       <p>Your wish is on its way to the Opportunity Board. Know someone visiting Al Dhafra? Send them this page.</p>
       <button type="button" id="another">Send another wish</button>
     </section>
-
   </main>
 
-  <script src="app.js?v=5"></script>
+  <script src="app.js?v=7"></script>
 </body>
 </html>
