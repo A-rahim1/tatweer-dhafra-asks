@@ -28,3 +28,14 @@ def update_wish(wish_id, fields):
         timeout=30,
     )
     r.raise_for_status()
+
+
+def fetch_approved(limit=2000):
+    r = requests.get(
+        f"{URL}/rest/v1/wishes",
+        headers=HEADERS,
+        params={"select": "*", "status": "eq.approved", "order": "created_at.asc", "limit": limit},
+        timeout=30,
+    )
+    r.raise_for_status()
+    return r.json()

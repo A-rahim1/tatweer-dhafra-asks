@@ -33,3 +33,24 @@ legend { padding:0; }
 .opt { font-weight: 400; font-size: .85rem; opacity: .7; margin-inline-start: .4rem; }
 
 select:disabled { opacity: .5; cursor: not-allowed; }
+
+
+.hero.small { padding: 1.8rem 1.25rem 3rem; }
+.navlink { color: #fff; font-weight: 600; }
+main.wide { max-width: 52rem; }
+.card + .card { margin-top: 1rem; }
+h2 { margin: .2rem 0 .6rem; color: var(--palm); }
+h3 { margin: 1.2rem 0 .3rem; }
+.tag-picker { display: flex; flex-wrap: wrap; gap: .5rem; }
+.tag-opt { display: inline-flex; align-items: center; gap: .4rem; margin: 0; padding: .4rem .8rem;
+  border: 2px solid #e5d6b8; border-radius: 999px; font-weight: 500; cursor: pointer; }
+.tag-opt:has(input:checked) { background: var(--palm); color: #fff; border-color: var(--palm); }
+.filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 1rem; }
+.wish-card { border: 2px solid #efe3c8; border-radius: 12px; padding: .9rem 1rem; margin-top: .7rem; }
+.wish-card p { margin: 0 0 .4rem; font-weight: 600; }
+.meta { font-size: .85rem; opacity: .75; }
+.chip { display: inline-block; margin: .3rem .3rem 0 0; padding: .15rem .6rem; border-radius: 999px;
+  background: #efe3c8; font-size: .8rem; }
+.theme-row { display: flex; justify-content: space-between; gap: 1rem; padding: .5rem 0;
+  border-bottom: 1px solid #efe3c8; }
+.badge { font-size: .8rem; opacity: .75; white-space: nowrap; }

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What visitors want | Dhafra Asks</title>
+  <link rel="stylesheet" href="style.css?v=6">
+</head>
+<body>
+  <header class="hero small">
+    <p class="kicker">Al Dhafra · الظفرة</p>
+    <h1>What visitors want</h1>
+    <p class="lead">Pick what your business does and see what visitors are asking for, by place, time of day, group size and price.</p>
+    <p><a class="navlink" href="./">← Send a wish</a></p>
+  </header>
+
+  <main class="wide">
+    <section class="card">
+      <h2>1. What does your business do?</h2>
+      <p class="hint">Pick one or more. Leave all unticked to see every wish.</p>
+      <div id="tag-picker" class="tag-picker"></div>
+    </section>
+
+    <section class="card">
+      <h2>2. Narrow it down (optional)</h2>
+      <div class="filters">
+        <div><label for="f-place">Place</label>
+          <select id="f-place"><option value="">All places</option></select></div>
+        <div><label for="f-time">Time of day</label>
+          <select id="f-time"><option value="">Any time</option></select></div>
+        <div><label for="f-group">Group size</label>
+          <select id="f-group"><option value="">Any size</option></select></div>
+        <div><label for="f-price">Price per person</label>
+          <select id="f-price"><option value="">Any price</option></select></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 id="summary">Loading…</h2>
+      <p class="hint" id="note"></p>
+      <h3>Themes</h3>
+      <div id="themes"></div>
+      <h3>Individual wishes</h3>
+      <div id="results"></div>
+    </section>
+  </main>
+
+  <script src="board.js?v=1"></script>
+</body>
+</html>

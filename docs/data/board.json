@@ -1,0 +1,354 @@
+{
+  "generated_at": "2026-12-09T14:38:59+00:00",
+  "note": "Early data from a small group of visitors. Indicative, not representative.",
+  "total": 11,
+  "by_category": {
+    "stay_and_camping": 4,
+    "food_and_farm": 3,
+    "culture_and_heritage": 3,
+    "transport_and_access": 1
+  },
+  "by_tag": {
+    "camping_and_camps": 4,
+    "farm_visits": 2,
+    "local_products": 2,
+    "heritage_and_storytelling": 2,
+    "desert_activities": 2,
+    "accommodation": 2,
+    "equipment_rental": 2,
+    "cafe_and_coffee": 1,
+    "tour_guide": 1,
+    "transport_and_driver": 1,
+    "photography_and_media": 1,
+    "visitor_information": 1,
+    "restaurant_and_catering": 1,
+    "kids_and_family": 1
+  },
+  "tag_labels": {
+    "farm_visits": "Farm visits and agritourism",
+    "home_food_and_bnb": "Home cooking and B&B food",
+    "cultural_food": "Emirati and cultural food",
+    "cafe_and_coffee": "Cafe and coffee",
+    "restaurant_and_catering": "Restaurant and catering",
+    "local_products": "Local products (dates, honey, farm goods)",
+    "tour_guide": "Tour guide",
+    "desert_activities": "Desert activities and safaris",
+    "camping_and_camps": "Camping and desert camps",
+    "accommodation": "Accommodation (hotel, guesthouse, B&B)",
+    "equipment_rental": "Equipment rental",
+    "transport_and_driver": "Transport and drivers",
+    "photography_and_media": "Photography and media",
+    "crafts_and_souvenirs": "Crafts and souvenirs",
+    "heritage_and_storytelling": "Heritage and storytelling",
+    "events_and_entertainment": "Events and entertainment",
+    "kids_and_family": "Kids and family activities",
+    "wellness_and_quiet": "Wellness and quiet escapes",
+    "visitor_information": "Visitor information, maps and guides",
+    "public_service": "Public service or infrastructure",
+    "other": "Other"
+  },
+  "by_place": {
+    "Liwa Oasis villages": 3,
+    "Liwa Village / Tal Moreeb": 3,
+    "Anywhere in Al Dhafra": 3,
+    "Al Mughaira coast": 1,
+    "Ghayathi": 1
+  },
+  "by_time": {
+    "night": 4,
+    "morning": 3,
+    "anytime": 3,
+    "evening": 1
+  },
+  "themes": [
+    {
+      "title": "Overnight desert camping and beach cabana rentals",
+      "count": 4,
+      "evidence": "emerging",
+      "tags": {
+        "camping_and_camps": 4,
+        "accommodation": 2,
+        "equipment_rental": 2
+      },
+      "places": {
+        "Liwa Oasis villages": 1,
+        "Al Mughaira coast": 1,
+        "Liwa Village / Tal Moreeb": 1
+      },
+      "times": {
+        "night": 3,
+        "anytime": 1
+      },
+      "groups": {
+        "6 or more": 2,
+        "2": 1,
+        "3 to 5": 1
+      },
+      "prices": {
+        "AED 150 to 400": 1,
+        "Under AED 50": 1,
+        "AED 50 to 150": 1
+      }
+    },
+    {
+      "title": "Guided farm tours and local food experiences",
+      "count": 3,
+      "evidence": "emerging",
+      "tags": {
+        "farm_visits": 2,
+        "local_products": 2,
+        "cafe_and_coffee": 1,
+        "restaurant_and_catering": 1,
+        "kids_and_family": 1
+      },
+      "places": {
+        "Liwa Oasis villages": 2,
+        "Ghayathi": 1
+      },
+      "times": {
+        "morning": 3
+      },
+      "groups": {
+        "3 to 5": 2,
+        "2": 1
+      },
+      "prices": {
+        "AED 50 to 150": 2,
+        "Under AED 50": 1
+      }
+    },
+    {
+      "title": "Photography services and self-guided heritage tour guides",
+      "count": 2,
+      "evidence": "early signal",
+      "tags": {
+        "photography_and_media": 1,
+        "visitor_information": 1,
+        "heritage_and_storytelling": 1
+      },
+      "places": {
+        "Anywhere in Al Dhafra": 2
+      },
+      "times": {
+        "evening": 1,
+        "anytime": 1
+      },
+      "groups": {
+        "3 to 5": 1,
+        "Solo": 1
+      },
+      "prices": {
+        "Free only": 1
+      }
+    },
+    {
+      "title": "Bedouin storytelling and stargazing activities",
+      "count": 1,
+      "evidence": "early signal",
+      "tags": {
+        "heritage_and_storytelling": 1,
+        "desert_activities": 1,
+        "tour_guide": 1
+      },
+      "places": {
+        "Liwa Village / Tal Moreeb": 1
+      },
+      "times": {
+        "night": 1
+      },
+      "groups": {
+        "6 or more": 1
+      },
+      "prices": {
+        "AED 50 to 150": 1
+      }
+    },
+    {
+      "title": "Transportation and 4x4 desert transfer services",
+      "count": 1,
+      "evidence": "early signal",
+      "tags": {
+        "transport_and_driver": 1,
+        "desert_activities": 1
+      },
+      "places": {
+        "Liwa Village / Tal Moreeb": 1
+      },
+      "times": {
+        "anytime": 1
+      },
+      "groups": {
+        "2": 1
+      },
+      "prices": {}
+    }
+  ],
+  "wishes": [
+    {
+      "theme": "Guided farm tours and local food experiences",
+      "wish": "Join a guided morning tour of a date palm farm to taste local date varieties with fresh Arabic coffee.",
+      "category": "food_and_farm",
+      "tags": [
+        "farm_visits",
+        "cafe_and_coffee",
+        "local_products"
+      ],
+      "place": "Liwa Oasis villages",
+      "time": "morning",
+      "group": "3 to 5",
+      "price_person": "AED 50 to 150",
+      "price_group": null,
+      "date": "2026-12-08"
+    },
+    {
+      "theme": "Bedouin storytelling and stargazing activities",
+      "wish": "Sit around a desert campfire at night with a storyteller and telescope to learn about Bedouin star navigation.",
+      "category": "culture_and_heritage",
+      "tags": [
+        "heritage_and_storytelling",
+        "desert_activities",
+        "tour_guide"
+      ],
+      "place": "Liwa Village / Tal Moreeb",
+      "time": "night",
+      "group": "6 or more",
+      "price_person": "AED 50 to 150",
+      "price_group": null,
+      "date": "2026-12-08"
+    },
+    {
+      "theme": "Overnight desert camping and beach cabana rentals",
+      "wish": "Book an affordable private overnight desert camp setup with traditional tents, dinner, and breakfast for a family.",
+      "category": "stay_and_camping",
+      "tags": [
+        "camping_and_camps",
+        "accommodation"
+      ],
+      "place": "Liwa Oasis villages",
+      "time": "night",
+      "group": "6 or more",
+      "price_person": "AED 150 to 400",
+      "price_group": null,
+      "date": "2026-12-08"
+    },
+    {
+      "theme": "Overnight desert camping and beach cabana rentals",
+      "wish": "Rent a shaded beachfront cabana with a barbecue setup and shower facilities for a family evening by the water.",
+      "category": "stay_and_camping",
+      "tags": [
+        "camping_and_camps",
+        "equipment_rental"
+      ],
+      "place": "Al Mughaira coast",
+      "time": "anytime",
+      "group": "2",
+      "price_person": "Under AED 50",
+      "price_group": null,
+      "date": "2026-12-08"
+    },
+    {
+      "theme": "Transportation and 4x4 desert transfer services",
+      "wish": "Hire a local driver with a 4x4 to travel between hotels and desert locations when arriving in a small sedan.",
+      "category": "transport_and_access",
+      "tags": [
+        "transport_and_driver",
+        "desert_activities"
+      ],
+      "place": "Liwa Village / Tal Moreeb",
+      "time": "anytime",
+      "group": "2",
+      "price_person": null,
+      "price_group": "AED 200 to 500",
+      "date": "2026-12-08"
+    },
+    {
+      "theme": "Overnight desert camping and beach cabana rentals",
+      "wish": "Rent warm winter sleeping bags for overnight desert stays.",
+      "category": "stay_and_camping",
+      "tags": [
+        "equipment_rental",
+        "camping_and_camps"
+      ],
+      "place": "Liwa Village / Tal Moreeb",
+      "time": "night",
+      "group": "3 to 5",
+      "price_person": "",
+      "price_group": null,
+      "date": "2026-12-08"
+    },
+    {
+      "theme": "Photography services and self-guided heritage tour guides",
+      "wish": "Book a local photographer for candid pictures.",
+      "category": "culture_and_heritage",
+      "tags": [
+        "photography_and_media"
+      ],
+      "place": "Anywhere in Al Dhafra",
+      "time": "evening",
+      "group": "3 to 5",
+      "price_person": "",
+      "price_group": null,
+      "date": "2026-12-08"
+    },
+    {
+      "theme": "Photography services and self-guided heritage tour guides",
+      "wish": "Get a simple map or guide book of historic forts, viewpoints, and safe picnic spots for a self-guided heritage road trip.",
+      "category": "culture_and_heritage",
+      "tags": [
+        "visitor_information",
+        "heritage_and_storytelling"
+      ],
+      "place": "Anywhere in Al Dhafra",
+      "time": "anytime",
+      "group": "Solo",
+      "price_person": "Free only",
+      "price_group": null,
+      "date": "2026-12-08"
+    },
+    {
+      "theme": "Guided farm tours and local food experiences",
+      "wish": "Buy a pre-packed desert picnic box featuring local food items.",
+      "category": "food_and_farm",
+      "tags": [
+        "local_products",
+        "restaurant_and_catering"
+      ],
+      "place": "Liwa Oasis villages",
+      "time": "morning",
+      "group": "2",
+      "price_person": "Under AED 50",
+      "price_group": null,
+      "date": "2026-12-08"
+    },
+    {
+      "theme": "Overnight desert camping and beach cabana rentals",
+      "wish": "Spend time camping in a safe campsite with family.",
+      "category": "stay_and_camping",
+      "tags": [
+        "camping_and_camps",
+        "accommodation"
+      ],
+      "place": "Anywhere in Al Dhafra",
+      "time": "night",
+      "group": "6 or more",
+      "price_person": "AED 50 to 150",
+      "price_group": "AED 200 to 500",
+      "date": "2026-12-08"
+    },
+    {
+      "theme": "Guided farm tours and local food experiences",
+      "wish": "Take children to a local camel farm to feed camels and learn about them.",
+      "category": "food_and_farm",
+      "tags": [
+        "farm_visits",
+        "kids_and_family"
+      ],
+      "place": "Ghayathi",
+      "time": "morning",
+      "group": "3 to 5",
+      "price_person": "AED 50 to 150",
+      "price_group": null,
+      "date": "2026-12-09"
+    }
+  ]
+}

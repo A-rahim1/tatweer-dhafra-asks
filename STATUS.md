@@ -23,9 +23,9 @@ Dhafra Asks (Track 2). Solo builder. Build phase.
   - [x] Gemini client with 6-model fallback
   - [x] Scrub personal data before any AI call
   - [x] Categorise and tag each wish (1 to 3 tags from a fixed list)
-  - [ ] Group similar wishes into themes and export board data
+  - [X] Group similar wishes into themes and export board data
   - [ ] Scheduled automatic run
-- [ ] Part 4: Demand board for businesses (look up wishes by tag), launch kits, Arabic
+- [x] Part 4: Demand board for businesses (look up wishes by tag), launch kits, Arabic
 - [ ] Part 5: real visitors, reserve-interest test, proof collection
 - [ ] Part 6: polish, WHAT_EXISTS note, deck, demo video, submission
 
@@ -34,6 +34,7 @@ Dhafra Asks (Track 2). Solo builder. Build phase.
 - Wish form (price per person and per group, anytime option, send another wish)
 - Wishes save to a Supabase database
 - Pipeline: removes personal details, filters junk, tags each wish with an AI model and a fallback chain
+- Group wishes and export the board data 
 
 ## Proof tracker (update as it grows)
 
