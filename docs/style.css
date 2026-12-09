@@ -78,3 +78,10 @@ button:disabled { opacity:.6; cursor:wait; } select:disabled { opacity:.5; curso
 .fact.muted { color:var(--muted); }
 .ico { width:1.05rem; height:1.05rem; flex:none; fill:none; stroke:var(--clay); stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
 .fact.muted .ico { stroke:var(--muted); }
+
+.wish-card { background:#f3ead6; border:1px solid var(--line); border-radius:12px; padding:1rem 1.1rem; margin-top:.75rem; }
+.wish-card.t-morning { background:#f7e4c6; }
+.wish-card.t-afternoon { background:#f4e8cc; }
+.wish-card.t-evening { background:#f2dcc6; }
+.wish-card.t-night { background:#e6e3ee; }
+.wish-card .chip { background:#fffaf0; border:1px solid var(--line); }

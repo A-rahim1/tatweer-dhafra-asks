@@ -163,7 +163,7 @@ function render() {
     return;
   }
   list.forEach((w) => {
-    const card = el("div", "wish-card");
+    const card = el("div", "wish-card t-" + w.time);
     card.appendChild(el("p", "", w.wish));
     const facts = el("ul", "facts");
     const price = priceText(w);
