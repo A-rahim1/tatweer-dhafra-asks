@@ -40,8 +40,8 @@ Dhafra Asks (Track 2). Solo builder. Build phase.
 
 | Measure | Count |
 |---|---|
-| Real wishes collected | 9 |
-| Real people who tested | 3 |
+| Real wishes collected | 21 |
+| Real people who tested | 10+ |
 | Reserve-interest taps | 0 |
 | Local Al Dhafra entities in contact | 0 |
 

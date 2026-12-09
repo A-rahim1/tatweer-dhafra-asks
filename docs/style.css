@@ -63,3 +63,18 @@ button:disabled { opacity:.6; cursor:wait; } select:disabled { opacity:.5; curso
 .badge { font-size:.85rem; color:var(--muted); white-space:nowrap; font-variant-numeric:tabular-nums; }
 @media (max-width:480px) { .row { grid-template-columns:1fr; } }
 @media (prefers-reduced-motion:reduce) { .sun, body { transition:none; } }
+
+
+.theme-row { display:block; padding:.75rem 0; }
+.theme-head { display:flex; justify-content:space-between; align-items:baseline; gap:1rem; }
+.theme-name { font-weight:600; }
+.bar { height:.55rem; margin-top:.5rem; border-radius:999px; background:#efe0c0; overflow:hidden; }
+.fill { display:block; height:100%; border-radius:999px; background:var(--clay); }
+.fill.strong { background:var(--palm); }
+.fill.emerging { background:var(--clay); }
+.fill.early-signal { background:#b8934d; }
+.facts { list-style:none; margin:.2rem 0 0; padding:0; display:flex; flex-wrap:wrap; gap:.35rem 1.2rem; }
+.fact { display:inline-flex; align-items:center; gap:.4rem; font-size:.92rem; }
+.fact.muted { color:var(--muted); }
+.ico { width:1.05rem; height:1.05rem; flex:none; fill:none; stroke:var(--clay); stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+.fact.muted .ico { stroke:var(--muted); }

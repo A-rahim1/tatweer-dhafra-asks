@@ -28,6 +28,37 @@ function cap(s) {
   return s ? s.charAt(0).toUpperCase() + s.slice(1) : s;
 }
 
+
+const ICONS = {
+  place: ["M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z", "M12 9a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"],
+  time: ["M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z", "M12 7.5V12l3 2"],
+  group: ["M9 5a3 3 0 1 0 0 6 3 3 0 0 0 0-6z", "M3.5 20c0-3 2.5-5.5 5.5-5.5s5.5 2.5 5.5 5.5",
+          "M16 5.5a3 3 0 0 1 0 5.5", "M18.5 14.8c1.6.7 2.5 2.3 2.5 4.2"],
+  price: ["M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z",
+          "M14.5 9.2c-.5-.8-1.4-1.2-2.5-1.2-1.5 0-2.5.8-2.5 2s1 1.7 2.5 2 2.5.8 2.5 2-1 2-2.5 2c-1.1 0-2-.4-2.5-1.2",
+          "M12 6.5V8M12 16v1.5"],
+};
+
+function icon(name) {
+  const ns = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(ns, "svg");
+  svg.setAttribute("viewBox", "0 0 24 24");
+  svg.setAttribute("class", "ico");
+  svg.setAttribute("aria-hidden", "true");
+  ICONS[name].forEach((d) => {
+    const path = document.createElementNS(ns, "path");
+    path.setAttribute("d", d);
+    svg.appendChild(path);
+  });
+  return svg;
+}
+
+function fact(name, text, muted) {
+  const li = el("li", muted ? "fact muted" : "fact");
+  li.append(icon(name), el("span", "", text));
+  return li;
+}
+
 function evidence(count) {
   if (count >= 10) return "strong";
   if (count >= 3) return "emerging";
@@ -110,10 +141,18 @@ function render() {
   list.forEach((w) => { counts[w.theme] = (counts[w.theme] || 0) + 1; });
   const themeBox = document.getElementById("themes");
   themeBox.replaceChildren();
-  Object.entries(counts).sort((a, b) => b[1] - a[1]).forEach(([theme, count]) => {
+  const ranked = Object.entries(counts).sort((a, b) => b[1] - a[1]);
+  const max = ranked.length ? ranked[0][1] : 1;
+  ranked.forEach(([theme, count]) => {
     const row = el("div", "theme-row");
-    row.append(el("span", "", theme),
-               el("span", "badge", `${count} wish${count === 1 ? "" : "es"} · ${evidence(count)}`));
+    const head = el("div", "theme-head");
+    head.append(el("span", "theme-name", theme),
+                el("span", "badge", `${count} wish${count === 1 ? "" : "es"} · ${evidence(count)}`));
+    const bar = el("div", "bar");
+    const fill = el("span", "fill " + evidence(count).replace(" ", "-"));
+    fill.style.width = `${Math.max(8, Math.round((count / max) * 100))}%`;
+    bar.appendChild(fill);
+    row.append(head, bar);
     themeBox.appendChild(row);
   });
 
@@ -126,8 +165,12 @@ function render() {
   list.forEach((w) => {
     const card = el("div", "wish-card");
     card.appendChild(el("p", "", w.wish));
-    card.appendChild(el("div", "meta",
-      [w.place, cap(w.time), `Group: ${w.group}`, priceText(w)].filter(Boolean).join(" · ")));
+    const facts = el("ul", "facts");
+    const price = priceText(w);
+    facts.append(fact("place", w.place), fact("time", cap(w.time)),
+                 fact("group", w.group === "Solo" ? "Solo" : `Group of ${w.group}`),
+                 fact("price", price, price === "Price not stated"));
+    card.appendChild(facts);
     const tagRow = el("div");
     w.tags.forEach((t) => tagRow.appendChild(el("span", "chip", labels[t] || t)));
     card.appendChild(tagRow);
