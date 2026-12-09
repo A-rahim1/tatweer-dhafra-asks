@@ -38,7 +38,7 @@ function priceText(w) {
   const parts = [];
   if (w.price_person) parts.push(`${w.price_person} per person`);
   if (w.price_group) parts.push(`${w.price_group} per group`);
-  return parts.join(" or ");
+    return parts.length ? parts.join(" or ") : "Price not stated";
 }
 
 function sortValues(key, values) {

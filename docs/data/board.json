@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:38:59+00:00",
+  "generated_at": "2026-12-09T15:41:39+00:00",
   "note": "Early data from a small group of visitors. Indicative, not representative.",
   "total": 11,
   "by_category": {
@@ -62,7 +62,7 @@
   },
   "themes": [
     {
-      "title": "Overnight desert camping and beach cabana rentals",
+      "title": "Family desert camping and beach cabana rentals",
       "count": 4,
       "evidence": "emerging",
       "tags": {
@@ -118,7 +118,7 @@
       }
     },
     {
-      "title": "Photography services and self-guided heritage tour guides",
+      "title": "Photography services and self-guided heritage maps",
       "count": 2,
       "evidence": "early signal",
       "tags": {
@@ -142,6 +142,25 @@
       }
     },
     {
+      "title": "Transportation and 4x4 desert transfers",
+      "count": 1,
+      "evidence": "early signal",
+      "tags": {
+        "transport_and_driver": 1,
+        "desert_activities": 1
+      },
+      "places": {
+        "Liwa Village / Tal Moreeb": 1
+      },
+      "times": {
+        "anytime": 1
+      },
+      "groups": {
+        "2": 1
+      },
+      "prices": {}
+    },
+    {
       "title": "Bedouin storytelling and stargazing activities",
       "count": 1,
       "evidence": "early signal",
@@ -162,25 +181,6 @@
       "prices": {
         "AED 50 to 150": 1
       }
-    },
-    {
-      "title": "Transportation and 4x4 desert transfer services",
-      "count": 1,
-      "evidence": "early signal",
-      "tags": {
-        "transport_and_driver": 1,
-        "desert_activities": 1
-      },
-      "places": {
-        "Liwa Village / Tal Moreeb": 1
-      },
-      "times": {
-        "anytime": 1
-      },
-      "groups": {
-        "2": 1
-      },
-      "prices": {}
     }
   ],
   "wishes": [
@@ -217,7 +217,7 @@
       "date": "2026-12-08"
     },
     {
-      "theme": "Overnight desert camping and beach cabana rentals",
+      "theme": "Family desert camping and beach cabana rentals",
       "wish": "Book an affordable private overnight desert camp setup with traditional tents, dinner, and breakfast for a family.",
       "category": "stay_and_camping",
       "tags": [
@@ -232,7 +232,7 @@
       "date": "2026-12-08"
     },
     {
-      "theme": "Overnight desert camping and beach cabana rentals",
+      "theme": "Family desert camping and beach cabana rentals",
       "wish": "Rent a shaded beachfront cabana with a barbecue setup and shower facilities for a family evening by the water.",
       "category": "stay_and_camping",
       "tags": [
@@ -247,7 +247,7 @@
       "date": "2026-12-08"
     },
     {
-      "theme": "Transportation and 4x4 desert transfer services",
+      "theme": "Transportation and 4x4 desert transfers",
       "wish": "Hire a local driver with a 4x4 to travel between hotels and desert locations when arriving in a small sedan.",
       "category": "transport_and_access",
       "tags": [
@@ -262,7 +262,7 @@
       "date": "2026-12-08"
     },
     {
-      "theme": "Overnight desert camping and beach cabana rentals",
+      "theme": "Family desert camping and beach cabana rentals",
       "wish": "Rent warm winter sleeping bags for overnight desert stays.",
       "category": "stay_and_camping",
       "tags": [
@@ -272,12 +272,12 @@
       "place": "Liwa Village / Tal Moreeb",
       "time": "night",
       "group": "3 to 5",
-      "price_person": "",
+      "price_person": null,
       "price_group": null,
       "date": "2026-12-08"
     },
     {
-      "theme": "Photography services and self-guided heritage tour guides",
+      "theme": "Photography services and self-guided heritage maps",
       "wish": "Book a local photographer for candid pictures.",
       "category": "culture_and_heritage",
       "tags": [
@@ -286,12 +286,12 @@
       "place": "Anywhere in Al Dhafra",
       "time": "evening",
       "group": "3 to 5",
-      "price_person": "",
+      "price_person": null,
       "price_group": null,
       "date": "2026-12-08"
     },
     {
-      "theme": "Photography services and self-guided heritage tour guides",
+      "theme": "Photography services and self-guided heritage maps",
       "wish": "Get a simple map or guide book of historic forts, viewpoints, and safe picnic spots for a self-guided heritage road trip.",
       "category": "culture_and_heritage",
       "tags": [
@@ -321,7 +321,7 @@
       "date": "2026-12-08"
     },
     {
-      "theme": "Overnight desert camping and beach cabana rentals",
+      "theme": "Family desert camping and beach cabana rentals",
       "wish": "Spend time camping in a safe campsite with family.",
       "category": "stay_and_camping",
       "tags": [
