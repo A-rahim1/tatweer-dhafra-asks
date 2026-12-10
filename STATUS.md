@@ -28,7 +28,7 @@ Dhafra Asks (Track 2). Solo builder. Build phase.
 - [ ] Part 4: Demand board for businesses
   - [x] Board with tag lookup, filters, demand bars (design 2.1)
   - [x] "I could offer this" button
-  - [ ] Launch kits (English and Arabic)
+  - [x] Launch kits (English and Arabic)
   - [ ] Arabic interface
 - [ ] Part 5: real visitors, offer signals, proof collection
 - [ ] Part 6: polish, WHAT_EXISTS note, deck, demo video, submission
@@ -40,6 +40,7 @@ Dhafra Asks (Track 2). Solo builder. Build phase.
 - Pipeline: removes personal details, filters junk, tags each wish with an AI model and a fallback chain, groups wishes into themes
 - Public demand board: pick the tags that match your business, filter by place, time, group size and price
 - Board data updates automatically through GitHub Actions
+- one-page launch kit (English and Arabic) for top wishes.
 
 ## Proof tracker (update as it grows)
 
@@ -69,4 +70,4 @@ Dhafra Asks (Track 2). Solo builder. Build phase.
 - 7 Dec: chose the Dhafra Asks concept, created the repo, wish form live
 - 8 Dec: form updated from first-user feedback (clearer prices, group price, anytime, send another, solo)
 - 9 Dec: pipeline scrubs personal data and tags wishes; board with tag lookup live; outreach to local businesses started
-- 10 Dec: board redesign (icon facts, demand bars), scheduled GitHub Actions run working
+- 10 Dec: board redesign (icon facts, demand bars), scheduled GitHub Actions run working, added one-page launch kit (English and Arabic)

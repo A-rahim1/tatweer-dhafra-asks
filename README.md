@@ -60,6 +60,7 @@ See [AI_TOOLS.md](AI_TOOLS.md).
 - Early wishes come from the builder's own network of visitors and are not a representative sample.
 - Demand scores are indicative, not forecasts.
 - "I could offer this" offers are self-reported interest signals, not sales or commitments, until confirmed.
+- Launch kits are written by an AI from aggregated wish data only, with prices limited to bands seen in that data. They are early guidance, not business or legal advice, and the Arabic text needs native review.
 
 ## Partnership
 (To be added)

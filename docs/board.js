@@ -16,6 +16,8 @@ const ORDER = {
 
 const state = {
   data: null,
+  kits: null,
+  kitLang: "en",
   tags: new Set(),
   filters: { place: "", time: "", group: "", price_person: "" },
 };
@@ -243,6 +245,7 @@ function render() {
   const list = state.data.wishes.filter(matches);
   const labels = state.data.tag_labels;
   const chosen = [...state.tags].map((t) => labels[t] || t);
+  renderKits();
 
   document.getElementById("summary").textContent =
     `${list.length} of ${state.data.total} wishes match` + (chosen.length ? ` for: ${chosen.join(", ")}` : "");
@@ -291,6 +294,61 @@ function render() {
   });
 }
 
+const KIT_TEXT = {
+  en: { want: "What visitors want", start: "Start small", price: "Price idea",
+        when: "Best time and place", watch: "Watch out for",
+        count: (n) => `${n} wishes`, ev: { "strong": "strong", "emerging": "emerging", "early signal": "early signal" },
+        none: "No launch kits match these tags yet." },
+  ar: { want: "ما يريده الزوار", start: "ابدأ بخطوات صغيرة", price: "فكرة للسعر",
+        when: "أفضل وقت ومكان", watch: "انتبه لـ",
+        count: (n) => `${n} أمنيات`, ev: { "strong": "قوي", "emerging": "ناشئ", "early signal": "إشارة مبكرة" },
+        none: "لا توجد أدلة مطابقة لاختياراتك بعد." },
+};
+
+function buildKitLang() {
+  const box = document.getElementById("kit-lang");
+  [["en", "English"], ["ar", "العربية"]].forEach(([code, name]) => {
+    const b = el("button", "seg", name);
+    b.type = "button";
+    b.addEventListener("click", () => { state.kitLang = code; renderKits(); });
+    box.appendChild(b);
+  });
+}
+
+function renderKits() {
+  const card = document.getElementById("kits-card");
+  if (!state.kits || !state.kits.kits.length) { card.hidden = true; return; }
+  card.hidden = false;
+  const lang = state.kitLang;
+  const t = KIT_TEXT[lang];
+  document.querySelectorAll("#kit-lang .seg").forEach((b, i) =>
+    b.classList.toggle("on", ["en", "ar"][i] === lang));
+  document.getElementById("kits-note").textContent = state.kits["notice_" + lang];
+  const list = state.kits.kits.filter((k) => !state.tags.size || k.tags.some((x) => state.tags.has(x)));
+  const box = document.getElementById("kits");
+  box.replaceChildren();
+  if (!list.length) { box.appendChild(el("p", "hint", t.none)); return; }
+  list.forEach((k) => {
+    const s = k[lang];
+    const d = el("details", "kit");
+    if (lang === "ar") { d.dir = "rtl"; d.lang = "ar"; }
+    const head = el("summary");
+    head.append(el("span", "kit-title", s.title || k.title),
+                el("span", "badge", `${t.count(k.count)} · ${t.ev[k.evidence] || k.evidence}`));
+    d.appendChild(head);
+    const add = (label, text) => { if (text) d.append(el("h4", "", label), el("p", "kit-text", text)); };
+    add(t.want, s.summary);
+    d.appendChild(el("h4", "", t.start));
+    const ol = el("ol", "kit-steps");
+    s.start_small.forEach((step) => ol.appendChild(el("li", "", step)));
+    d.appendChild(ol);
+    add(t.price, s.price_idea);
+    add(t.when, s.best_time_and_place);
+    add(t.watch, s.watch_out);
+    box.appendChild(d);
+  });
+}
+
 async function load() {
   try {
     const res = await fetch("data/board.json?t=" + Date.now());
@@ -301,8 +359,15 @@ async function load() {
     document.getElementById("summary").textContent = "The board could not load. Please try again later.";
     return;
   }
+  try {
+    const kr = await fetch("data/kits.json?t=" + Date.now());
+    if (kr.ok) state.kits = await kr.json();
+  } catch (err) {
+    console.error(err);
+  }
   buildTagPicker();
   buildFilters();
+  buildKitLang();
   render();
 }
 
