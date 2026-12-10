@@ -18,7 +18,7 @@ Dhafra Asks flips the direction. Visitors tell us what they wish they could do, 
 1. **Wish:** a visitor completes "I wish I could..." in about 15 seconds. No login, no personal data.
 2. **Cluster and rank:** a Python pipeline with a free AI model groups similar wishes and scores them by demand, price willingness, place and time of day.
 3. **Opportunity Board:** locals see ranked, evidence-backed opportunities, each with a one-page launch kit (English and Arabic).
-4. **Validate:** top opportunities get a "reserve interest" button, so intent is measured before anyone invests.
+4. **Respond:** businesses can tap "I could offer this" on a wish. These offers are self-reported interest signals, shown as "not yet confirmed" until the builder confirms them with the business.
 
 ## Who gains
 
@@ -34,7 +34,7 @@ Dhafra Asks flips the direction. Visitors tell us what they wish they could do, 
 - `docs/` : the website (HTML, CSS, JavaScript), served by GitHub Pages
 - Supabase (free tier): stores anonymous wishes (planned, Part 2)
 - `pipeline/` : Python scripts for cleaning, clustering, scoring and launch kits (planned, Part 3)
-- GitHub Actions: re-runs the pipeline on a schedule (planned)
+- GitHub Actions: re-runs the pipeline on a schedule (live)
 
 ## Run locally
 
@@ -49,6 +49,7 @@ Then open http://localhost:8000
 - No accounts. We do not ask for names, phone numbers or emails.
 - Wishes are anonymous free text plus place, time of day, group size and price band.
 - Wishes are filtered for personal details before anything is shown publicly.
+- The "I could offer this" form has an optional contact field with a consent tick box. It is private, never published, never put in this repository, used only to confirm a business.
 
 ## AI tools used
 
@@ -58,7 +59,7 @@ See [AI_TOOLS.md](AI_TOOLS.md).
 
 - Early wishes come from the builder's own network of visitors and are not a representative sample.
 - Demand scores are indicative, not forecasts.
-- "Reserve interest" measures intent, not sales.
+- "I could offer this" offers are self-reported interest signals, not sales or commitments, until confirmed.
 
 ## Partnership
 (To be added)

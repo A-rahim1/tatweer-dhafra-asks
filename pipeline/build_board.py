@@ -5,7 +5,7 @@ from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
-from db import fetch_approved
+from db import fetch_approved, fetch_offers
 from classify import _parse, TAGS
 from gemini_client import ask_gemini
 
@@ -60,10 +60,31 @@ def assign_themes(wishes):
     return by_n, assignment
 
 
-def fingerprint(wishes):
+def wish_ref(wish_id):
+    """Short public reference for a wish, so offers can point at it without exposing its id."""
+    return hashlib.sha256(str(wish_id).encode()).hexdigest()[:10]
+
+
+def count_offers():
+    """Returns {wish_ref: [total offers, confirmed offers]}."""
+    try:
+        rows = fetch_offers()
+    except Exception as err:
+        print("  offers not available:", err)
+        return {}
+    counts = {}
+    for r in rows:
+        c = counts.setdefault(r["wish_ref"], [0, 0])
+        c[0] += 1
+        if r.get("verified"):
+            c[1] += 1
+    return counts
+
+
+def fingerprint(wishes, offers):
     keys = [(w["id"], w["wish_clean"], w.get("tags"), w["place"], w["time_of_day"],
              w["group_size"], w.get("pay_band"), w.get("pay_group_band")) for w in wishes]
-    return hashlib.sha256(json.dumps(keys, default=str).encode()).hexdigest()[:16]
+    return hashlib.sha256(json.dumps([keys, offers], default=str, sort_keys=True).encode()).hexdigest()[:16]
 
 
 def main():
@@ -73,7 +94,8 @@ def main():
         print("Nothing to publish yet.")
         return
 
-    fp = fingerprint(wishes)
+    offers = count_offers()
+    fp = fingerprint(wishes, offers)
     if OUT.exists() and "--force" not in sys.argv:
         try:
             if json.loads(OUT.read_text(encoding="utf-8")).get("source_hash") == fp:
@@ -88,6 +110,9 @@ def main():
     for n, w in by_n.items():
         rows.append({
             "theme": theme_of[n],
+            "ref": wish_ref(w["id"]),
+            "offers": offers.get(wish_ref(w["id"]), [0, 0])[0],
+            "offers_verified": offers.get(wish_ref(w["id"]), [0, 0])[1],
             "wish": w["wish_clean"],  # cleaned text only, never the raw wish
             "category": w["category"],
             "tags": w.get("tags") or ["other"],
@@ -105,6 +130,7 @@ def main():
         themes.append({
             "title": title,
             "count": len(members),
+            "offers": sum(m["offers"] for m in members),
             "evidence": evidence_label(len(members)),
             "tags": top_tags(members, 5),
             "places": top(members, "place"),
@@ -119,6 +145,8 @@ def main():
         "source_hash": fp,
         "note": "Early data from a small group of visitors. Indicative, not representative.",
         "total": len(rows),
+        "offers_total": sum(r["offers"] for r in rows),
+        "offers_verified": sum(r["offers_verified"] for r in rows),
         "by_category": top(rows, "category", 20),
         "by_tag": top_tags(rows),
         "tag_labels": TAGS,

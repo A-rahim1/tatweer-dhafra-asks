@@ -39,3 +39,14 @@ def fetch_approved(limit=2000):
     )
     r.raise_for_status()
     return r.json()
+
+
+def fetch_offers(limit=5000):
+    r = requests.get(
+        f"{URL}/rest/v1/offers",
+        headers=HEADERS,
+        params={"select": "wish_ref,verified", "limit": limit},
+        timeout=30,
+    )
+    r.raise_for_status()
+    return r.json()

@@ -85,3 +85,24 @@ button:disabled { opacity:.6; cursor:wait; } select:disabled { opacity:.5; curso
 .wish-card.t-evening { background:#f2dcc6; }
 .wish-card.t-night { background:#e6e3ee; }
 .wish-card .chip { background:#fffaf0; border:1px solid var(--line); }
+
+.offer { margin-top:.8rem; }
+.offer-count { margin:0 0 .4rem; font-size:.9rem; font-weight:600; color:var(--palm); }
+.offer-btn { width:auto; margin:0; padding:.45rem 1rem; font-size:.95rem; background:transparent; color:var(--clay); border:1.5px solid var(--clay); }
+.offer-btn:hover { background:var(--clay); color:#fff; }
+.offer-form { margin-top:.7rem; padding:.9rem; background:#fffaf0; border:1px solid var(--line); border-radius:10px; }
+.offer-form label { margin-top:.6rem; font-size:.92rem; }
+.offer-form input[type=text] { width:100%; padding:.6rem; border:1.5px solid var(--line); border-radius:8px; font:inherit; background:#fff; color:var(--ink); }
+.consent { display:flex; gap:.5rem; align-items:center; font-weight:400; }
+.offer-send { width:auto; margin-top:.7rem; padding:.55rem 1.3rem; font-size:1rem; }
+.offer-msg { margin:.5rem 0 0; font-weight:600; }
+
+.offer-status { display:flex; flex-wrap:wrap; align-items:center; gap:.4rem .7rem; padding:.55rem .85rem; background:#fffaf0; border:1px solid var(--line); border-radius:10px; }
+.os-num { font-family:var(--display); font-size:1.8rem; font-weight:700; line-height:1; color:var(--palm); }
+.os-label { font-size:.92rem; font-weight:600; }
+.os-pills { display:flex; flex-wrap:wrap; gap:.4rem; margin-inline-start:auto; }
+.pill { display:inline-flex; align-items:center; gap:.3rem; padding:.15rem .7rem; border-radius:999px; font-size:.8rem; font-weight:600; }
+.pill .ico { width:.85rem; height:.85rem; stroke:currentColor; stroke-width:2.4; }
+.pill.confirmed { background:var(--palm); color:#fff; }
+.pill.unconfirmed { border:1.5px dashed #a58a55; color:#6b5230; }
+.offer-btn { margin-top:.65rem; }

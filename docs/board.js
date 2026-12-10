@@ -1,3 +1,6 @@
+const SUPABASE_URL = "https://lstftqihuzwihbxljtbx.supabase.co";
+const SUPABASE_KEY = "sb_publishable_R74aRznf_KZTC_x3T6CcRQ_EP4b_U9p";
+
 const FILTERS = [
   { id: "f-place", key: "place" },
   { id: "f-time", key: "time" },
@@ -38,6 +41,8 @@ const ICONS = {
           "M14.5 9.2c-.5-.8-1.4-1.2-2.5-1.2-1.5 0-2.5.8-2.5 2s1 1.7 2.5 2 2.5.8 2.5 2-1 2-2.5 2c-1.1 0-2-.4-2.5-1.2",
           "M12 6.5V8M12 16v1.5"],
 };
+
+ICONS.check = ["M5 12.5l4.5 4.5L19 7.5"];
 
 function icon(name) {
   const ns = "http://www.w3.org/2000/svg";
@@ -127,6 +132,113 @@ function matches(w) {
   return true;
 }
 
+function offeredBefore(ref) {
+  try { return (localStorage.getItem("offered") || "").split(",").includes(ref); } catch { return false; }
+}
+function rememberOffer(ref) {
+  try {
+    const list = (localStorage.getItem("offered") || "").split(",").filter(Boolean);
+    list.push(ref);
+    localStorage.setItem("offered", list.join(","));
+  } catch { /* ignore */ }
+}
+
+function offerStatus(w) {
+  const box = el("div", "offer-status");
+  const confirmed = w.offers_verified || 0;
+  const unconfirmed = w.offers - confirmed;
+  const pills = el("span", "os-pills");
+  if (confirmed) {
+    const p = el("span", "pill confirmed");
+    p.append(icon("check"), el("span", "", `${confirmed} confirmed`));
+    pills.appendChild(p);
+  }
+  if (unconfirmed) pills.appendChild(el("span", "pill unconfirmed", `${unconfirmed} unconfirmed`));
+  box.append(el("span", "os-num", String(w.offers)),
+             el("span", "os-label", w.offers === 1 ? "business could offer this" : "businesses could offer this"),
+             pills);
+  return box;
+}
+
+function offerArea(w, labels) {
+  const wrap = el("div", "offer");
+  if (w.offers) wrap.appendChild(offerStatus(w));
+  if (!w.ref) return wrap;
+
+  const open = el("button", "offer-btn", "I could offer this");
+  open.type = "button";
+  const form = el("div", "offer-form");
+  form.hidden = true;
+
+  const kindLabel = el("label", "", "What does your business do?");
+  const kind = document.createElement("select");
+  w.tags.forEach((t) => {
+    const o = el("option", "", labels[t] || t);
+    o.value = t;
+    kind.appendChild(o);
+  });
+  kindLabel.appendChild(kind);
+
+  const contactLabel = el("label", "", "WhatsApp, Instagram or email (optional)");
+  const contact = document.createElement("input");
+  contact.type = "text";
+  contact.maxLength = 120;
+  contactLabel.appendChild(contact);
+
+  const consentLabel = el("label", "consent");
+  const consent = document.createElement("input");
+  consent.type = "checkbox";
+  consentLabel.append(consent, el("span", "", "You may contact me once to confirm."));
+
+  const trap = document.createElement("input");
+  trap.type = "text";
+  trap.className = "hp";
+  trap.tabIndex = -1;
+  trap.setAttribute("aria-hidden", "true");
+
+  const msg = el("p", "offer-msg");
+  msg.hidden = true;
+  const send = el("button", "offer-send", "Send");
+  send.type = "button";
+
+  form.append(kindLabel, contactLabel,
+    el("p", "hint", "Private. Never shown on this site. Used only so the builder can confirm you run this business."),
+    consentLabel, trap, msg, send);
+
+  open.addEventListener("click", () => { form.hidden = !form.hidden; });
+
+  send.addEventListener("click", async () => {
+    msg.hidden = false;
+    if (trap.value) { msg.textContent = "Thank you."; return; }
+    if (offeredBefore(w.ref)) { msg.textContent = "You have already sent an offer for this wish."; return; }
+    const c = contact.value.trim();
+    if (c && !consent.checked) {
+      msg.textContent = "Please tick the box if you want to be contacted, or clear the contact field.";
+      return;
+    }
+    send.disabled = true;
+    try {
+      const res = await fetch(`${SUPABASE_URL}/rest/v1/offers`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", apikey: SUPABASE_KEY, Prefer: "return=minimal" },
+        body: JSON.stringify({ wish_ref: w.ref, tag: kind.value, contact: c || null, contact_consent: Boolean(c) && consent.checked }),
+      });
+      if (!res.ok) throw new Error(res.status);
+      rememberOffer(w.ref);
+      msg.textContent = "Thank you. Your interest is recorded and the count updates within about an hour.";
+      open.hidden = true;
+      kindLabel.hidden = contactLabel.hidden = consentLabel.hidden = send.hidden = true;
+    } catch (err) {
+      console.error(err);
+      msg.textContent = "Sorry, that did not send. Please try again.";
+      send.disabled = false;
+    }
+  });
+
+  wrap.append(open, form);
+  return wrap;
+}
+
 function render() {
   const list = state.data.wishes.filter(matches);
   const labels = state.data.tag_labels;
@@ -174,6 +286,7 @@ function render() {
     const tagRow = el("div");
     w.tags.forEach((t) => tagRow.appendChild(el("span", "chip", labels[t] || t)));
     card.appendChild(tagRow);
+    card.appendChild(offerArea(w, labels));
     box.appendChild(card);
   });
 }

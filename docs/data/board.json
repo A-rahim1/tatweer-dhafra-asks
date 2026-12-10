@@ -1,8 +1,10 @@
 {
-  "generated_at": "2026-12-09T21:42:13+00:00",
-  "source_hash": "25f47db226a3b44d",
+  "generated_at": "2026-12-10T09:09:34+00:00",
+  "source_hash": "d5d329afa2c88af1",
   "note": "Early data from a small group of visitors. Indicative, not representative.",
   "total": 22,
+  "offers_total": 0,
+  "offers_verified": 0,
   "by_category": {
     "stay_and_camping": 8,
     "food_and_farm": 5,
@@ -68,8 +70,9 @@
   },
   "themes": [
     {
-      "title": "Family desert camping and gear rentals",
+      "title": "Family desert camping and outdoor gear rentals",
       "count": 8,
+      "offers": 0,
       "evidence": "emerging",
       "tags": {
         "camping_and_camps": 7,
@@ -101,38 +104,9 @@
       }
     },
     {
-      "title": "Date farm tours and local food experiences",
+      "title": "Bedouin cultural experiences and heritage guides",
       "count": 4,
-      "evidence": "emerging",
-      "tags": {
-        "cafe_and_coffee": 2,
-        "local_products": 2,
-        "farm_visits": 1,
-        "restaurant_and_catering": 1,
-        "home_food_and_bnb": 1
-      },
-      "places": {
-        "Liwa Oasis villages": 2,
-        "Ghayathi": 1,
-        "On the road to Liwa": 1
-      },
-      "times": {
-        "morning": 3,
-        "anytime": 1
-      },
-      "groups": {
-        "Solo": 2,
-        "3 to 5": 1,
-        "2": 1
-      },
-      "prices": {
-        "AED 50 to 150": 2,
-        "Under AED 50": 2
-      }
-    },
-    {
-      "title": "Bedouin storytelling and heritage guides",
-      "count": 3,
+      "offers": 0,
       "evidence": "emerging",
       "tags": {
         "heritage_and_storytelling": 2,
@@ -143,26 +117,28 @@
       },
       "places": {
         "Anywhere in Al Dhafra": 2,
-        "Liwa Village / Tal Moreeb": 1
+        "Liwa Village / Tal Moreeb": 1,
+        "Ghayathi": 1
       },
       "times": {
+        "anytime": 2,
         "night": 1,
-        "evening": 1,
-        "anytime": 1
+        "evening": 1
       },
       "groups": {
+        "Solo": 2,
         "6 or more": 1,
-        "3 to 5": 1,
-        "Solo": 1
+        "3 to 5": 1
       },
       "prices": {
-        "AED 50 to 150": 1,
+        "AED 50 to 150": 2,
         "Free only": 1
       }
     },
     {
-      "title": "Sandboarding and desert adventure gear",
+      "title": "Desert adventure and equipment rentals",
       "count": 3,
+      "offers": 0,
       "evidence": "emerging",
       "tags": {
         "equipment_rental": 3,
@@ -186,8 +162,60 @@
       }
     },
     {
-      "title": "Desert transportation and local 4x4 drivers",
+      "title": "Guided farm tours and local food experiences",
+      "count": 3,
+      "offers": 0,
+      "evidence": "emerging",
+      "tags": {
+        "cafe_and_coffee": 2,
+        "local_products": 2,
+        "farm_visits": 1,
+        "restaurant_and_catering": 1
+      },
+      "places": {
+        "Liwa Oasis villages": 2,
+        "On the road to Liwa": 1
+      },
+      "times": {
+        "morning": 3
+      },
+      "groups": {
+        "3 to 5": 1,
+        "2": 1,
+        "Solo": 1
+      },
+      "prices": {
+        "Under AED 50": 2,
+        "AED 50 to 150": 1
+      }
+    },
+    {
+      "title": "Camel feeding experiences for children",
       "count": 2,
+      "offers": 0,
+      "evidence": "early signal",
+      "tags": {
+        "farm_visits": 2,
+        "kids_and_family": 2
+      },
+      "places": {
+        "Ghayathi": 2
+      },
+      "times": {
+        "morning": 2
+      },
+      "groups": {
+        "3 to 5": 2
+      },
+      "prices": {
+        "AED 50 to 150": 1,
+        "Under AED 50": 1
+      }
+    },
+    {
+      "title": "Transportation and road trip amenities",
+      "count": 2,
+      "offers": 0,
       "evidence": "early signal",
       "tags": {
         "transport_and_driver": 1,
@@ -208,33 +236,14 @@
       "prices": {
         "Free only": 1
       }
-    },
-    {
-      "title": "Camel feeding and farm visits",
-      "count": 2,
-      "evidence": "early signal",
-      "tags": {
-        "farm_visits": 2,
-        "kids_and_family": 2
-      },
-      "places": {
-        "Ghayathi": 2
-      },
-      "times": {
-        "morning": 2
-      },
-      "groups": {
-        "3 to 5": 2
-      },
-      "prices": {
-        "AED 50 to 150": 1,
-        "Under AED 50": 1
-      }
     }
   ],
   "wishes": [
     {
-      "theme": "Date farm tours and local food experiences",
+      "theme": "Guided farm tours and local food experiences",
+      "ref": "eca7ec274e",
+      "offers": 0,
+      "offers_verified": 0,
       "wish": "Join a guided morning tour of a date palm farm to taste local date varieties with fresh Arabic coffee.",
       "category": "food_and_farm",
       "tags": [
@@ -250,7 +259,10 @@
       "date": "2026-12-08"
     },
     {
-      "theme": "Bedouin storytelling and heritage guides",
+      "theme": "Bedouin cultural experiences and heritage guides",
+      "ref": "4144d27e87",
+      "offers": 0,
+      "offers_verified": 0,
       "wish": "Sit around a desert campfire at night with a storyteller and telescope to learn about Bedouin star navigation.",
       "category": "culture_and_heritage",
       "tags": [
@@ -266,7 +278,10 @@
       "date": "2026-12-08"
     },
     {
-      "theme": "Family desert camping and gear rentals",
+      "theme": "Family desert camping and outdoor gear rentals",
+      "ref": "8a8eec290a",
+      "offers": 0,
+      "offers_verified": 0,
       "wish": "Book an affordable private overnight desert camp setup with traditional tents, dinner, and breakfast for a family.",
       "category": "stay_and_camping",
       "tags": [
@@ -281,7 +296,10 @@
       "date": "2026-12-08"
     },
     {
-      "theme": "Family desert camping and gear rentals",
+      "theme": "Family desert camping and outdoor gear rentals",
+      "ref": "105ca4f3f1",
+      "offers": 0,
+      "offers_verified": 0,
       "wish": "Rent a shaded beachfront cabana with a barbecue setup and shower facilities for a family evening by the water.",
       "category": "stay_and_camping",
       "tags": [
@@ -296,7 +314,10 @@
       "date": "2026-12-08"
     },
     {
-      "theme": "Desert transportation and local 4x4 drivers",
+      "theme": "Transportation and road trip amenities",
+      "ref": "855a47cbd3",
+      "offers": 0,
+      "offers_verified": 0,
       "wish": "Hire a local driver with a 4x4 to travel between hotels and desert locations when arriving in a small sedan.",
       "category": "transport_and_access",
       "tags": [
@@ -311,7 +332,10 @@
       "date": "2026-12-08"
     },
     {
-      "theme": "Family desert camping and gear rentals",
+      "theme": "Family desert camping and outdoor gear rentals",
+      "ref": "4c7cd04efc",
+      "offers": 0,
+      "offers_verified": 0,
       "wish": "Rent warm winter sleeping bags for overnight desert stays.",
       "category": "stay_and_camping",
       "tags": [
@@ -326,7 +350,10 @@
       "date": "2026-12-08"
     },
     {
-      "theme": "Bedouin storytelling and heritage guides",
+      "theme": "Bedouin cultural experiences and heritage guides",
+      "ref": "5a9455bde7",
+      "offers": 0,
+      "offers_verified": 0,
       "wish": "Book a local photographer for candid pictures.",
       "category": "culture_and_heritage",
       "tags": [
@@ -340,7 +367,10 @@
       "date": "2026-12-08"
     },
     {
-      "theme": "Bedouin storytelling and heritage guides",
+      "theme": "Bedouin cultural experiences and heritage guides",
+      "ref": "fd03619554",
+      "offers": 0,
+      "offers_verified": 0,
       "wish": "Get a simple map or guide book of historic forts, viewpoints, and safe picnic spots for a self-guided heritage road trip.",
       "category": "culture_and_heritage",
       "tags": [
@@ -355,7 +385,10 @@
       "date": "2026-12-08"
     },
     {
-      "theme": "Date farm tours and local food experiences",
+      "theme": "Guided farm tours and local food experiences",
+      "ref": "ed0a72003c",
+      "offers": 0,
+      "offers_verified": 0,
       "wish": "Buy a pre-packed desert picnic box featuring local food items.",
       "category": "food_and_farm",
       "tags": [
@@ -370,7 +403,10 @@
       "date": "2026-12-08"
     },
     {
-      "theme": "Family desert camping and gear rentals",
+      "theme": "Family desert camping and outdoor gear rentals",
+      "ref": "29081f25c6",
+      "offers": 0,
+      "offers_verified": 0,
       "wish": "Spend time camping in a safe campsite with family.",
       "category": "stay_and_camping",
       "tags": [
@@ -385,7 +421,10 @@
       "date": "2026-12-08"
     },
     {
-      "theme": "Camel feeding and farm visits",
+      "theme": "Camel feeding experiences for children",
+      "ref": "31c62e4646",
+      "offers": 0,
+      "offers_verified": 0,
       "wish": "Take children to a local camel farm to feed camels and learn about them.",
       "category": "food_and_farm",
       "tags": [
@@ -400,7 +439,10 @@
       "date": "2026-12-09"
     },
     {
-      "theme": "Sandboarding and desert adventure gear",
+      "theme": "Desert adventure and equipment rentals",
+      "ref": "d0a0645912",
+      "offers": 0,
+      "offers_verified": 0,
       "wish": "I want to do sunset sandboarding in the desert.",
       "category": "desert_and_adventure",
       "tags": [
@@ -415,7 +457,10 @@
       "date": "2026-12-09"
     },
     {
-      "theme": "Desert transportation and local 4x4 drivers",
+      "theme": "Transportation and road trip amenities",
+      "ref": "8317050c36",
+      "offers": 0,
+      "offers_verified": 0,
       "wish": "I wish for a roadside rest area with a shaded children's play area.",
       "category": "transport_and_access",
       "tags": [
@@ -429,7 +474,10 @@
       "date": "2026-12-09"
     },
     {
-      "theme": "Family desert camping and gear rentals",
+      "theme": "Family desert camping and outdoor gear rentals",
+      "ref": "eacc576cd4",
+      "offers": 0,
+      "offers_verified": 0,
       "wish": "I want to use clean shower and changing facilities after camping without booking a hotel.",
       "category": "stay_and_camping",
       "tags": [
@@ -444,7 +492,10 @@
       "date": "2026-12-09"
     },
     {
-      "theme": "Sandboarding and desert adventure gear",
+      "theme": "Desert adventure and equipment rentals",
+      "ref": "da7c3c0c76",
+      "offers": 0,
+      "offers_verified": 0,
       "wish": "I want to rent vehicle recovery boards.",
       "category": "desert_and_adventure",
       "tags": [
@@ -459,7 +510,10 @@
       "date": "2026-12-09"
     },
     {
-      "theme": "Family desert camping and gear rentals",
+      "theme": "Family desert camping and outdoor gear rentals",
+      "ref": "c87746eb7c",
+      "offers": 0,
+      "offers_verified": 0,
       "wish": "I want someone to set up and pack down a basic tent and chairs before arrival.",
       "category": "stay_and_camping",
       "tags": [
@@ -474,7 +528,10 @@
       "date": "2026-12-09"
     },
     {
-      "theme": "Date farm tours and local food experiences",
+      "theme": "Bedouin cultural experiences and heritage guides",
+      "ref": "e56352739e",
+      "offers": 0,
+      "offers_verified": 0,
       "wish": "I want to learn how to cook a traditional dish in a local home kitchen.",
       "category": "culture_and_heritage",
       "tags": [
@@ -489,7 +546,10 @@
       "date": "2026-12-09"
     },
     {
-      "theme": "Sandboarding and desert adventure gear",
+      "theme": "Desert adventure and equipment rentals",
+      "ref": "2271bc4cc9",
+      "offers": 0,
+      "offers_verified": 0,
       "wish": "I want to rent a telescope for one night of stargazing.",
       "category": "desert_and_adventure",
       "tags": [
@@ -503,7 +563,10 @@
       "date": "2026-12-09"
     },
     {
-      "theme": "Date farm tours and local food experiences",
+      "theme": "Guided farm tours and local food experiences",
+      "ref": "3e86412544",
+      "offers": 0,
+      "offers_verified": 0,
       "wish": "I want to buy good coffee along the road to Liwa.",
       "category": "food_and_farm",
       "tags": [
@@ -517,7 +580,10 @@
       "date": "2026-12-09"
     },
     {
-      "theme": "Family desert camping and gear rentals",
+      "theme": "Family desert camping and outdoor gear rentals",
+      "ref": "78cb8af872",
+      "offers": 0,
+      "offers_verified": 0,
       "wish": "I want to rent a barbecue grill by the coast.",
       "category": "stay_and_camping",
       "tags": [
@@ -531,7 +597,10 @@
       "date": "2026-12-09"
     },
     {
-      "theme": "Camel feeding and farm visits",
+      "theme": "Camel feeding experiences for children",
+      "ref": "a7eacab8be",
+      "offers": 0,
+      "offers_verified": 0,
       "wish": "I want my children to be able to feed camels up close.",
       "category": "food_and_farm",
       "tags": [
@@ -546,7 +615,10 @@
       "date": "2026-12-09"
     },
     {
-      "theme": "Family desert camping and gear rentals",
+      "theme": "Family desert camping and outdoor gear rentals",
+      "ref": "d91cb9bb69",
+      "offers": 0,
+      "offers_verified": 0,
       "wish": "I want to rent a portable power station.",
       "category": "stay_and_camping",
       "tags": [
