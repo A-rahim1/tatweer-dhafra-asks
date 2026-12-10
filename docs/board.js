@@ -225,7 +225,7 @@ function offerArea(w, labels) {
       });
       if (!res.ok) throw new Error(res.status);
       rememberOffer(w.ref);
-      msg.textContent = "Thank you. Your interest is recorded and the count updates within about an hour.";
+      msg.textContent = "Thank you. Your interest is recorded and will appear on the board soon.";
       open.hidden = true;
       kindLabel.hidden = contactLabel.hidden = consentLabel.hidden = send.hidden = true;
     } catch (err) {
