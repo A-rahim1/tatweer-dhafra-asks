@@ -6,7 +6,11 @@ from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
-from gemini_client import ask_gemini, QUALITY_MODELS
+from gemini_client import ask_gemini
+
+# Models that answered reliably in testing come first, so a kit does not wait on busy ones
+KIT_MODELS = ["gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite",
+              "gemini-4-hydrogen", "gemini-3.8-flash"]
 
 ROOT = Path(__file__).resolve().parent.parent
 BOARD = ROOT / "docs" / "data" / "board.json"
@@ -30,6 +34,7 @@ Rules:
 - Plain, friendly, concrete language. Each text field is at most 2 sentences.
 - start_small has exactly 3 short steps that need little money and no new building.
 - Write the Arabic in clear Modern Standard Arabic.
+- Titles must describe the offer (for example "Family overnight desert camping") and must not contain the words "launch kit".
 Return ONLY a JSON object with keys "en" and "ar". Each has the keys: title (max 8 words), summary, start_small (array of 3 strings), price_idea, best_time_and_place, watch_out.
 
 INPUT:
@@ -58,7 +63,7 @@ def clean_section(d):
 
 def make_kit(title, facts):
     text, model = ask_gemini(PROMPT + json.dumps({"theme": title, "facts": facts}, ensure_ascii=False),
-                             models=QUALITY_MODELS, json_mode=True, timeout=60)
+                             models=KIT_MODELS, tries_per_model=1, json_mode=True, timeout=60)
     data = loads(text)
     en, ar = clean_section(data.get("en")), clean_section(data.get("ar"))
     if not (en["summary"] and ar["summary"] and en["start_small"] and ar["start_small"]):

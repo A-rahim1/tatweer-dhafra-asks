@@ -1,78 +1,8 @@
 {
-  "generated_at": "2026-12-10T12:54:59+00:00",
+  "generated_at": "2026-12-10T16:30:40+00:00",
   "notice_en": "Early data from a small number of visitors. Before you start, check which licence or permit applies to your activity with the relevant local authority. The Arabic text is AI-written and should be reviewed by a native speaker.",
   "notice_ar": "بيانات أولية من عدد قليل من الزوار. قبل أن تبدأ، تحقق من الرخصة أو التصريح المطلوب لنشاطك لدى الجهة المحلية المختصة. النص العربي كُتب بالذكاء الاصطناعي ويحتاج إلى مراجعة من متحدث أصلي.",
   "kits": [
-    {
-      "key": "7fee88439aa8",
-      "title": "Family overnight desert camping and setup",
-      "count": 3,
-      "evidence": "emerging",
-      "tags": [
-        "camping_and_camps",
-        "accommodation",
-        "equipment_rental"
-      ],
-      "en": {
-        "title": "Family Overnight Desert Camping Setup",
-        "summary": "This idea is based on early data from a small number of 3 visitors looking for desert camping, accommodation, or equipment rental. Visitors expressed interest in safe family camping under the stars with traditional tents, dinner, and breakfast.",
-        "price_idea": "Visitors mentioned prices of AED 50 to 150 and AED 150 to 400 per person. Group pricing was also suggested at AED 200 to 500 per group.",
-        "best_time_and_place": "The preferred time is at night, located either anywhere in Al Dhafra or specifically around Liwa Oasis villages.",
-        "watch_out": "Keep in mind that this relies on early data from only 3 visitor requests. Group sizes vary, with interest coming from both pairs of 2 and groups of 6 or more.",
-        "start_small": [
-          "Rent out basic camping equipment to pairs of 2 or groups of 6 or more.",
-          "Offer simple setup services for night camping under the stars without constructing permanent buildings.",
-          "Package a basic overnight desert experience that includes traditional tent setup with dinner and breakfast."
-        ]
-      },
-      "ar": {
-        "title": "تجهيز مخيمات صحراوية عائلية للمبيت",
-        "summary": "تستند هذه الفكرة إلى بيانات أولية من عدد صغير يبلغ 3 زوار يطلبون التخييم الصحراوي أو الإقامة أو تأجير المعدات. أَبدى الزوار اهتماماً بالتخييم العائلي الآمن تحت النجوم مع خيام تقليدية وعشاء وإفطار.",
-        "price_idea": "ذكر الزوار أسعاراً تتراوح بين 50 إلى 150 درهماً و150 إلى 400 درهم للشخص. كما أُشير إلى سعر للمجموعة بين 200 إلى 500 درهم.",
-        "best_time_and_place": "الوقت المفضل هو الليل، في أي مكان في الظفرة أو في قرى واحة ليوا.",
-        "watch_out": "يرجى الأخذ بعين الاعتبار أن هذه البيانات مبنية على 3 طلبات فقط. تتفاوت أحجام المجموعات المهتمة بين شخصين ومجموعات تضم 6 أشخاص أو أكثر.",
-        "start_small": [
-          "قدّم خدمة تأجير معدات التخييم الأساسية لشخصين أو لمجموعات من 6 أشخاص أو أكثر.",
-          "وفر خدمة تجهيز بسيطة للتخييم الليلي تحت النجوم دون الحاجة لبناء أي منشآت جديدة.",
-          "صمم باقة مبيت صحراوية بسيطة تشمل تجهيز الخيام التقليدية مع وجبتي العشاء والإفطار."
-        ]
-      }
-    },
-    {
-      "key": "9eead70a6dc9",
-      "title": "Guided farm tours and local date tasting",
-      "count": 2,
-      "evidence": "early signal",
-      "tags": [
-        "farm_visits",
-        "local_products",
-        "cafe_and_coffee"
-      ],
-      "en": {
-        "title": "Guided Date Farm Tours in Liwa Oasis",
-        "summary": "This is early data from a small number of visitors. Two visitors asked for guided morning tours of local date farms with fresh Arabic coffee.",
-        "price_idea": "Visitors suggested prices under AED 50 per person or AED 50 to 150 per person.",
-        "best_time_and_place": "Visitors requested morning visits in Liwa Oasis villages.",
-        "watch_out": "This feedback comes from a small sample of only 2 visitors. Test your idea with a few guests before expanding.",
-        "start_small": [
-          "Invite guests to walk through your existing date palm farm.",
-          "Serve local date varieties along with fresh Arabic coffee.",
-          "Host small groups of 2 to 5 people at a time."
-        ]
-      },
-      "ar": {
-        "title": "جولات في مزارع التمور بواحة ليوا",
-        "summary": "هذه بيانات أولية مستمدة من عدد قليل من الزوار. طلب زائران الانضمام إلى جولات صباحية في مزارع التمور وتذوق الرطب مع القهوة العربية.",
-        "price_idea": "اقترح الزوار أسعاراً أقل من 50 درهماً للشخص، أو من 50 إلى 150 درهماً للشخص.",
-        "best_time_and_place": "طلب الزوار أن تكون الزيارات في الفترة الصباحية داخل قرى واحة ليوا.",
-        "watch_out": "هذه البيانات أولية وتستند إلى زائرين اثنين فقط. جرب فكرتك مع عدد محدود من الضيوف أولاً.",
-        "start_small": [
-          "استضف الزوار في جولة مشي داخل مزرعة النخيل الحالية لديك.",
-          "قدم أنواع التمور المحلية المتاحة مع القهوة العربية الطازجة.",
-          "استقبل مجموعات صغيرة تتكون من شخصين إلى 5 أشخاص."
-        ]
-      }
-    },
     {
       "key": "c15fa31172cd",
       "title": "Beachfront cabanas and coastal barbecue rentals",
@@ -83,27 +13,27 @@
         "camping_and_camps"
       ],
       "en": {
-        "title": "Coastal Barbecue and Cabana Rental Launch Kit",
-        "summary": "This kit is based on early data from a small group of just 2 visitors. They expressed interest in shaded beachfront cabanas, barbecue setups, and shower facilities.",
-        "price_idea": "Requested price bands are Under AED 50 per person and AED 50 to 150 per person.",
-        "best_time_and_place": "The requested place is Al Mughaira coast. Preferred times are in the evening or anytime.",
-        "watch_out": "Keep in mind this feedback comes from only 2 visitors. Some visitors specifically asked for shower facilities alongside barbecue equipment.",
+        "title": "Coastal Barbecue and Beachfront Equipment Rental",
+        "summary": "This idea is based on early data from a small number of visitors. Two visitors requested barbecue grills, shaded cabanas, and shower facilities along the coast.",
+        "price_idea": "Visitors indicated price points of Under AED 50 per person or AED 50 to 150 per person.",
+        "best_time_and_place": "The requested location is the Al Mughaira coast. Preferred times are in the evening or anytime.",
+        "watch_out": "Visitors specifically mentioned wanting shower facilities and shaded setups along with grill rentals. Be ready to serve group sizes ranging from 2 to 5 people.",
         "start_small": [
-          "Offer portable barbecue grill rentals for groups of 2 to 5 people on Al Mughaira coast.",
-          "Provide simple shaded equipment setups without constructing any new buildings.",
-          "Test your equipment rental service during the evening or anytime visitors arrive."
+          "Offer simple barbecue grill rentals for coastal visitors.",
+          "Provide portable shade setups for small beachfront groups.",
+          "Test equipment rental services for small groups of 2 to 5 people."
         ]
       },
       "ar": {
-        "title": "دليل إطلاق خدمة تأجير الكبائن والمشاوي الساحلية",
-        "summary": "يستند هذا الدليل إلى بيانات مبكرة من عدد صغير يبلغ زائرين اثنين فقط. أبدى الزوار اهتماماً بالكبائن الشاطئية المظللة ومعدات الشواء ومرافق الاستحمام.",
-        "price_idea": "فئات الأسعار المطلوبة هي أقل من 50 درهماً للشخص ومن 50 إلى 150 درهماً للشخص.",
-        "best_time_and_place": "المكان المطلوب هو ساحل المغيرة. الأوقات المفضلة هي في المساء أو في أي وقت.",
-        "watch_out": "يرجى الانتباه إلى أن هذه الآراء قادمة من زائرين اثنين فقط. كما طلب بعض الزوار وجود مرافق استحمام إلى جانب معدات الشواء.",
+        "title": "تأجير معدات الشواء والمظلات الشاطئية",
+        "summary": "تستند هذه الفكرة إلى بيانات أولية من عدد قليل من الزوار. طلب زائران استئجار شوايات ومظلات شاطئية ومرافق للاستحمام على الساحل.",
+        "price_idea": "أشار الزوار إلى فئات أسعار أقل من 50 درهماً للشخص أو من 50 إلى 150 درهماً للشخص.",
+        "best_time_and_place": "الموقع المطلوب هو ساحل المغيرة. الأوقات المفضلة هي المساء أو في أي وقت.",
+        "watch_out": "ذكر الزوار تحديداً الرغبة في توفر مرافق استحمام ومظلات إلى جانب تأجير الشوايات. احرص على تلبية احتياجات المجموعات بين شخصين و5 أشخاص.",
         "start_small": [
-          "قدّم خدمة تأجير شوايات باربكيو محمولة للمجموعات من شخصين إلى 5 أشخاص على ساحل المغيرة.",
-          "وفّر معدات جلسات مظللة بسيطة دون الحاجة لإنشاء أي مبانٍ جديدة.",
-          "جرب خدمة تأجير المعدات في فترة المساء أو في أي وقت يصل فيه الزوار."
+          "ابدأ بتأجير شوايات بسيطة لزوار الساحل.",
+          "وفر مظلات شاطئية محمولة للمجموعات الصغيرة.",
+          "جرب تقديم خدمات تأجير المعدات لمجموعات صغيرة تضم من 2 إلى 5 أشخاص."
         ]
       }
     },
@@ -117,27 +47,27 @@
         "desert_activities"
       ],
       "en": {
-        "title": "Local 4x4 Transport Launch Kit",
-        "summary": "This kit is based on early data from 2 visitors looking for local driver and 4x4 transport services. Visitors requested rides between hotels and desert locations or late-night trips.",
-        "price_idea": "Visitors asked for group prices between AED 200 to 500.",
-        "best_time_and_place": "The requested location is Liwa Village / Tal Moreeb. Preferred times are anytime and night.",
-        "watch_out": "Please note that this is early data collected from just 2 visitors.",
+        "title": "Local 4x4 driver and transport service",
+        "summary": "This offer provides 4x4 driver services for visitors moving between hotels and desert locations or needing late-night rides. Please note that this is early data based on a small number of visitors.",
+        "price_idea": "The recorded price is AED 200 to 500 per group.",
+        "best_time_and_place": "The requested places are Liwa Village and Tal Moreeb. Trips were requested anytime and at night for groups of 2 people.",
+        "watch_out": "This comes from early data of only 2 visitor wishes. Be prepared to handle late-night driving requests safely.",
         "start_small": [
-          "Use your existing 4x4 to transport visitors between hotels and desert locations.",
-          "Focus on serving small groups of 2 people arriving in small sedans.",
-          "Offer flexible driving times, including late-night transport services."
+          "Use your 4x4 to help visitors arriving in small sedans reach desert locations.",
+          "Offer transport for groups of 2 people between hotels and sites like Liwa Village.",
+          "Provide driver services during any time of day or night."
         ]
       },
       "ar": {
-        "title": "دليل إطلاق خدمة التنقل بسيارات 4x4",
-        "summary": "تعتمد هذه المعلومات على بيانات أولية من زائرين اثنين يبحثان عن سائقين محليين وسيارة 4x4. طلب الزوار التنقل بين الفنادق والمواقع الصحراوية أو خدمات السائق في وقت متأخر من الليل.",
-        "price_idea": "طلب الزوار أسعاراً للمجموعة تتراوح بين 200 إلى 500 درهم إماراتي.",
-        "best_time_and_place": "المكان المطلوب هو قرية ليوا / تل مرعب. الأوقات المفضلة هي في أي وقت وبالليل.",
-        "watch_out": "يرجى الإنتباه إلى أن هذه بيانات أولية تم جمعها من زائرين اثنين فقط.",
+        "title": "خدمة توصيل وسائق محلي بسيارة دفع رباعي",
+        "summary": "يوفر هذا العرض خدمات سائق بسيارة دفع رباعي للزوار للتنقل بين الفنادق والمواقع الصحراوية أو للتوصيل المتأخر ليلاً. يرجى العلم أن هذه بيانات أولية مستمدة من عدد صغير من الزوار.",
+        "price_idea": "السعر المذكور في البيانات هو من 200 إلى 500 درهم إماراتي للمجموعة.",
+        "best_time_and_place": "الأماكن المطلوبة هي قرية ليوا وتل مرعب. تشمل الأوقات المطلوبة أي وقت وفي الليل لمجموعات من شخصين.",
+        "watch_out": "تستند هذه المعلومات إلى بيانات أولية من رغبتين فقط للزوار. تتطلب بعض الطلبات التوافر لقيادة السيارة في وقت متأخر من الليل.",
         "start_small": [
-          "استخدم سيارتك الـ 4x4 الحالية لنقل الزوار بين الفنادق والمواقع الصحراوية.",
-          "ركز على تقديم الخدمة للمجموعات المكونة من شخصين والذين يصلون بسيارات صغيرة.",
-          "قدم مواعيد توصيل مرنة تتضمن خدمات القيادة المتأخرة ليلاً."
+          "استخدم سيارتك الدفع الرباعي لمساعدة الزوار القادمين بسيارات صغيرة في الوصول للمواقع الصحراوية.",
+          "قدم خدمة النقل لمجموعات من شخصين بين الفنادق ومواقع مثل قرية ليوا.",
+          "وفر خدمات السائق في أي وقت خلال النهار أو الليل."
         ]
       }
     },
@@ -151,27 +81,27 @@
         "camping_and_camps"
       ],
       "en": {
-        "title": "Camping Gear Rental Launch Kit",
-        "summary": "This guide is based on early data from a small number of visitors in Al Dhafra. Visitors asked to rent gear like warm winter sleeping bags and portable power stations for overnight desert stays.",
-        "price_idea": "One visitor suggested a group price band of Under AED 200. Specific per-person pricing is not known yet.",
-        "best_time_and_place": "The requested time is at night for groups of 3 to 5 people. Preferred locations include Liwa Village / Tal Moreeb and anywhere in Al Dhafra.",
-        "watch_out": "Keep in mind this feedback comes from early data representing only 2 visitor wishes. Test your offer carefully on a small scale before buying extra equipment.",
+        "title": "Camping gear and power station rental",
+        "summary": "Visitors are asking to rent warm winter sleeping bags and portable power stations for overnight desert stays. Please note that this is early data from a small number of visitors.",
+        "price_idea": "One request suggested a price under AED 200 per group. Other specific prices are not known yet.",
+        "best_time_and_place": "The requested time is at night for overnight stays. Key places include Liwa Village, Tal Moreeb, or anywhere in Al Dhafra.",
+        "watch_out": "This feedback comes from only 2 visitor wishes, so demand is early. Ensure all rented items are clean and fully working.",
         "start_small": [
-          "Begin by renting out camping items you already own, such as sleeping bags or a power station.",
-          "Offer your equipment to small groups of 3 to 5 people for nighttime use.",
-          "Keep costs low by starting without renting or constructing any new building."
+          "Gather any warm winter sleeping bags or portable power stations you already own.",
+          "Offer gear rentals to small groups of 3 to 5 people for night trips.",
+          "Deliver equipment to guests around Liwa Village, Tal Moreeb, or anywhere in Al Dhafra."
         ]
       },
       "ar": {
-        "title": "دليل إطلاق خدمة تأجير معدات التخييم",
-        "summary": "يعتمد هذا الدليل على بيانات أولية من عدد قليل من الزوار في الظفرة. طلب الزوار استئجار معدات مثل أكياس النوم الشتوية الدافئة ومحطات الطاقة المتنقلة للمبيت.",
-        "price_idea": "اقترح أحد الزوار فئة سعرية أقل من 200 درهم إماراتي للمجموعة. أسعار الأفراد غير معروفة بعد.",
-        "best_time_and_place": "الوقت المطلوب هو الليل للمجموعات من 3 إلى 5 أشخاص. تشمل الأماكن المطلوبة قرية ليوا / تل مرعب وأي مكان في الظفرة.",
-        "watch_out": "تذكر أن هذه البيانات أولية واستندت إلى طلبين فقط من الزوار. اختبر الخدمة بنطاق محدود قبل القيام بأي استثمارات جديدة.",
+        "title": "تأجير معدات التخييم ومحطات الطاقة",
+        "summary": "يطلب الزوار استئجار أكياس نوم شتوية دافئة ومحطات طاقة محمولة للإقامة الليلية في الصحراء. يرجى ملاحظة أن هذه بيانات أولية مستندة إلى عدد صغير من الزوار.",
+        "price_idea": "ذكر أحد الطلبات السعر بأقل من 200 درهم إماراتي للمجموعة. الأسعار المحددة الأخرى غير معروفة بعد.",
+        "best_time_and_place": "الوقت المطلوب هو في الليل للإقامات الليلية. تشمل الأماكن قرية ليوا، تل مرعب، وأي مكان في الظفرة.",
+        "watch_out": "تأتي هذه الأفكار من طلبين فقط من الزوار حتى الآن. حافظ على صيانة المعدات ونظافتها واختبر عرضك ببطء.",
         "start_small": [
-          "ابدأ بتأجير معدات التخييم التي تمتلكها بالفعل مثل أكياس النوم أو محطة الطاقة.",
-          "قدم خدماتك للمجموعات الصغيرة المكونة من 3 إلى 5 أشخاص لاستخدامها ليلاً.",
-          "حافظ على التكاليف منخفضة بالبدء دون الحاجة لاستئجار أو بناء أي مقر جديد."
+          "اجمع أكياس النوم الشتوية الدافئة أو محطات الطاقة المحمولة التي تملكها بالفعل.",
+          "اعرض تأجير المعدات للمجموعات الصغيرة المكونة من 3 إلى 5 أشخاص للرحلات الليلية.",
+          "سلم المعدات للضيوف قرب قرية ليوا، تل مرعب، أو أي مكان في الظفرة."
         ]
       }
     },
@@ -186,27 +116,96 @@
         "heritage_and_storytelling"
       ],
       "en": {
-        "title": "Local Photography and Heritage Guides Launch Kit",
-        "summary": "This kit is based on early data from just 2 visitor requests in Al Dhafra. Visitors asked for photography, heritage storytelling, and visitor guides.",
-        "price_idea": "Based on the facts, the only requested price band is free only.",
-        "best_time_and_place": "Services were requested anywhere in Al Dhafra. Preferred times are in the evening or anytime.",
-        "watch_out": "Please note this is early data from a small number of visitors. Requests came from both solo individuals and groups of 3 to 5 people.",
+        "title": "Local Photography and Heritage Guide Service",
+        "summary": "This offer provides local candid photography, heritage storytelling, and simple guides for historic forts and picnic spots across Al Dhafra. Please note this is early data from a small number of visitors.",
+        "price_idea": "The only price tier requested by visitors so far is Free only.",
+        "best_time_and_place": "Visitors asked for services anywhere in Al Dhafra, either in the evening or anytime, for solo travelers or groups of 3 to 5.",
+        "watch_out": "This feedback comes from a small sample of only 2 visitor wishes. One visitor specifically requested a free service.",
         "start_small": [
-          "Offer candid photography for solo visitors or small groups of 3 to 5 people.",
-          "Make a simple map or guide book of historic forts, viewpoints, and safe picnic spots.",
-          "Share local heritage stories and visitor information for self-guided road trips."
+          "Offer candid photography sessions to solo travelers or small groups of 3 to 5 people.",
+          "Create a simple map showing historic forts, viewpoints, and safe picnic spots.",
+          "Share local heritage stories with visitors during evening trips."
         ]
       },
       "ar": {
-        "title": "دليل إطلاق خدمات التصوير والتراث المحلي",
-        "summary": "يعتمد هذا الدليل على بيانات أولية من طلبي زائرين فقط في الظفرة. طلب الزوار خدمات التصوير الفوتوغرافي وسرد التراث وأدلة الإرشادات.",
-        "price_idea": "بناءً على الحقائق، فئة السعر الوحيدة المطلوبة هي مجانًا فقط.",
-        "best_time_and_place": "تم طلب الخدمات في أي مكان في الظفرة. وكانت الأوقات المطلوبة هي المساء أو أي وقت.",
-        "watch_out": "يرجى الانتباه إلى أن هذه بيانات أولية من عدد قليل من الزوار. شملت الطلبات أفرادًا بمفردهم ومجموعات من 3 إلى 5 أشخاص.",
+        "title": "خدمة التصوير المحلي والإرشاد التراثي",
+        "summary": "يقدم هذا العرض تصويرًا محليًا عفوياً وإرشاداً تراثياً مع أدلة بسيطة للحصون التاريخية وأماكن التنزه في الظفرة. يرجى العلم أن هذه بيانات أولية مستمدة من عدد صغير من الزوار.",
+        "price_idea": "فئة السعر الوحيدة التي طلبها الزوار حتى الآن هي مجاني فقط.",
+        "best_time_and_place": "طلب الزوار الخدمات في أي مكان في الظفرة، خلال المساء أو في أي وقت، سواء للأفراد أو المجموعات من 3 إلى 5 أشخاص.",
+        "watch_out": "هذه الملاحظات مستمدة من أمنيتين فقط من أماني الزوار. كما أن أحد الزوار طلب خدمة مجانية.",
         "start_small": [
-          "تقديم تصوير عفوي للمسافرين بمفردهم أو للمجموعات من 3 إلى 5 أشخاص.",
-          "إعداد خريطة بسيطة أو دليل يوضح القلاع التاريخية، والمطلات، وأماكن التنزه الآمنة.",
-          "مشاركة القصص التراثية والمعلومات للرحلات البرية ذاتية التوجيه."
+          "تقديم جلسات تصوير عفوي للمسافرين بمفردهم أو المجموعات الصغيرة المكونة من 3 إلى 5 أشخاص.",
+          "إعداد خريطة بسيطة توضح الحصون التاريخية والمطلات وأماكن التنزه الآمنة.",
+          "مشاركة القصص التراثية والمعلومات المحلية مع الزوار خلال الجولات المسائية."
+        ]
+      }
+    },
+    {
+      "key": "de233757cf2c",
+      "title": "Local food picnic boxes and coffee stops",
+      "count": 2,
+      "evidence": "early signal",
+      "tags": [
+        "local_products",
+        "restaurant_and_catering",
+        "cafe_and_coffee"
+      ],
+      "en": {
+        "title": "Local food picnic boxes and roadside coffee",
+        "summary": "This offer is based on early data from a small sample of 2 visitors. People asked for pre-packed desert picnic boxes with local food items and good coffee along the road to Liwa.",
+        "price_idea": "Visitors suggested prices under AED 50 per person.",
+        "best_time_and_place": "The main locations requested are along the road to Liwa and in Liwa Oasis villages during the morning.",
+        "watch_out": "These ideas come from only 2 visitor wishes so far. Keep your starting costs low while testing interest.",
+        "start_small": [
+          "Prepare a few pre-packed picnic boxes with local dates, honey, or farm goods at home.",
+          "Offer coffee and fresh picnic boxes to solo travelers and pairs during morning hours.",
+          "Test selling along the road to Liwa or in Liwa Oasis villages without building a new shop."
+        ]
+      },
+      "ar": {
+        "title": "صناديق نزهات الأطعمة المحلية ومحطات القهوة",
+        "summary": "تستند هذه الفكرة إلى بيانات أولية من جمع معلومات 2 من الزوار فقط. طلب الزوار صناديق نزهات صحراوية معبأة مسبقاً تحتوي على أطعمة محلية وقهوة جيدة على الطريق إلى ليوا.",
+        "price_idea": "أشار الزوار إلى فئة أسعار أقل من 50 درهماً للشخص الواحد.",
+        "best_time_and_place": "الأوقات المطلوبة هي الفترة الصباحية في قرى واحة ليوا وعلى الطريق إلى ليوا.",
+        "watch_out": "هذه البيانات مستمدة من أمنيتين فقط للزوار. تجنب التكاليف الكبيرة حتى تتأكد من حجم الطلب.",
+        "start_small": [
+          "جهّز عدداً قليلاً من صناديق النزهات المعبأة مسبقاً باستخدام المنتجات المحلية مثل التمور والعسل.",
+          "قدّم القهوة وصناديق النزهات للمسافرين بمفردهم أو في أزواج خلال أوقات الصباح.",
+          "جرب بيع منتجاتك على الطريق إلى ليوا أو في قرى واحة ليوا دون الحاجة لبناء منفذ جديد."
+        ]
+      }
+    },
+    {
+      "key": "381c81e293da",
+      "title": "Desert sandboarding and adventure gear rentals",
+      "count": 2,
+      "evidence": "early signal",
+      "tags": [
+        "desert_activities",
+        "equipment_rental"
+      ],
+      "en": {
+        "title": "Desert Sandboarding and Adventure Gear Rentals",
+        "summary": "This offer provides desert activities like sunset sandboarding and equipment rentals such as vehicle recovery boards. Please note that this is early data based on a small number of 2 visitors.",
+        "price_idea": "Visitors suggested prices Under AED 50 per person.",
+        "best_time_and_place": "The requested places are Liwa Village and Tal Moreeb. Preferred times are morning and evening.",
+        "watch_out": "Keep in mind this feedback comes from only 2 visitors. Their group sizes were either solo travelers or pairs of 2.",
+        "start_small": [
+          "Offer sunset sandboarding sessions using a few boards.",
+          "Rent out basic adventure gear like vehicle recovery boards.",
+          "Take bookings for morning or evening trips in key desert spots."
+        ]
+      },
+      "ar": {
+        "title": "تأجير معدات المغامرات والتزلج على الرمال الصحراوية",
+        "summary": "يقدم هذا العرض أنشطة صحراوية مثل التزلج على الرمال عند الغروب وتأجير معدات مثل ألواح إنقاذ السيارات. هذه بيانات أولية مستمدة من عدد صغير يبلغ زائرين اثنين فقط.",
+        "price_idea": "أبدى الزوار اهتمامًا بفئة أسعار أقل من 50 درهمًا إماراتيًا للشخص.",
+        "best_time_and_place": "الأماكن المطلوبة هي قرية ليوا وتل مرعب. الأوقات المفضلة هي الصباح والمساء.",
+        "watch_out": "يرجى الانتباه إلى أن هذه البيانات جمعت من زائرين اثنين فقط. شملت الطلبات أفرادًا ومجموعات من شخصين.",
+        "start_small": [
+          "تقديم جلسات تزلج على الرمال عند الغروب باستخدام معدات بسيطة.",
+          "تأجير معدات المغامرات الأساسية مثل ألواح إنقاذ السيارات.",
+          "استقبال الطلبات للرحلات الصباحية أو المسائية في المواقع الصحراوية."
         ]
       }
     }
