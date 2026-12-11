@@ -42,7 +42,10 @@ INPUT:
 
 
 def loads(text):
-    return json.loads(re.sub(r"^```(?:json)?\s*|\s*```$", "", text.strip()))
+    text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text.strip())
+    start = text.find("{")
+    data, _ = json.JSONDecoder().raw_decode(text[start:] if start != -1 else text)
+    return data
 
 
 def top(values, n=3):

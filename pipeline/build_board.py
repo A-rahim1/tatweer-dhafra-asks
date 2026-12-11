@@ -43,6 +43,7 @@ def assign_themes(wishes):
     by_n = {i + 1: w for i, w in enumerate(wishes)}
     payload = [{"n": n, "text": w["wish_clean"], "category": w["category"]} for n, w in by_n.items()]
     assignment = {}
+    grouped = True
     try:
         text, model = ask_gemini(THEME_PROMPT + json.dumps(payload, ensure_ascii=False),
                                  json_mode=True, timeout=60)
@@ -53,11 +54,12 @@ def assign_themes(wishes):
                     assignment[n] = title
         print(f"  grouped with {model}")
     except Exception as err:
+        grouped = False
         print("  grouping failed, using categories instead:", err)
     for n, w in by_n.items():
         if n not in assignment:  # fallback: theme = category
             assignment[n] = w["category"].replace("_", " ").capitalize()
-    return by_n, assignment
+    return by_n, assignment, grouped
 
 
 def wish_ref(wish_id):
@@ -104,7 +106,7 @@ def main():
         except ValueError:
             pass
 
-    by_n, theme_of = assign_themes(wishes)
+    by_n, theme_of, grouped = assign_themes(wishes)
 
     rows = []
     for n, w in by_n.items():
@@ -142,7 +144,7 @@ def main():
 
     board = {
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "source_hash": fp,
+        "source_hash": fp if grouped else "",  # empty means: try the AI grouping again next run
         "note": "Early data from a small group of visitors. Indicative, not representative.",
         "total": len(rows),
         "offers_total": sum(r["offers"] for r in rows),
