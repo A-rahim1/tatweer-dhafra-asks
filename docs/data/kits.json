@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T19:54:24+00:00",
+  "generated_at": "2026-12-11T04:32:27+00:00",
   "notice_en": "Early data from a small number of visitors. Before you start, check which licence or permit applies to your activity with the relevant local authority. The Arabic text is AI-written and should be reviewed by a native speaker.",
   "notice_ar": "بيانات أولية من عدد قليل من الزوار. قبل أن تبدأ، تحقق من الرخصة أو التصريح المطلوب لنشاطك لدى الجهة المحلية المختصة. النص العربي كُتب بالذكاء الاصطناعي ويحتاج إلى مراجعة من متحدث أصلي.",
   "kits": [
@@ -78,6 +78,42 @@
       }
     },
     {
+      "key": "3382f7a4dd02",
+      "title": "Transportation and Road Travel Assistance",
+      "count": 5,
+      "evidence": "emerging",
+      "tags": [
+        "transport_and_driver",
+        "public_service",
+        "desert_activities",
+        "other"
+      ],
+      "en": {
+        "title": "Local 4x4 Desert Transport and Driver Service",
+        "summary": "Visitors asked for local 4x4 drivers, shuttles, and late-night travel assistance in Al Dhafra. Please note that this is early data based on a small number of 5 visitors.",
+        "price_idea": "Requested prices per person range from Free only, Under AED 50, to AED 50 to 150. Prices per group range from Free only to AED 200 to 500.",
+        "best_time_and_place": "Popular places include Liwa Village / Tal Moreeb, Madinat Zayed, and the road to Liwa. Trips were requested anytime, including morning and night.",
+        "watch_out": "Some visitors asked for complex options like mobile EV chargers or roadside rest areas. Avoid heavy costs by sticking to basic driver services that need no new infrastructure.",
+        "start_small": [
+          "Offer local driver services using your existing 4x4 for visitors arriving in small sedans.",
+          "Focus your initial trips around Liwa Village, Tal Moreeb, and Madinat Zayed.",
+          "Take bookings for solo travelers or small groups of 2 to 5 people."
+        ]
+      },
+      "ar": {
+        "title": "خدمة السائق والتنقل المحلي بالدفع الرباعي",
+        "summary": "طلب الزوار سائقين محليين بسيارات دفع رباعي وتنقلات ليلية في الظفرة. يرجى العلم أن هذه بيانات مبكرة مبنية على عدد صغير يبلغ 5 زوار فقط.",
+        "price_idea": "تراوحت الأسعار المطلوبة للفرد بين مجاني، وأقل من 50 درهماً، و50 إلى 150 درهماً. وتراوحت للمجموعة بين مجاني و200 إلى 500 درهم.",
+        "best_time_and_place": "أبرز المواقع المطلوبة هي قرية ليوا / تل مرعب، ومدينة زايد، والطريق إلى ليوا. وشملت الأوقات المطلوبة أي وقت، والصباح، والليل.",
+        "watch_out": "طلب بعض الزوار خدمات معقدة مثل شواحن السيارات الكهربائية المتنقلة واستراحات الطرق. تجنب التكاليف العالية بالتركيز على خدمات التوصيل البسيطة دون الحاجة لبناء منشآت جديدة.",
+        "start_small": [
+          "قدم خدمة سائق محلي باستخدام سيارتك الرباعية الحالية لنقل الزوار القادمين بسيارات صغيرة.",
+          "ركز رحلاتك الأولى بين قرية ليوا وتل مرعب ومدينة زايد.",
+          "استقبل الحجوزات للمسافرين بمفردهم أو المجموعات الصغيرة من شخصين إلى 5 أشخاص."
+        ]
+      }
+    },
+    {
       "key": "dbb2c0cf8275",
       "title": "Family Camping and Beachfront Accommodations",
       "count": 4,
@@ -113,81 +149,9 @@
       }
     },
     {
-      "key": "113b433dfa0a",
-      "title": "Roadside Rest Stops and Transit Amenities",
+      "key": "8347b9506f3a",
+      "title": "Desert Adventure and Sandboarding Activities",
       "count": 4,
-      "evidence": "emerging",
-      "tags": [
-        "public_service",
-        "transport_and_driver",
-        "cafe_and_coffee"
-      ],
-      "en": {
-        "title": "Roadside Coffee, Rest Stops, and Transport Services",
-        "summary": "This is early data from a small number of 4 visitors looking for transit amenities and local transport. People expressed interest in good roadside coffee, play areas, late-night drivers, and desert shuttles.",
-        "price_idea": "Per-person pricing options requested were Free only or Under AED 50. Group pricing options were Free only or AED 200 to 500.",
-        "best_time_and_place": "Key locations mentioned include On the road to Liwa, Madinat Zayed, and Liwa Village / Tal Moreeb. Popular times are morning, night, or anytime.",
-        "watch_out": "Keep in mind this feedback represents early input from only 4 visitors. Needs vary from free public rest facilities to paid driver services.",
-        "start_small": [
-          "Sell quality coffee to travelers along the road to Liwa using simple setup.",
-          "Offer local driver services during late-night hours for individuals or small groups.",
-          "Provide direct shuttle transfers connecting the rail station to the desert area."
-        ]
-      },
-      "ar": {
-        "title": "خدمات الاستراحة والقهوة والنقل على الطريق",
-        "summary": "هذه بيانات مبكرة مأخوذة من عدد صغير يبلغ 4 زوار يبحثون عن خدمات الطرق والنقل. عبر الزوار عن رغبتهم في قهوة جيدة ومناطق لعب وسائقين في الليل وحافلات للصحراء.",
-        "price_idea": "نطاقات الأسعار الفردية المذكورة هي مجاني فقط أو أقل من 50 درهماً. أما أسعار المجموعات فهي مجاني فقط أو 200 إلى 500 درهم.",
-        "best_time_and_place": "أبرز المواقع هي على الطريق إلى ليوا ومدينة زايد وقرية ليوا / تل مرعب. الأوقات المفضلة هي الصباح والليل أو في أي وقت.",
-        "watch_out": "تذكر أن هذه الآراء هي بيانات أولية من 4 زوار فقط. تتنوع الطلبات بين خدمات استراحة مجانية ورحلات نقل مدفوعة.",
-        "start_small": [
-          "تقديم وبيع القهوة للمسافرين على الطريق إلى ليوا باستخدام معدات بسيطة.",
-          "توفير خدمة سائق محلي في ساعات الليل المتأخرة للأفراد والمجموعات الصغيرة.",
-          "تسيير رحلات نقل مباشرة بين محطة القطار والمنطقة الصحراوية."
-        ]
-      }
-    },
-    {
-      "key": "7e38836bfa59",
-      "title": "Desert Transportation and Driving Support",
-      "count": 3,
-      "evidence": "emerging",
-      "tags": [
-        "desert_activities",
-        "transport_and_driver",
-        "equipment_rental",
-        "public_service",
-        "other"
-      ],
-      "en": {
-        "title": "4x4 Desert Transport and Driver Support",
-        "summary": "Visitors requested 4x4 driver transport between hotels and desert spots, vehicle recovery board rentals, and mobile EV charging services. This offer helps guests navigate sand locations safely.",
-        "price_idea": "Reported price bands include Under AED 50 or AED 50 to 150 per person, and AED 200 to 500 per group.",
-        "best_time_and_place": "Requests came from Liwa Village / Tal Moreeb, mostly anytime or during the morning.",
-        "watch_out": "Keep in mind that this is early data from a small number of visitors. Make sure your vehicle is fully ready for off-road driving.",
-        "start_small": [
-          "Offer local 4x4 rides between hotels and desert locations using your existing vehicle.",
-          "Rent out vehicle recovery boards to drivers venturing onto the sand.",
-          "Provide mobile EV charging assistance at popular desert gathering points."
-        ]
-      },
-      "ar": {
-        "title": "خدمات التنقل والمساعدة في القيادة الصحراوية",
-        "summary": "طلب زوار سائقين محليين بسيارات دفع رباعي للتنقل بين الفنادق والصحراء، واستئجار ألواح إنقاذ المركبات، وشحن السيارات الكهربائية. تساعد هذه الخدمات الزوار على التنقل بسهولة وأمان في الصحراء.",
-        "price_idea": "شملت فئات الأسعار المذكورة أقل من 50 درهماً أو من 50 إلى 150 درهماً للشخص، ومن 200 إلى 500 درهم للمجموعة.",
-        "best_time_and_place": "تركزت الطلبات في قرية ليوا / تل مرعب، وكان التوقيت المفصل في الصباح أو في أي وقت.",
-        "watch_out": "يرجى العلم أن هذه بيانات أولية جمعت من عدد قليل من الزوار. احرص على التأكد من جاهزية مركبتك للقيادة في الرمل.",
-        "start_small": [
-          "قدم رحلات بسيارتك الدفع الرباعي الحالية بين الفنادق والمواقع الصحراوية.",
-          "قم بتأجير ألواح إنقاذ المركبات للسائقين المتجهين إلى الرمل.",
-          "وفر خدمة شحن متحركة للسيارات الكهربائية في أماكن التجمع الصحراوية."
-        ]
-      }
-    },
-    {
-      "key": "901faaffd70b",
-      "title": "Sandboarding and Desert Adventure Activities",
-      "count": 3,
       "evidence": "emerging",
       "tags": [
         "desert_activities",
@@ -196,27 +160,63 @@
         "wellness_and_quiet"
       ],
       "en": {
-        "title": "Sandboarding and Desert Adventure Activities in Liwa",
-        "summary": "This is early data from a small number of 3 visitors looking for desert experiences. Visitors requested sunset sandboarding, safe dune climbing guides, and quiet morning walks for ladies.",
-        "price_idea": "Visitors suggested prices Under AED 50 or between AED 50 to 150 per person.",
-        "best_time_and_place": "The requested location is Liwa Village / Tal Moreeb. Preferred times are the afternoon and evening, along with morning walking sessions.",
-        "watch_out": "Keep in mind that this information comes from a very small group of 3 visitors. Always focus on basic safety when guiding visitors on the dunes.",
+        "title": "Desert Sandboarding and Dune Activities in Liwa",
+        "summary": "This is early data from a small number of 4 visitors. Visitors expressed interest in sandboarding, equipment rental, guided dune walks, and short lesson sessions.",
+        "price_idea": "Visitors suggested per-person prices of Under AED 50 or AED 50 to 150.",
+        "best_time_and_place": "All 4 requests were for Liwa Village / Tal Moreeb. Evenings were the most requested time, followed by mornings and afternoons.",
+        "watch_out": "Group sizes were small, ranging from solo travelers to groups of 3 to 5 people. Pay attention to specific requests like ladies-only morning walk sessions.",
         "start_small": [
-          "Offer simple sandboarding equipment rental or hourly dune climbing guidance.",
-          "Focus on serving solo visitors or small groups of 3 to 5 people.",
-          "Organize quiet morning group walks or evening desert sessions without building new structures."
+          "Rent out sandboards or vehicle recovery boards directly to visitors.",
+          "Offer a one-hour guide service to teach beginners how to safely sandboard smaller dunes.",
+          "Host a quiet morning dune walk session to view the red sand dunes."
         ]
       },
       "ar": {
-        "title": "أنشطة التزلج على الرمال والمغامرات الصحراوية",
-        "summary": "هذه بيانات أولية مستمدة من عدد صغير يبلغ 3 زوار يبحثون عن تجارب صحراوية. طلب الزوار التزلج على الرمال عند الغروب، ومرشداً لتسلق الكثبان، ومشياً صباحياً هادئاً للنساء.",
-        "price_idea": "أشار الزوار إلى فئات أسعار أقل من 50 درهماً أو من 50 إلى 150 درهماً للشخص الواحد.",
-        "best_time_and_place": "المكان المفضل هو قرية ليوا / تل مرعب. الأوقات المطلوبة هي المساء وما بعد الظهيرة بالإضافة إلى الفترة الصباحية.",
-        "watch_out": "تذكر أن هذه البيانات جمعت من عينة صغيرة جداً تضم 3 زوار فقط. احرص دائماً على أساليب السلامة عند تعليم الزوار كيفية تسلق الكثبان والتزلج.",
+        "title": "أنشطة التزلج على الرمال والمغامرات الصحراوية في ليوا",
+        "summary": "هذه بيانات أولية مستمدة من عدد صغير من الزوار يبلغ 4 زوار فقط. أبدى الزوار اهتمامهم بالتزلج على الرمال وتأجير المعدات وجولات المشي والإرشاد البسيط.",
+        "price_idea": "الأسعار المقترحة من الزوار هي أقل من 50 درهماً أو من 50 إلى 150 درهماً للشخص الواحد.",
+        "best_time_and_place": "تركزت جميع الطلبات في قرية ليوا / تل مرعب. وكان الفترات المسائية هي الأكثر طلباً، يليها الصباح وما بعد الظهيرة.",
+        "watch_out": "تراوحت أحجام المجموعات بين زائر فردي ومجموعات تضم من 3 إلى 5 أشخاص. يرجى مراعاة الطلبات الخاصة مثل الأنشطة المخصصة للسيدات فقط.",
         "start_small": [
-          "قدّم خدمة تأجير معدات التزلج أو الإرشاد لساعة واحدة لتسلق الكثبان.",
-          "ركز على استضافة الزوار بمفردهم أو المجموعات الصغيرة من 3 إلى 5 أشخاص.",
-          "نظّم جولات مشي صحراوية هادئة في الصباح أو المساء دون الحاجة لإنشاء مبانٍ جديدة."
+          "تأجير ألواح التزلج على الرمال أو ألواح سحب السيارات للزوار.",
+          "تقديم خدمة مرشد لمدة ساعة لتعليم التزلج الآمن وصعود الكثبان الصغيرة.",
+          "تنظيم جولة مشي صباحية هادئة مخصصة للسيدات لمشاهدة الكثبان الحمراء."
+        ]
+      }
+    },
+    {
+      "key": "973ad0ebe095",
+      "title": "Bedouin Culture and Stargazing Experiences",
+      "count": 2,
+      "evidence": "early signal",
+      "tags": [
+        "heritage_and_storytelling",
+        "desert_activities",
+        "tour_guide",
+        "equipment_rental"
+      ],
+      "en": {
+        "title": "Bedouin Desert Stargazing and Storytelling",
+        "summary": "This is early data from a small number of visitors. People are asking for night experiences with campfires, storytelling, and telescopes to learn about Bedouin star navigation.",
+        "price_idea": "Visitor requests suggest a price band between Under AED 50 and AED 50 to 150 per person.",
+        "best_time_and_place": "Visitors want this at night, anywhere in Al Dhafra or Liwa Village / Tal Moreeb.",
+        "watch_out": "Remember this is early feedback from just 2 visitor wishes, so keep your initial costs very low.",
+        "start_small": [
+          "Offer guided heritage storytelling around a campfire at night.",
+          "Rent out telescopes for one night of desert stargazing.",
+          "Guide small groups on desert safaris in Al Dhafra."
+        ]
+      },
+      "ar": {
+        "title": "تجربة النجوم والتراث البدوي في الصحراء",
+        "summary": "هذه بيانات مبكرة من عدد قليل من الزوار. يطلب الزوار تجارب ليلية تتضمن جلسات نار المخيم، ورواية القصص، وتلسكوبات للتعرف على الملاحة بالنجوم البدوية.",
+        "price_idea": "تشير طلبات الزوار إلى نطاق سعر يتراوح بين أقل من 50 درهماً و50 إلى 150 درهماً إماراتياً للشخص الواحد.",
+        "best_time_and_place": "يريد الزوار هذه التجربة في الليل، في أي مكان في الظفرة أو قرية ليوا وتل مرعب.",
+        "watch_out": "تذكر أن هذه ملاحظات مبكرة من رغبتين فقط للزوار، لذا حافظ على تكاليفك الأولية منخفضة جداً.",
+        "start_small": [
+          "قدم قصص التراث الإرشادي حول نار المخيم في الليل.",
+          "قم بتأجير التلسكوبات لمدة ليلة واحدة لمراقبة النجوم في الصحراء.",
+          "أرشد المجموعات الصغيرة في رحلات سفاري صحراوية في الظفرة."
         ]
       }
     }

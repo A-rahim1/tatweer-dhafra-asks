@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T19:52:21+00:00",
-  "source_hash": "d3b8181868228408",
+  "generated_at": "2026-12-11T04:31:52+00:00",
+  "source_hash": "aed9cc4aba382e40",
   "note": "Early data from a small group of visitors. Indicative, not representative.",
   "total": 36,
-  "offers_total": 0,
+  "offers_total": 3,
   "offers_verified": 0,
   "by_category": {
     "stay_and_camping": 10,
@@ -77,7 +77,7 @@
   },
   "themes": [
     {
-      "title": "Camping Equipment Rental and Facilities",
+      "title": "Camping Gear Rental and Facilities",
       "count": 6,
       "offers": 0,
       "evidence": "emerging",
@@ -142,9 +142,70 @@
       }
     },
     {
-      "title": "Family Camping and Beachfront Accommodations",
+      "title": "Transportation and Road Travel Assistance",
+      "count": 5,
+      "offers": 1,
+      "evidence": "emerging",
+      "tags": {
+        "transport_and_driver": 3,
+        "public_service": 3,
+        "desert_activities": 1,
+        "other": 1
+      },
+      "places": {
+        "Liwa Village / Tal Moreeb": 3,
+        "On the road to Liwa": 1,
+        "Madinat Zayed": 1
+      },
+      "times": {
+        "anytime": 3,
+        "night": 1,
+        "morning": 1
+      },
+      "groups": {
+        "2": 2,
+        "Solo": 2,
+        "3 to 5": 1
+      },
+      "prices": {
+        "Free only": 1,
+        "AED 50 to 150": 1,
+        "Under AED 50": 1
+      }
+    },
+    {
+      "title": "Desert Adventure and Sandboarding Activities",
       "count": 4,
       "offers": 0,
+      "evidence": "emerging",
+      "tags": {
+        "desert_activities": 4,
+        "equipment_rental": 3,
+        "tour_guide": 2,
+        "wellness_and_quiet": 1
+      },
+      "places": {
+        "Liwa Village / Tal Moreeb": 4
+      },
+      "times": {
+        "evening": 2,
+        "morning": 1,
+        "afternoon": 1
+      },
+      "groups": {
+        "3 to 5": 2,
+        "Solo": 1,
+        "2": 1
+      },
+      "prices": {
+        "Under AED 50": 3,
+        "AED 50 to 150": 1
+      }
+    },
+    {
+      "title": "Family Camping and Beachfront Accommodations",
+      "count": 4,
+      "offers": 1,
       "evidence": "emerging",
       "tags": {
         "camping_and_camps": 4,
@@ -171,92 +232,7 @@
       }
     },
     {
-      "title": "Roadside Rest Stops and Transit Amenities",
-      "count": 4,
-      "offers": 0,
-      "evidence": "emerging",
-      "tags": {
-        "public_service": 2,
-        "transport_and_driver": 2,
-        "cafe_and_coffee": 1
-      },
-      "places": {
-        "On the road to Liwa": 2,
-        "Liwa Village / Tal Moreeb": 1,
-        "Madinat Zayed": 1
-      },
-      "times": {
-        "morning": 2,
-        "anytime": 1,
-        "night": 1
-      },
-      "groups": {
-        "Solo": 2,
-        "3 to 5": 1,
-        "2": 1
-      },
-      "prices": {
-        "Under AED 50": 2,
-        "Free only": 1
-      }
-    },
-    {
-      "title": "Desert Transportation and Driving Support",
-      "count": 3,
-      "offers": 0,
-      "evidence": "emerging",
-      "tags": {
-        "desert_activities": 2,
-        "transport_and_driver": 1,
-        "equipment_rental": 1,
-        "public_service": 1,
-        "other": 1
-      },
-      "places": {
-        "Liwa Village / Tal Moreeb": 3
-      },
-      "times": {
-        "anytime": 2,
-        "morning": 1
-      },
-      "groups": {
-        "2": 2,
-        "Solo": 1
-      },
-      "prices": {
-        "Under AED 50": 1,
-        "AED 50 to 150": 1
-      }
-    },
-    {
-      "title": "Sandboarding and Desert Adventure Activities",
-      "count": 3,
-      "offers": 0,
-      "evidence": "emerging",
-      "tags": {
-        "desert_activities": 3,
-        "equipment_rental": 2,
-        "tour_guide": 2,
-        "wellness_and_quiet": 1
-      },
-      "places": {
-        "Liwa Village / Tal Moreeb": 3
-      },
-      "times": {
-        "evening": 2,
-        "afternoon": 1
-      },
-      "groups": {
-        "3 to 5": 2,
-        "Solo": 1
-      },
-      "prices": {
-        "Under AED 50": 2,
-        "AED 50 to 150": 1
-      }
-    },
-    {
-      "title": "Photography and Heritage Road Trip Guides",
+      "title": "Photography Services and Heritage Guides",
       "count": 2,
       "offers": 0,
       "evidence": "early signal",
@@ -278,6 +254,32 @@
       },
       "prices": {
         "Free only": 1
+      }
+    },
+    {
+      "title": "Traditional Workshops with Local Artisans",
+      "count": 2,
+      "offers": 0,
+      "evidence": "early signal",
+      "tags": {
+        "home_food_and_bnb": 1,
+        "cultural_food": 1,
+        "heritage_and_storytelling": 1,
+        "crafts_and_souvenirs": 1
+      },
+      "places": {
+        "Ghayathi": 2
+      },
+      "times": {
+        "anytime": 1,
+        "afternoon": 1
+      },
+      "groups": {
+        "Solo": 1,
+        "3 to 5": 1
+      },
+      "prices": {
+        "AED 50 to 150": 2
       }
     },
     {
@@ -308,32 +310,6 @@
       }
     },
     {
-      "title": "Traditional Cooking and Craft Workshops",
-      "count": 2,
-      "offers": 0,
-      "evidence": "early signal",
-      "tags": {
-        "home_food_and_bnb": 1,
-        "cultural_food": 1,
-        "heritage_and_storytelling": 1,
-        "crafts_and_souvenirs": 1
-      },
-      "places": {
-        "Ghayathi": 2
-      },
-      "times": {
-        "anytime": 1,
-        "afternoon": 1
-      },
-      "groups": {
-        "Solo": 1,
-        "3 to 5": 1
-      },
-      "prices": {
-        "AED 50 to 150": 2
-      }
-    },
-    {
       "title": "Camel Feeding and Farm Visits for Kids",
       "count": 2,
       "offers": 0,
@@ -357,7 +333,49 @@
       }
     },
     {
-      "title": "Coastal Fishing Lessons and Activities",
+      "title": "Roadside Coffee and Refreshments",
+      "count": 1,
+      "offers": 1,
+      "evidence": "early signal",
+      "tags": {
+        "cafe_and_coffee": 1
+      },
+      "places": {
+        "On the road to Liwa": 1
+      },
+      "times": {
+        "morning": 1
+      },
+      "groups": {
+        "Solo": 1
+      },
+      "prices": {
+        "Under AED 50": 1
+      }
+    },
+    {
+      "title": "Handmade Souvenirs and Crafts Shopping",
+      "count": 1,
+      "offers": 0,
+      "evidence": "early signal",
+      "tags": {
+        "crafts_and_souvenirs": 1
+      },
+      "places": {
+        "Madinat Zayed": 1
+      },
+      "times": {
+        "afternoon": 1
+      },
+      "groups": {
+        "Solo": 1
+      },
+      "prices": {
+        "Under AED 50": 1
+      }
+    },
+    {
+      "title": "Fishing Lessons from the Pier",
       "count": 1,
       "offers": 0,
       "evidence": "early signal",
@@ -374,27 +392,6 @@
       },
       "groups": {
         "2": 1
-      },
-      "prices": {
-        "Under AED 50": 1
-      }
-    },
-    {
-      "title": "Handmade Souvenirs Shopping",
-      "count": 1,
-      "offers": 0,
-      "evidence": "early signal",
-      "tags": {
-        "crafts_and_souvenirs": 1
-      },
-      "places": {
-        "Madinat Zayed": 1
-      },
-      "times": {
-        "afternoon": 1
-      },
-      "groups": {
-        "Solo": 1
       },
       "prices": {
         "Under AED 50": 1
@@ -461,7 +458,7 @@
     {
       "theme": "Family Camping and Beachfront Accommodations",
       "ref": "105ca4f3f1",
-      "offers": 0,
+      "offers": 1,
       "offers_verified": 0,
       "wish": "Rent a shaded beachfront cabana with a barbecue setup and shower facilities for a family evening by the water.",
       "category": "stay_and_camping",
@@ -477,9 +474,9 @@
       "date": "2026-12-08"
     },
     {
-      "theme": "Desert Transportation and Driving Support",
+      "theme": "Transportation and Road Travel Assistance",
       "ref": "855a47cbd3",
-      "offers": 0,
+      "offers": 1,
       "offers_verified": 0,
       "wish": "Hire a local driver with a 4x4 to travel between hotels and desert locations when arriving in a small sedan.",
       "category": "transport_and_access",
@@ -495,7 +492,7 @@
       "date": "2026-12-08"
     },
     {
-      "theme": "Camping Equipment Rental and Facilities",
+      "theme": "Camping Gear Rental and Facilities",
       "ref": "4c7cd04efc",
       "offers": 0,
       "offers_verified": 0,
@@ -513,7 +510,7 @@
       "date": "2026-12-08"
     },
     {
-      "theme": "Photography and Heritage Road Trip Guides",
+      "theme": "Photography Services and Heritage Guides",
       "ref": "5a9455bde7",
       "offers": 0,
       "offers_verified": 0,
@@ -530,7 +527,7 @@
       "date": "2026-12-08"
     },
     {
-      "theme": "Photography and Heritage Road Trip Guides",
+      "theme": "Photography Services and Heritage Guides",
       "ref": "fd03619554",
       "offers": 0,
       "offers_verified": 0,
@@ -602,7 +599,7 @@
       "date": "2026-12-09"
     },
     {
-      "theme": "Sandboarding and Desert Adventure Activities",
+      "theme": "Desert Adventure and Sandboarding Activities",
       "ref": "d0a0645912",
       "offers": 0,
       "offers_verified": 0,
@@ -620,7 +617,7 @@
       "date": "2026-12-09"
     },
     {
-      "theme": "Roadside Rest Stops and Transit Amenities",
+      "theme": "Transportation and Road Travel Assistance",
       "ref": "8317050c36",
       "offers": 0,
       "offers_verified": 0,
@@ -637,7 +634,7 @@
       "date": "2026-12-09"
     },
     {
-      "theme": "Camping Equipment Rental and Facilities",
+      "theme": "Camping Gear Rental and Facilities",
       "ref": "eacc576cd4",
       "offers": 0,
       "offers_verified": 0,
@@ -655,7 +652,7 @@
       "date": "2026-12-09"
     },
     {
-      "theme": "Desert Transportation and Driving Support",
+      "theme": "Desert Adventure and Sandboarding Activities",
       "ref": "da7c3c0c76",
       "offers": 0,
       "offers_verified": 0,
@@ -673,7 +670,7 @@
       "date": "2026-12-09"
     },
     {
-      "theme": "Camping Equipment Rental and Facilities",
+      "theme": "Camping Gear Rental and Facilities",
       "ref": "c87746eb7c",
       "offers": 0,
       "offers_verified": 0,
@@ -691,7 +688,7 @@
       "date": "2026-12-09"
     },
     {
-      "theme": "Traditional Cooking and Craft Workshops",
+      "theme": "Traditional Workshops with Local Artisans",
       "ref": "e56352739e",
       "offers": 0,
       "offers_verified": 0,
@@ -726,9 +723,9 @@
       "date": "2026-12-09"
     },
     {
-      "theme": "Roadside Rest Stops and Transit Amenities",
+      "theme": "Roadside Coffee and Refreshments",
       "ref": "3e86412544",
-      "offers": 0,
+      "offers": 1,
       "offers_verified": 0,
       "wish": "I want to buy good coffee along the road to Liwa.",
       "category": "food_and_farm",
@@ -743,7 +740,7 @@
       "date": "2026-12-09"
     },
     {
-      "theme": "Camping Equipment Rental and Facilities",
+      "theme": "Camping Gear Rental and Facilities",
       "ref": "78cb8af872",
       "offers": 0,
       "offers_verified": 0,
@@ -778,7 +775,7 @@
       "date": "2026-12-09"
     },
     {
-      "theme": "Camping Equipment Rental and Facilities",
+      "theme": "Camping Gear Rental and Facilities",
       "ref": "d91cb9bb69",
       "offers": 0,
       "offers_verified": 0,
@@ -796,7 +793,7 @@
       "date": "2026-12-09"
     },
     {
-      "theme": "Handmade Souvenirs Shopping",
+      "theme": "Handmade Souvenirs and Crafts Shopping",
       "ref": "fd8640018c",
       "offers": 0,
       "offers_verified": 0,
@@ -849,7 +846,7 @@
       "date": "2026-12-10"
     },
     {
-      "theme": "Roadside Rest Stops and Transit Amenities",
+      "theme": "Transportation and Road Travel Assistance",
       "ref": "c5a7316338",
       "offers": 0,
       "offers_verified": 0,
@@ -885,7 +882,7 @@
       "date": "2026-12-10"
     },
     {
-      "theme": "Sandboarding and Desert Adventure Activities",
+      "theme": "Desert Adventure and Sandboarding Activities",
       "ref": "dd480245e9",
       "offers": 0,
       "offers_verified": 0,
@@ -922,7 +919,7 @@
       "date": "2026-12-10"
     },
     {
-      "theme": "Coastal Fishing Lessons and Activities",
+      "theme": "Fishing Lessons from the Pier",
       "ref": "dc5fb548de",
       "offers": 0,
       "offers_verified": 0,
@@ -941,7 +938,7 @@
       "date": "2026-12-10"
     },
     {
-      "theme": "Desert Transportation and Driving Support",
+      "theme": "Transportation and Road Travel Assistance",
       "ref": "5ba5c50077",
       "offers": 0,
       "offers_verified": 0,
@@ -959,7 +956,7 @@
       "date": "2026-12-10"
     },
     {
-      "theme": "Camping Equipment Rental and Facilities",
+      "theme": "Camping Gear Rental and Facilities",
       "ref": "64dc106577",
       "offers": 0,
       "offers_verified": 0,
@@ -977,7 +974,7 @@
       "date": "2026-12-10"
     },
     {
-      "theme": "Traditional Cooking and Craft Workshops",
+      "theme": "Traditional Workshops with Local Artisans",
       "ref": "ef2ea0267f",
       "offers": 0,
       "offers_verified": 0,
@@ -995,7 +992,7 @@
       "date": "2026-12-10"
     },
     {
-      "theme": "Roadside Rest Stops and Transit Amenities",
+      "theme": "Transportation and Road Travel Assistance",
       "ref": "d2247d0e4d",
       "offers": 0,
       "offers_verified": 0,
@@ -1013,7 +1010,7 @@
       "date": "2026-12-10"
     },
     {
-      "theme": "Sandboarding and Desert Adventure Activities",
+      "theme": "Desert Adventure and Sandboarding Activities",
       "ref": "f2d2232902",
       "offers": 0,
       "offers_verified": 0,
