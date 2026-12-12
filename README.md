@@ -49,8 +49,9 @@ Then open http://localhost:8000
 - No accounts. We do not ask for names, phone numbers or emails.
 - Wishes are anonymous free text plus place, time of day, group size and price band.
 - Wishes are filtered for personal details before anything is shown publicly.
-- The "I could offer this" form has an optional contact field with a consent tick box. It is private, never published, never put in this repository, used only to confirm a business.
+- The "I could offer this" form has an optional contact field with a consent tick box. It is private, never published, never put in this repository, used only to confirm a business. Business contact details are likewise private.
 - Each wish is stored with a random anonymous number generated in the visitor's browser, only so one person's wishes are not counted as many visitors. It is not linked to a name, phone number or account. Two optional questions (why the wish could not be fulfilled, and trip type) are stored without any personal detail. The public data file only contains a one-way short code derived from that number, used to count different visitors; the number itself is never published.
+- Optional notification: a visitor can leave a WhatsApp number or email, with an explicit tick box, to be told once if their wish becomes available. It is stored privately, never published, never shared with businesses, never put in this repository, and will be deleted by [DATE YOU WILL KEEP, e.g. 15 January 2027]. Only the number of people waiting is shown on the board. Notifications are sent by hand in this MVP.
 
 ## AI tools used
 
@@ -62,6 +63,7 @@ See [AI_TOOLS.md](AI_TOOLS.md).
 - Demand scores are indicative, not forecasts.
 - "I could offer this" offers are self-reported interest signals, not sales or commitments, until confirmed.
 - Launch kits are written by an AI from aggregated wish data only, with prices limited to bands seen in that data. They are early guidance, not business or legal advice, and the Arabic text needs native review.
+- Notifications are manual. Automatic sending would need a verified channel and is part of the post-hackathon plan.
 
 ## Partnership
 (To be added)

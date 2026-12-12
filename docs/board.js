@@ -207,7 +207,7 @@ function offerArea(w, labels) {
   const consentLabel = el("label", "consent");
   const consent = document.createElement("input");
   consent.type = "checkbox";
-  consentLabel.append(consent, el("span", "", "You may contact me once to confirm."));
+  consentLabel.append(consent, el("span", "", "You may contact me to confirm, and to tell me when visitors are waiting."));
 
   const trap = document.createElement("input");
   trap.type = "text";
@@ -221,7 +221,7 @@ function offerArea(w, labels) {
   send.type = "button";
 
   form.append(kindLabel, contactLabel,
-    el("p", "hint", "Private. Never shown on this site. Used only so the builder can confirm you run this business."),
+    el("p", "hint", "Private. Never shown on this site. Used only to confirm your business and to tell you when visitors are waiting. Your contact is never given to visitors without your permission."),
     consentLabel, trap, msg, send);
 
   open.addEventListener("click", () => { form.hidden = !form.hidden; });
@@ -288,6 +288,7 @@ function renderInsights(list) {
     tile("Common price", price ? price[0] : "Not stated", price ? `per person, ${price[1]} wishes` : ""),
     tile("Visitors counted", String(visitors),
          known.length ? `${known.length} of ${list.length} wishes carry a visitor number` : "older wishes have no visitor number"),
+    tile("Waiting", String(list.filter((w) => w.notify).length), "asked to be told if offered"),
   );
   box.appendChild(tiles);
 
@@ -407,6 +408,8 @@ function render() {
       item(m.checks.offers, `${m.offers} business interest`);
       row.appendChild(ul);
     }
+    if (m.waiting) row.appendChild(el("p", "waiting",
+      `${m.waiting} visitor${m.waiting === 1 ? "" : "s"} asked to be told when this is offered (not used in the rank)`));
     themeBox.appendChild(row);
   });
   if (ranked.length) themeBox.appendChild(el("p", "foot",
@@ -444,7 +447,7 @@ function render() {
                  fact("group", w.group === "Solo" ? "Solo" : `Group of ${w.group}`),
                  fact("price", price, price === "Price not stated"));
     card.appendChild(facts);
-    if (w.why || w.trip) {
+    if (w.why || w.trip || w.notify) {
       const kv = el("div", "kvs");
       const add = (k, v) => {
         const item = el("span", "kv " + k.toLowerCase());
@@ -452,7 +455,7 @@ function render() {
         kv.appendChild(item);
       };
       if (w.why) add("Gap", WHY[w.why] || w.why);
-      if (w.trip) add("Visit", TRIP[w.trip] || w.trip);
+      if (w.notify) add("Alert", "Wants to be told if offered");
       card.appendChild(kv);
     }
     const tagRow = el("div", "tagrow");

@@ -60,8 +60,8 @@ def theme_evidence(members):
         "wishes_with_visitor": sum(1 for m in members if m.get("vh")),
         "days": len(days),
         "priced": priced,
+        "waiting": sum(1 for m in members if m.get("notify")),
     }
-
 
 def assign_themes(wishes):
     by_n = {i + 1: w for i, w in enumerate(wishes)}
@@ -110,7 +110,8 @@ def count_offers():
 def fingerprint(wishes, offers):
     keys = [(w["id"], w["wish_clean"], w.get("tags"), w["place"], w["time_of_day"],
              w["group_size"], w.get("pay_band"), w.get("pay_group_band"),
-             w.get("visitor_id"), w.get("why_missing"), w.get("trip_type")) for w in wishes]
+             w.get("visitor_id"), w.get("why_missing"), w.get("trip_type"),
+             bool(w.get("notify_consent") and w.get("notify_contact"))) for w in wishes]
     return hashlib.sha256(json.dumps([keys, offers], default=str, sort_keys=True).encode()).hexdigest()[:16]
 
 
@@ -150,6 +151,7 @@ def main():
             "price_group": w.get("pay_group_band"),
             "date": (w.get("created_at") or "")[:10],
             "vh": hashlib.sha256(w["visitor_id"].encode()).hexdigest()[:8] if w.get("visitor_id") else None,
+            "notify": bool(w.get("notify_consent") and w.get("notify_contact")),
             "why": w.get("why_missing"),
             "trip": w.get("trip_type"),
         })
@@ -179,6 +181,7 @@ def main():
         "source_hash": fp if grouped else "",  # empty means: try the AI grouping again next run
         "note": "Early data from a small group of visitors. Indicative, not representative.",
         "visitor_stats": visitor_stats,
+        "waiting_total": sum(1 for r in rows if r["notify"]),
         "total": len(rows),
         "offers_total": sum(r["offers"] for r in rows),
         "offers_verified": sum(r["offers_verified"] for r in rows),

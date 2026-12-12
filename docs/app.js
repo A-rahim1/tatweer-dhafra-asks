@@ -86,6 +86,16 @@ form.addEventListener("submit", async (event) => {
     return;
   }
 
+  const contact = form.notify.value.trim();
+  const contactOk = form.notify_ok.checked;
+  if ((contact && !contactOk) || (contactOk && contact.length < 5)) {
+    document.querySelector(".more").open = true;
+    showError(contact && !contactOk
+      ? "Please tick the box to be contacted, or clear the contact box."
+      : "Please add a WhatsApp number or email, or untick the box.");
+    return;
+  }
+
   const solo = groupSelect.value === "Solo";
   const data = {
     wish: wish.value.trim(),
@@ -97,6 +107,8 @@ form.addEventListener("submit", async (event) => {
     visitor_id: getVisitorId(),
     why_missing: form.why.value || null,
     trip_type: form.trip.value || null,
+    notify_contact: contactOk && contact ? contact : null,
+    notify_consent: Boolean(contactOk && contact),
   };
 
   submitBtn.disabled = true;

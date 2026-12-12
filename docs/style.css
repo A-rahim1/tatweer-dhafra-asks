@@ -188,3 +188,10 @@ button:disabled { opacity:.6; cursor:wait; } select:disabled { opacity:.5; curso
 .how ul { margin:.2rem 0 .6rem; padding-inline-start:1.2rem; }
 .how p { margin:.3rem 0; }
 .foot { font-size:.82rem; color:var(--muted); margin:.6rem 0 0; }
+
+
+.more input[type=text] { width:100%; padding:.75rem; border:1.5px solid var(--line); border-radius:10px; font:inherit; background:#fff; color:var(--ink); }
+.more input[type=text]:focus { outline:3px solid var(--clay); outline-offset:2px; }
+.more .consent { margin-top:.7rem; }
+.kv.alert b { background:var(--palm); }
+.waiting { margin:.4rem 0 0; font-size:.85rem; font-weight:600; color:var(--palm); }
