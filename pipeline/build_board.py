@@ -39,6 +39,30 @@ def top_tags(rows, n=30):
     return dict(Counter(t for r in rows for t in r["tags"]).most_common(n))
 
 
+def theme_evidence(members):
+    ids = {m["vh"] for m in members if m.get("vh")}
+    days = {m["date"] for m in members if m.get("date")}
+    priced = sum(1 for m in members if m.get("price_person") or m.get("price_group"))
+    offers = sum(m["offers"] for m in members)
+    checks = {
+        "volume": len(members) >= 5,
+        "visitors": len(ids) >= 3,
+        "days": len(days) >= 2,
+        "price": priced * 2 >= len(members),
+        "offers": offers >= 1,
+    }
+    met = sum(checks.values())
+    return {
+        "evidence": "strong" if met == 5 else "emerging" if met >= 3 else "early signal",
+        "met": met,
+        "checks": checks,
+        "visitors": len(ids),
+        "wishes_with_visitor": sum(1 for m in members if m.get("vh")),
+        "days": len(days),
+        "priced": priced,
+    }
+
+
 def assign_themes(wishes):
     by_n = {i + 1: w for i, w in enumerate(wishes)}
     payload = [{"n": n, "text": w["wish_clean"], "category": w["category"]} for n, w in by_n.items()]
@@ -137,14 +161,14 @@ def main():
             "title": title,
             "count": len(members),
             "offers": sum(m["offers"] for m in members),
-            "evidence": evidence_label(len(members)),
+            **theme_evidence(members),
             "tags": top_tags(members, 5),
             "places": top(members, "place"),
             "times": top(members, "time", 5),
             "groups": top(members, "group", 4),
             "prices": top(members, "price_person", 3),
         })
-    themes.sort(key=lambda t: -t["count"])
+    themes.sort(key=lambda t: (-t["met"], -t["visitors"], -t["count"]))
 
     ids = [w["visitor_id"] for w in wishes if w.get("visitor_id")]
     visitor_stats = {"wishes_with_id": len(ids), "visitors": len(set(ids)),

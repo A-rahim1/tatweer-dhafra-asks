@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=15">
+  <link rel="stylesheet" href="style.css?v=16">
 </head>
 <body data-time="anytime">
   <header class="hero small">
@@ -57,7 +57,19 @@
     <section class="card">
       <h2 id="summary">Loading…</h2>
       <p class="hint" id="note"></p>
-      <h3>Themes</h3>
+      <h3>Themes, ranked by evidence</h3>
+      <details class="how">
+        <summary>How this is ranked</summary>
+        <p>Each theme is checked against five questions. Themes are ordered by how many they meet, then by the number of different visitors, then by the number of wishes.</p>
+        <ul>
+          <li>At least 5 wishes.</li>
+          <li>At least 3 different visitors. Only wishes sent since 12 Dec carry an anonymous visitor number, so earlier wishes cannot be counted as separate people.</li>
+          <li>Seen on at least 2 different days.</li>
+          <li>A price stated on at least half of the wishes.</li>
+          <li>At least 1 business tapped "I could offer this" (not confirmed unless marked).</li>
+        </ul>
+        <p><b>Early signal</b>: 0 to 2 met. <b>Emerging</b>: 3 to 4. <b>Strong</b>: all 5. Place, time of day and group size are shown to help you decide, but are not used in the rank. These labels describe how well supported a theme is in this small dataset. They are not market-size estimates or forecasts, and many wishes can come from few visitors.</p>
+      </details>
       <div id="themes"></div>
       <h3 id="wishes-top">Individual wishes</h3>
       <div id="controls" class="controls"></div>
@@ -66,6 +78,6 @@
     </section>
   </main>
 
-  <script src="board.js?v=9"></script>
+  <script src="board.js?v=10"></script>
 </body>
 </html>

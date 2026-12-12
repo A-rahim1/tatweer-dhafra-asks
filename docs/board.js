@@ -59,6 +59,7 @@ const ICONS = {
 };
 
 ICONS.check = ["M5 12.5l4.5 4.5L19 7.5"];
+ICONS.tag = ["M3.5 12.5V4.5h8l9 9-8 8-9-9z", "M7.5 8.5h.01"];
 
 function icon(name) {
   const ns = "http://www.w3.org/2000/svg";
@@ -372,20 +373,44 @@ function render() {
   list.forEach((w) => { counts[w.theme] = (counts[w.theme] || 0) + 1; });
   const themeBox = document.getElementById("themes");
   themeBox.replaceChildren();
-  const ranked = Object.entries(counts).sort((a, b) => b[1] - a[1]);
-  const max = ranked.length ? ranked[0][1] : 1;
+  const meta = Object.fromEntries(state.data.themes.map((t) => [t.title, t]));
+  const ranked = Object.entries(counts).sort(([a, ca], [b, cb]) => {
+    const ma = meta[a] || {}, mb = meta[b] || {};
+    return ((mb.met || 0) - (ma.met || 0)) || ((mb.visitors || 0) - (ma.visitors || 0)) || (cb - ca);
+  });
+  const max = ranked.reduce((m, [, c]) => Math.max(m, c), 1);
   ranked.forEach(([theme, count]) => {
+    const m = meta[theme] || {};
+    const tier = m.evidence || "early signal";
     const row = el("div", "theme-row");
     const head = el("div", "theme-head");
     head.append(el("span", "theme-name", theme),
-                el("span", "badge", `${count} wish${count === 1 ? "" : "es"} · ${evidence(count)}`));
+                el("span", "badge", `${count} wish${count === 1 ? "" : "es"} in view · ${tier}`));
     const bar = el("div", "bar");
-    const fill = el("span", "fill " + evidence(count).replace(" ", "-"));
+    const fill = el("span", "fill " + tier.replace(" ", "-"));
     fill.style.width = `${Math.max(8, Math.round((count / max) * 100))}%`;
     bar.appendChild(fill);
     row.append(head, bar);
+    if (m.checks) {
+      const ul = el("ul", "criteria");
+      const item = (ok, text) => {
+        const li = el("li", ok ? "ok" : "");
+        if (ok) li.appendChild(icon("check")); else li.appendChild(el("span", "dash", "–"));
+        li.appendChild(el("span", "", text));
+        ul.appendChild(li);
+      };
+      const star = m.wishes_with_visitor < m.count ? "*" : "";
+      item(m.checks.volume, `${m.count} wishes`);
+      item(m.checks.visitors, `${m.visitors} visitors${star}`);
+      item(m.checks.days, `${m.days} day${m.days === 1 ? "" : "s"}`);
+      item(m.checks.price, `${m.priced} of ${m.count} priced`);
+      item(m.checks.offers, `${m.offers} business interest`);
+      row.appendChild(ul);
+    }
     themeBox.appendChild(row);
   });
+  if (ranked.length) themeBox.appendChild(el("p", "foot",
+    "Rank and evidence use every wish in a theme, not only those in view. * Earlier wishes have no visitor number, so they are not counted as separate visitors."));
 
   renderInsights(list);
 
@@ -422,7 +447,7 @@ function render() {
     if (w.why || w.trip) {
       const kv = el("div", "kvs");
       const add = (k, v) => {
-        const item = el("span", "kv");
+        const item = el("span", "kv " + k.toLowerCase());
         item.append(el("b", "", k), el("span", "", v));
         kv.appendChild(item);
       };
@@ -430,8 +455,12 @@ function render() {
       if (w.trip) add("Visit", TRIP[w.trip] || w.trip);
       card.appendChild(kv);
     }
-    const tagRow = el("div");
-    w.tags.forEach((t) => tagRow.appendChild(el("span", "chip", labels[t] || t)));
+    const tagRow = el("div", "tagrow");
+    w.tags.forEach((t) => {
+      const chip = el("span", "chip tag");
+      chip.append(icon("tag"), el("span", "", labels[t] || t));
+      tagRow.appendChild(chip);
+    });
     card.appendChild(tagRow);
     card.appendChild(offerArea(w, labels));
     box.appendChild(card);
@@ -495,7 +524,7 @@ function renderKits() {
     if (lang === "ar") { d.dir = "rtl"; d.lang = "ar"; }
     const head = el("summary");
     head.append(el("span", "kit-title", s.title || k.title),
-                el("span", "badge", `${t.count(k.count)} · ${t.ev[k.evidence] || k.evidence}`));
+                el("span", "badge", t.count(k.count)));
     d.appendChild(head);
     const add = (label, text) => { if (text) d.append(el("h4", "", label), el("p", "kit-text", text)); };
     add(t.want, s.summary);

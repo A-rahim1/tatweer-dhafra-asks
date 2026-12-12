@@ -16,7 +16,7 @@ Today, services and experiences for visitors are decided from the supply side: w
 Dhafra Asks flips the direction. Visitors tell us what they wish they could do, buy or see in Al Dhafra and could not find. We turn those wishes into evidence for the people of Al Dhafra.
 
 1. **Wish:** a visitor completes "I wish I could..." in about 15 seconds. No login, no personal data.
-2. **Cluster and rank:** a Python pipeline with a free AI model groups similar wishes and scores them by demand, price willingness, place and time of day.
+2. **Cluster and rank:** a Python pipeline with a free AI model tags each wish and groups similar wishes into themes. Each theme is then checked against five transparent questions (at least 5 wishes, at least 3 different visitors, seen on at least 2 days, a price on at least half of the wishes, and at least 1 business showing interest). Themes are ordered by how many they meet, labelled early signal, emerging or strong. Place, time of day and group size are shown as supporting information and are not part of the rank. The labels describe evidence in a small dataset, not market size.
 3. **Opportunity Board:** locals see ranked, evidence-backed opportunities, each with a one-page launch kit (English and Arabic).
 4. **Respond:** businesses can tap "I could offer this" on a wish. These offers are self-reported interest signals, shown as "not yet confirmed" until the builder confirms them with the business.
 
