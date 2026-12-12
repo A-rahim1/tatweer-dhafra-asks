@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=17">
+  <link rel="stylesheet" href="style.css?v=18">
 </head>
 <body data-time="anytime">
   <header class="hero">
@@ -31,6 +31,7 @@
       <textarea id="wish" name="wish" minlength="5" maxlength="280" required
         placeholder="…have breakfast on a date farm at sunrise"></textarea>
       <div class="counter"><span id="count">0</span>/280 (at least 5 characters)</div>
+      <p class="hint">Please do not put your name or contact details in your wish. Wishes are anonymous and only shared in summary.</p>
 
       <label for="place">Where in Al Dhafra?</label>
       <select id="place" name="place" required>
@@ -107,10 +108,10 @@
         <label for="notify">Tell me if someone starts offering this <span class="opt">(optional)</span></label>
         <input type="text" id="notify" name="notify" maxlength="120" autocomplete="off" placeholder="WhatsApp number or email">
         <label class="consent"><input type="checkbox" id="notify_ok" name="notify_ok"><span>You may contact me once about this wish, only to tell me if it becomes available.</span></label>
-        <p class="hint">Use this box, not the wish box. It stays private, is never shown on this site or shared with businesses, and is deleted after the hackathon.</p>
+        <p class="hint">This box is optional and separate from your wish. Your contact stays private, is never shown on this site or shared with businesses, and is deleted after the hackathon.</p>
       </details>
 
-      <p class="privacy">Please do not write your name, phone number or other personal details. Wishes are anonymous and only shared in summary. To avoid counting one person's wishes twice, your browser keeps a random anonymous number. It is not linked to your name, phone or any account.</p>
+      <p class="privacy">Your browser keeps a random anonymous number, only so one person's wishes are not counted twice. It is not linked to your name, phone or any account.</p>
       <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
       <p id="error" class="error" hidden></p>
       <button type="submit">Send my wish</button>
@@ -124,6 +125,6 @@
     </section>
   </main>
 
-  <script src="app.js?v=8"></script>
+  <script src="app.js?v=10"></script>
 </body>
 </html>

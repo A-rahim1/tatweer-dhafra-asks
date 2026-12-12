@@ -195,3 +195,7 @@ button:disabled { opacity:.6; cursor:wait; } select:disabled { opacity:.5; curso
 .more .consent { margin-top:.7rem; }
 .kv.alert b { background:var(--palm); }
 .waiting { margin:.4rem 0 0; font-size:.85rem; font-weight:600; color:var(--palm); }
+
+
+.more .consent { align-items:flex-start; }
+.more .consent input { margin-top:.3rem; }
