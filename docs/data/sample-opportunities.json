@@ -1,0 +1,17 @@
+{
+  "stages": ["Identified", "Business interested", "Contacted", "Pilot planned", "Available", "Fulfilled"],
+  "opportunities": [
+    { "id": "gear-rental", "title": "Camping and outdoor gear rental",
+      "tags": ["equipment_rental", "camping_and_camps"],
+      "events": [
+        { "stage": "Contacted", "date": "2026-12-14", "note": "SAMPLE: brief sent to a camp operator." },
+        { "stage": "Pilot planned", "date": "2026-12-17", "note": "SAMPLE: operator agrees to try renting sleeping bags for one weekend." },
+        { "stage": "Available", "date": "2026-12-20", "note": "SAMPLE: the rental is offered at the camp." }
+      ] },
+    { "id": "farm-visits", "title": "Farm visits and local farm products",
+      "tags": ["farm_visits", "local_products"],
+      "events": [ { "stage": "Contacted", "date": "2026-12-15", "note": "SAMPLE: brief sent to a date farm." } ] },
+    { "id": "desert-guides", "title": "Desert guides and experiences",
+      "tags": ["tour_guide", "desert_activities", "heritage_and_storytelling"], "events": [] }
+  ]
+}

@@ -34,6 +34,7 @@ Dhafra Asks flips the direction. Visitors tell us what they wish they could do, 
 - `docs/` : the website (HTML, CSS, JavaScript), served by GitHub Pages
 - Supabase (free tier): stores anonymous wishes (planned, Part 2)
 - `pipeline/` : Python scripts for cleaning, clustering, scoring and launch kits (planned, Part 3)
+- `docs/data/opportunities.json`: a hand-edited list of tracked opportunities (defined by tags). The first two journey stages update from the data. Later stages (contacted, pilot planned, available, fulfilled) are added by hand only with real evidence and a date, kept in `partnership/`. Git history shows when each was added. `board.html?demo=1` shows a clearly labelled sample for demonstration only.
 - GitHub Actions: re-runs the pipeline on a schedule (live)
 
 ## Run locally

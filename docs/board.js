@@ -1,6 +1,9 @@
 const SUPABASE_URL = "https://lstftqihuzwihbxljtbx.supabase.co";
 const SUPABASE_KEY = "sb_publishable_R74aRznf_KZTC_x3T6CcRQ_EP4b_U9p";
 
+const DEMO = new URLSearchParams(location.search).get("demo") === "1";
+if (DEMO) document.title = "SAMPLE | " + document.title;
+
 const FILTERS = [
   { id: "f-place", key: "place" },
   { id: "f-time", key: "time" },
@@ -28,6 +31,7 @@ const GAP_HINT = {
 const state = {
   data: null,
   kits: null,
+  opps: null,
   kitLang: "en",
   view: "detailed",
   pageSize: 10,
@@ -81,17 +85,11 @@ function fact(name, text, muted) {
   return li;
 }
 
-function evidence(count) {
-  if (count >= 10) return "strong";
-  if (count >= 3) return "emerging";
-  return "early signal";
-}
-
 function priceText(w) {
   const parts = [];
   if (w.price_person) parts.push(`${w.price_person} per person`);
   if (w.price_group) parts.push(`${w.price_group} per group`);
-    return parts.length ? parts.join(" or ") : "Price not stated";
+  return parts.length ? parts.join(" or ") : "Price not stated";
 }
 
 function sortValues(key, values) {
@@ -455,6 +453,7 @@ function render() {
         kv.appendChild(item);
       };
       if (w.why) add("Gap", WHY[w.why] || w.why);
+      if (w.trip) add("Visit", TRIP[w.trip] || w.trip);
       if (w.notify) add("Alert", "Wants to be told if offered");
       card.appendChild(kv);
     }
@@ -542,6 +541,78 @@ function renderKits() {
   });
 }
 
+function fmtDate(d) {
+  if (!d) return "";
+  const dt = new Date(d + "T00:00:00");
+  return isNaN(dt) ? d : dt.toLocaleDateString("en-GB", { day: "numeric", month: "short" });
+}
+
+function renderJourney() {
+  const card = document.getElementById("journey-card");
+  const cfg = state.opps;
+  if (!cfg || !cfg.opportunities.length) { card.hidden = true; return; }
+  card.hidden = false;
+  document.getElementById("journey-demo").hidden = !DEMO;
+  const box = document.getElementById("journey");
+  box.replaceChildren();
+  const stages = cfg.stages;
+
+  cfg.opportunities.forEach((op) => {
+    const wishes = state.data.wishes.filter((w) => w.tags.some((t) => op.tags.includes(t)));
+    const visitors = new Set(wishes.filter((w) => w.vh).map((w) => w.vh)).size;
+    const offers = wishes.reduce((n, w) => n + w.offers, 0);
+    const confirmed = wishes.reduce((n, w) => n + (w.offers_verified || 0), 0);
+    const waiting = wishes.filter((w) => w.notify).length;
+    const dates = wishes.map((w) => w.date).filter(Boolean).sort();
+
+    const reached = {};
+    if (wishes.length >= 3) {
+      reached[stages[0]] = { date: dates[2], note: `${wishes.length} wishes match`, auto: true };
+    }
+    if (offers >= 1) {
+      reached[stages[1]] = { date: "", auto: true,
+        note: `${offers} offer${offers === 1 ? "" : "s"}` + (confirmed ? `, ${confirmed} confirmed` : ", not yet confirmed") };
+    }
+    (op.events || []).forEach((ev) => {
+      if (stages.includes(ev.stage)) reached[ev.stage] = { date: ev.date, note: ev.note, auto: false };
+    });
+    const done = stages.filter((s) => reached[s]).length;
+
+    const art = el("article", "opp");
+    const head = el("div", "opp-head");
+    head.append(el("h3", "", op.title), el("span", "badge", `${done} of ${stages.length} stages`));
+    art.appendChild(head);
+
+    const facts = el("ul", "opp-facts");
+    [`${wishes.length} matching wishes`, `${visitors} different visitors (since 12 Dec)`,
+     `${offers} business offer${offers === 1 ? "" : "s"}`, `${waiting} waiting for news`]
+      .forEach((t) => facts.appendChild(el("li", "", t)));
+    art.appendChild(facts);
+
+    const steps = el("ol", "steps");
+    stages.forEach((s, i) => {
+      const li = el("li", "step" + (reached[s] ? " on" : ""));
+      const dot = el("span", "dot");
+      if (reached[s]) dot.appendChild(icon("check")); else dot.textContent = String(i + 1);
+      li.append(dot, el("span", "step-name", s));
+      steps.appendChild(li);
+    });
+    art.appendChild(steps);
+
+    const log = el("ul", "opp-log");
+    stages.forEach((s) => {
+      const r = reached[s];
+      if (!r) return;
+      const li = el("li");
+      li.append(el("b", "", s), el("span", "", ` ${r.auto ? "(automatic)" : fmtDate(r.date)}: ${r.note}`));
+      log.appendChild(li);
+    });
+    if (!log.children.length) log.appendChild(el("li", "muted", "No stage reached yet."));
+    art.appendChild(log);
+    box.appendChild(art);
+  });
+}
+
 async function load() {
   try {
     const res = await fetch("data/board.json?t=" + Date.now());
@@ -558,11 +629,18 @@ async function load() {
   } catch (err) {
     console.error(err);
   }
+  try {
+    const orr = await fetch(`data/${DEMO ? "sample-opportunities" : "opportunities"}.json?t=` + Date.now());
+    if (orr.ok) state.opps = await orr.json();
+  } catch (err) {
+    console.error(err);
+  }
   buildTagPicker();
   buildFilters();
   buildKitLang();
   buildControls();
   render();
+  renderJourney();
 }
 
 load();

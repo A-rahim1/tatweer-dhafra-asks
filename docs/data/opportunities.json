@@ -1,0 +1,11 @@
+{
+  "stages": ["Identified", "Business interested", "Contacted", "Pilot planned", "Available", "Fulfilled"],
+  "opportunities": [
+    { "id": "gear-rental", "title": "Camping and outdoor gear rental",
+      "tags": ["equipment_rental", "camping_and_camps"], "events": [] },
+    { "id": "farm-visits", "title": "Farm visits and local farm products",
+      "tags": ["farm_visits", "local_products"], "events": [] },
+    { "id": "desert-guides", "title": "Desert guides and experiences",
+      "tags": ["tour_guide", "desert_activities", "heritage_and_storytelling"], "events": [] }
+  ]
+}
