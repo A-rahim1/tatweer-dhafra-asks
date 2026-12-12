@@ -50,7 +50,7 @@ Then open http://localhost:8000
 - Wishes are anonymous free text plus place, time of day, group size and price band.
 - Wishes are filtered for personal details before anything is shown publicly.
 - The "I could offer this" form has an optional contact field with a consent tick box. It is private, never published, never put in this repository, used only to confirm a business.
-- Each wish is stored with a random anonymous number generated in the visitor's browser, only so one person's wishes are not counted as many visitors. It is not linked to a name, phone number or account. Two optional questions (why the wish could not be fulfilled, and trip type) are stored without any personal detail.
+- Each wish is stored with a random anonymous number generated in the visitor's browser, only so one person's wishes are not counted as many visitors. It is not linked to a name, phone number or account. Two optional questions (why the wish could not be fulfilled, and trip type) are stored without any personal detail. The public data file only contains a one-way short code derived from that number, used to count different visitors; the number itself is never published.
 
 ## AI tools used
 

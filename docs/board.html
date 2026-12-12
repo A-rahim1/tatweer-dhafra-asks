@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=13">
+  <link rel="stylesheet" href="style.css?v=15">
 </head>
 <body data-time="anytime">
   <header class="hero small">
@@ -41,6 +41,12 @@
       </div>
     </section>
 
+    <section class="card">
+      <h2>Snapshot for your choices</h2>
+      <p class="hint">A summary of the wishes that match the choices above. It updates as you tick tags and filters.</p>
+      <div id="insights"></div>
+    </section>
+
     <section class="card" id="kits-card" hidden>
       <h2>Launch kits <span lang="ar">· أدلة الإطلاق</span></h2>
       <p class="hint" id="kits-note"></p>
@@ -53,11 +59,13 @@
       <p class="hint" id="note"></p>
       <h3>Themes</h3>
       <div id="themes"></div>
-      <h3>Individual wishes</h3>
+      <h3 id="wishes-top">Individual wishes</h3>
+      <div id="controls" class="controls"></div>
       <div id="results"></div>
+      <div id="pager" class="pager"></div>
     </section>
   </main>
 
-  <script src="board.js?v=7"></script>
+  <script src="board.js?v=9"></script>
 </body>
 </html>

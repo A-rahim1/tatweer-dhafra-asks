@@ -14,10 +14,24 @@ const ORDER = {
                  "AED 150 to 400", "AED 300 to 500", "More than AED 500"],
 };
 
+const WHY = { not_available: "Nothing available", did_not_know_where: "Hard to find",
+              too_expensive: "Too expensive", too_far: "Too far away", fully_booked: "Fully booked or closed" };
+const TRIP = { day_trip: "Day trip", overnight: "Overnight stay", resident: "Local resident" };
+const GAP_HINT = {
+  not_available: "Visitors found nothing on offer. A new service could fill this gap.",
+  did_not_know_where: "Something may already exist but is hard to find. Better visibility could help.",
+  too_expensive: "Price was the barrier. A cheaper option or a bundle could help.",
+  too_far: "Distance was the barrier. A closer or mobile option could help.",
+  fully_booked: "Demand was higher than capacity. More capacity could help.",
+};
+
 const state = {
   data: null,
   kits: null,
   kitLang: "en",
+  view: "detailed",
+  pageSize: 10,
+  page: 0,
   tags: new Set(),
   filters: { place: "", time: "", group: "", price_person: "" },
 };
@@ -101,6 +115,7 @@ function buildTagPicker() {
       input.value = key;
       input.addEventListener("change", () => {
         if (input.checked) state.tags.add(key); else state.tags.delete(key);
+        state.page = 0;
         render();
       });
       label.append(input, el("span", "", `${labels[key] || key} (${count})`));
@@ -119,6 +134,7 @@ function buildFilters() {
     });
     select.addEventListener("change", () => {
       state.filters[key] = select.value;
+      state.page = 0;
       render();
     });
   });
@@ -241,11 +257,111 @@ function offerArea(w, labels) {
   return wrap;
 }
 
+function topOf(items, pick) {
+  const counts = {};
+  items.forEach((w) => { const v = pick(w); if (v) counts[v] = (counts[v] || 0) + 1; });
+  return Object.entries(counts).sort((a, b) => b[1] - a[1])[0] || null;
+}
+
+function tile(label, value, sub) {
+  const t = el("div", "tile");
+  t.append(el("div", "tile-k", label), el("div", "tile-v", value), el("div", "tile-s", sub));
+  return t;
+}
+
+function renderInsights(list) {
+  const box = document.getElementById("insights");
+  box.replaceChildren();
+  if (!list.length) { box.appendChild(el("p", "hint", "No wishes match these choices yet.")); return; }
+
+  const time = topOf(list, (w) => w.time);
+  const place = topOf(list, (w) => w.place);
+  const price = topOf(list, (w) => w.price_person);
+  const known = list.filter((w) => w.vh);
+  const visitors = new Set(known.map((w) => w.vh)).size;
+  const tiles = el("div", "tiles");
+  tiles.append(
+    tile("Wishes", String(list.length), "matching your choices"),
+    tile("Peak time", time ? cap(time[0]) : "None", time ? `${time[1]} of ${list.length} wishes` : ""),
+    tile("Main place", place ? place[0] : "None", place ? `${place[1]} of ${list.length} wishes` : ""),
+    tile("Common price", price ? price[0] : "Not stated", price ? `per person, ${price[1]} wishes` : ""),
+    tile("Visitors counted", String(visitors),
+         known.length ? `${known.length} of ${list.length} wishes carry a visitor number` : "older wishes have no visitor number"),
+  );
+  box.appendChild(tiles);
+
+  const gap = {};
+  list.forEach((w) => { if (w.why) gap[w.why] = (gap[w.why] || 0) + 1; });
+  const gapRows = Object.entries(gap).sort((a, b) => b[1] - a[1]);
+  const answered = gapRows.reduce((sum, [, n]) => sum + n, 0);
+  const block = el("div", "ins-block");
+  block.appendChild(el("h3", "", "What kind of gap is it?"));
+  if (!answered) {
+    block.appendChild(el("p", "hint",
+      "Not enough answers yet. Visitors can optionally say why they could not find something, which shows whether a service is missing, hard to find, too expensive, too far or full."));
+  } else {
+    gapRows.forEach(([k, n]) => {
+      const row = el("div", "ins-row");
+      const bar = el("div", "bar");
+      const fill = el("span", "fill");
+      fill.style.width = `${Math.round((n / answered) * 100)}%`;
+      bar.appendChild(fill);
+      row.append(el("span", "", WHY[k] || k), bar, el("span", "ins-n", String(n)));
+      block.appendChild(row);
+    });
+    block.appendChild(el("p", "hint", `${answered} of ${list.length} wishes answered this optional question (added 12 Dec).`));
+    block.appendChild(el("p", "suggest",
+      GAP_HINT[gapRows[0][0]] + (answered < 5 ? " Based on very few answers so far." : "")));
+  }
+  box.appendChild(block);
+
+  const trips = {};
+  list.forEach((w) => { if (w.trip) trips[w.trip] = (trips[w.trip] || 0) + 1; });
+  const tripRows = Object.entries(trips).sort((a, b) => b[1] - a[1]);
+  if (tripRows.length) {
+    const mix = el("div", "ins-block");
+    mix.appendChild(el("h3", "", "Who is asking"));
+    const chips = el("div", "mix");
+    tripRows.forEach(([k, n]) => chips.appendChild(el("span", "chip", `${TRIP[k] || k}: ${n}`)));
+    mix.appendChild(chips);
+    if (trips.resident) {
+      mix.appendChild(el("p", "hint", "Wishes from local residents may point to demand outside festival visits."));
+    }
+    box.appendChild(mix);
+  }
+}
+
+function buildControls() {
+  const box = document.getElementById("controls");
+  const seg = el("div", "kit-lang");
+  [["detailed", "Details"], ["compact", "One line each"]].forEach(([code, name]) => {
+    const b = el("button", "seg", name);
+    b.type = "button";
+    b.dataset.view = code;
+    b.addEventListener("click", () => { state.view = code; render(); });
+    seg.appendChild(b);
+  });
+  const sizeLabel = el("label", "size-label", "Per page");
+  const select = el("select", "size-select");
+  [["10", "10"], ["15", "15"], ["25", "25"], ["50", "50"], ["0", "All"]].forEach(([v, name]) => {
+    const o = el("option", "", name);
+    o.value = v;
+    select.appendChild(o);
+  });
+  select.value = String(state.pageSize);
+  select.addEventListener("change", () => { state.pageSize = Number(select.value); state.page = 0; render(); });
+  sizeLabel.appendChild(select);
+  const showing = el("span", "showing");
+  showing.id = "showing";
+  box.append(seg, sizeLabel, showing);
+}
+
 function render() {
   const list = state.data.wishes.filter(matches);
   const labels = state.data.tag_labels;
   const chosen = [...state.tags].map((t) => labels[t] || t);
   renderKits();
+  document.querySelectorAll("#controls .seg").forEach((b) => b.classList.toggle("on", b.dataset.view === state.view));
 
   document.getElementById("summary").textContent =
     `${list.length} of ${state.data.total} wishes match` + (chosen.length ? ` for: ${chosen.join(", ")}` : "");
@@ -271,27 +387,72 @@ function render() {
     themeBox.appendChild(row);
   });
 
+  renderInsights(list);
+
   const box = document.getElementById("results");
+  const pager = document.getElementById("pager");
+  const showing = document.getElementById("showing");
   box.replaceChildren();
+  pager.replaceChildren();
   if (!list.length) {
+    showing.textContent = "";
     box.appendChild(el("p", "hint", "No wishes match these choices yet. Try removing a filter."));
     return;
   }
-  list.forEach((w) => {
-    const card = el("div", "wish-card t-" + w.time);
-    card.appendChild(el("p", "", w.wish));
+
+  const size = state.pageSize === 0 ? list.length : state.pageSize;
+  const pages = Math.max(1, Math.ceil(list.length / size));
+  if (state.page >= pages) state.page = pages - 1;
+  const start = state.page * size;
+  const shown = list.slice(start, start + size);
+  showing.textContent = `Showing ${start + 1} to ${start + shown.length} of ${list.length}`;
+
+  shown.forEach((w) => {
+    const card = el("details", "wish-card t-" + w.time);
+    card.open = state.view === "detailed";
+    const line = el("summary", "wish-line");
+    line.append(el("span", "wish-text", w.wish), el("span", "wish-mini", `${w.place} · ${cap(w.time)}`));
+    card.appendChild(line);
     const facts = el("ul", "facts");
     const price = priceText(w);
     facts.append(fact("place", w.place), fact("time", cap(w.time)),
                  fact("group", w.group === "Solo" ? "Solo" : `Group of ${w.group}`),
                  fact("price", price, price === "Price not stated"));
     card.appendChild(facts);
+    if (w.why || w.trip) {
+      const kv = el("div", "kvs");
+      const add = (k, v) => {
+        const item = el("span", "kv");
+        item.append(el("b", "", k), el("span", "", v));
+        kv.appendChild(item);
+      };
+      if (w.why) add("Gap", WHY[w.why] || w.why);
+      if (w.trip) add("Visit", TRIP[w.trip] || w.trip);
+      card.appendChild(kv);
+    }
     const tagRow = el("div");
     w.tags.forEach((t) => tagRow.appendChild(el("span", "chip", labels[t] || t)));
     card.appendChild(tagRow);
     card.appendChild(offerArea(w, labels));
     box.appendChild(card);
   });
+
+  if (pages > 1) {
+    const go = (delta) => {
+      state.page += delta;
+      render();
+      document.getElementById("wishes-top").scrollIntoView({ behavior: "smooth", block: "start" });
+    };
+    const prev = el("button", "seg", "Previous");
+    prev.type = "button";
+    prev.disabled = state.page === 0;
+    prev.addEventListener("click", () => go(-1));
+    const next = el("button", "seg", "Next");
+    next.type = "button";
+    next.disabled = state.page === pages - 1;
+    next.addEventListener("click", () => go(1));
+    pager.append(prev, el("span", "pager-info", `Page ${state.page + 1} of ${pages}`), next);
+  }
 }
 
 const KIT_TEXT = {
@@ -368,6 +529,7 @@ async function load() {
   buildTagPicker();
   buildFilters();
   buildKitLang();
+  buildControls();
   render();
 }
 

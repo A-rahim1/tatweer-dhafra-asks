@@ -1,7 +1,12 @@
 {
-  "generated_at": "2026-12-12T11:34:05+00:00",
-  "source_hash": "b1f13580e1fa07dc",
+  "generated_at": "2026-12-12T12:06:31+00:00",
+  "source_hash": "dba9815bf7c96152",
   "note": "Early data from a small group of visitors. Indicative, not representative.",
+  "visitor_stats": {
+    "wishes_with_id": 3,
+    "visitors": 2,
+    "wishes_without_id": 36
+  },
   "total": 39,
   "offers_total": 4,
   "offers_verified": 0,
@@ -80,7 +85,36 @@
   },
   "themes": [
     {
-      "title": "EV charging and public transport shuttles",
+      "title": "Family camping, tents, and overnight setups",
+      "count": 4,
+      "offers": 0,
+      "evidence": "emerging",
+      "tags": {
+        "camping_and_camps": 4,
+        "accommodation": 2,
+        "equipment_rental": 2
+      },
+      "places": {
+        "Anywhere in Al Dhafra": 2,
+        "Liwa Oasis villages": 1,
+        "Liwa Village / Tal Moreeb": 1
+      },
+      "times": {
+        "night": 3,
+        "evening": 1
+      },
+      "groups": {
+        "6 or more": 2,
+        "3 to 5": 1,
+        "2": 1
+      },
+      "prices": {
+        "AED 50 to 150": 2,
+        "AED 150 to 400": 1
+      }
+    },
+    {
+      "title": "Mobile EV charging and transport shuttles",
       "count": 3,
       "offers": 0,
       "evidence": "emerging",
@@ -107,159 +141,7 @@
       }
     },
     {
-      "title": "Local food picnic boxes and farm items",
-      "count": 3,
-      "offers": 1,
-      "evidence": "emerging",
-      "tags": {
-        "local_products": 3,
-        "farm_visits": 2,
-        "restaurant_and_catering": 1,
-        "cultural_food": 1
-      },
-      "places": {
-        "Liwa Oasis villages": 1,
-        "Madinat Zayed": 1,
-        "On the road to Liwa": 1
-      },
-      "times": {
-        "morning": 2,
-        "anytime": 1
-      },
-      "groups": {
-        "2": 2,
-        "Solo": 1
-      },
-      "prices": {
-        "Under AED 50": 3
-      }
-    },
-    {
-      "title": "Family desert camping and overnight stays",
-      "count": 3,
-      "offers": 0,
-      "evidence": "emerging",
-      "tags": {
-        "camping_and_camps": 3,
-        "accommodation": 2,
-        "equipment_rental": 1
-      },
-      "places": {
-        "Anywhere in Al Dhafra": 2,
-        "Liwa Oasis villages": 1
-      },
-      "times": {
-        "night": 3
-      },
-      "groups": {
-        "6 or more": 2,
-        "2": 1
-      },
-      "prices": {
-        "AED 50 to 150": 2,
-        "AED 150 to 400": 1
-      }
-    },
-    {
-      "title": "Camping gear rentals and overnight equipment",
-      "count": 3,
-      "offers": 0,
-      "evidence": "emerging",
-      "tags": {
-        "equipment_rental": 3,
-        "camping_and_camps": 3
-      },
-      "places": {
-        "Liwa Village / Tal Moreeb": 2,
-        "Anywhere in Al Dhafra": 1
-      },
-      "times": {
-        "night": 2,
-        "evening": 1
-      },
-      "groups": {
-        "3 to 5": 3
-      },
-      "prices": {}
-    },
-    {
-      "title": "Traditional cooking and local craft workshops",
-      "count": 3,
-      "offers": 0,
-      "evidence": "emerging",
-      "tags": {
-        "crafts_and_souvenirs": 2,
-        "home_food_and_bnb": 1,
-        "cultural_food": 1,
-        "heritage_and_storytelling": 1,
-        "events_and_entertainment": 1
-      },
-      "places": {
-        "Ghayathi": 2,
-        "Ruwais": 1
-      },
-      "times": {
-        "afternoon": 2,
-        "anytime": 1
-      },
-      "groups": {
-        "Solo": 2,
-        "3 to 5": 1
-      },
-      "prices": {
-        "AED 50 to 150": 3
-      }
-    },
-    {
-      "title": "Sandboarding and dune adventure activities",
-      "count": 3,
-      "offers": 0,
-      "evidence": "emerging",
-      "tags": {
-        "desert_activities": 3,
-        "equipment_rental": 2,
-        "tour_guide": 2,
-        "wellness_and_quiet": 1
-      },
-      "places": {
-        "Liwa Village / Tal Moreeb": 3
-      },
-      "times": {
-        "evening": 2,
-        "afternoon": 1
-      },
-      "groups": {
-        "3 to 5": 2,
-        "Solo": 1
-      },
-      "prices": {
-        "Under AED 50": 2,
-        "AED 50 to 150": 1
-      }
-    },
-    {
-      "title": "Desert transportation and 4x4 driver services",
-      "count": 2,
-      "offers": 1,
-      "evidence": "early signal",
-      "tags": {
-        "transport_and_driver": 2,
-        "desert_activities": 1
-      },
-      "places": {
-        "Liwa Village / Tal Moreeb": 2
-      },
-      "times": {
-        "anytime": 1,
-        "night": 1
-      },
-      "groups": {
-        "2": 2
-      },
-      "prices": {}
-    },
-    {
-      "title": "Bedouin stargazing and cultural storytelling experiences",
+      "title": "Bedouin storytelling and stargazing experiences",
       "count": 2,
       "offers": 0,
       "evidence": "early signal",
@@ -286,50 +168,70 @@
       }
     },
     {
-      "title": "Coffee and traditional meals along the road",
+      "title": "Desert 4x4 transfers and driver services",
       "count": 2,
       "offers": 1,
       "evidence": "early signal",
       "tags": {
-        "cafe_and_coffee": 1,
-        "cultural_food": 1,
-        "restaurant_and_catering": 1,
-        "home_food_and_bnb": 1
+        "transport_and_driver": 2,
+        "desert_activities": 1
       },
       "places": {
-        "On the road to Liwa": 1,
-        "Liwa Oasis villages": 1
+        "Liwa Village / Tal Moreeb": 2
       },
       "times": {
-        "morning": 1,
-        "evening": 1
+        "anytime": 1,
+        "night": 1
       },
       "groups": {
-        "Solo": 1,
-        "6 or more": 1
+        "2": 2
+      },
+      "prices": {}
+    },
+    {
+      "title": "Date farm tours and local tastings",
+      "count": 2,
+      "offers": 0,
+      "evidence": "early signal",
+      "tags": {
+        "farm_visits": 2,
+        "local_products": 2,
+        "cafe_and_coffee": 1
+      },
+      "places": {
+        "Liwa Oasis villages": 2
+      },
+      "times": {
+        "morning": 2
+      },
+      "groups": {
+        "3 to 5": 1,
+        "2": 1
       },
       "prices": {
+        "AED 50 to 150": 1,
         "Under AED 50": 1
       }
     },
     {
-      "title": "Beachfront cabana and coastal barbecue rentals",
+      "title": "Sandboarding tours and dune safety guides",
       "count": 2,
-      "offers": 1,
+      "offers": 0,
       "evidence": "early signal",
       "tags": {
+        "desert_activities": 2,
         "equipment_rental": 2,
-        "camping_and_camps": 1
+        "tour_guide": 1
       },
       "places": {
-        "Al Mughaira coast": 2
+        "Liwa Village / Tal Moreeb": 2
       },
       "times": {
-        "anytime": 1,
-        "evening": 1
+        "evening": 1,
+        "afternoon": 1
       },
       "groups": {
-        "2": 1,
+        "Solo": 1,
         "3 to 5": 1
       },
       "prices": {
@@ -338,7 +240,32 @@
       }
     },
     {
-      "title": "Showers, lockers, and camping support facilities",
+      "title": "Traditional artisan weaving and pottery workshops",
+      "count": 2,
+      "offers": 0,
+      "evidence": "early signal",
+      "tags": {
+        "crafts_and_souvenirs": 2,
+        "heritage_and_storytelling": 1,
+        "events_and_entertainment": 1
+      },
+      "places": {
+        "Ghayathi": 1,
+        "Ruwais": 1
+      },
+      "times": {
+        "afternoon": 2
+      },
+      "groups": {
+        "3 to 5": 1,
+        "Solo": 1
+      },
+      "prices": {
+        "AED 50 to 150": 2
+      }
+    },
+    {
+      "title": "Showers, changing rooms, and lockers near dunes",
       "count": 2,
       "offers": 0,
       "evidence": "early signal",
@@ -364,32 +291,28 @@
       }
     },
     {
-      "title": "Guided farm tours and local date experiences",
+      "title": "Camping gear rentals and power equipment",
       "count": 2,
       "offers": 0,
       "evidence": "early signal",
       "tags": {
-        "farm_visits": 2,
-        "local_products": 2,
-        "cafe_and_coffee": 1
+        "equipment_rental": 2,
+        "camping_and_camps": 2
       },
       "places": {
-        "Liwa Oasis villages": 2
+        "Liwa Village / Tal Moreeb": 1,
+        "Anywhere in Al Dhafra": 1
       },
       "times": {
-        "morning": 2
+        "night": 2
       },
       "groups": {
-        "3 to 5": 1,
-        "2": 1
+        "3 to 5": 2
       },
-      "prices": {
-        "AED 50 to 150": 1,
-        "Under AED 50": 1
-      }
+      "prices": {}
     },
     {
-      "title": "Camel feeding and farm visits for children",
+      "title": "Camel feeding experiences at local farms",
       "count": 2,
       "offers": 0,
       "evidence": "early signal",
@@ -412,26 +335,132 @@
       }
     },
     {
-      "title": "Local photography services",
+      "title": "Beachfront cabanas and coastal barbecue rentals",
+      "count": 2,
+      "offers": 1,
+      "evidence": "early signal",
+      "tags": {
+        "equipment_rental": 2,
+        "camping_and_camps": 1
+      },
+      "places": {
+        "Al Mughaira coast": 2
+      },
+      "times": {
+        "anytime": 1,
+        "evening": 1
+      },
+      "groups": {
+        "2": 1,
+        "3 to 5": 1
+      },
+      "prices": {
+        "Under AED 50": 1,
+        "AED 50 to 150": 1
+      }
+    },
+    {
+      "title": "Coffee and fresh local snacks along the road",
+      "count": 2,
+      "offers": 2,
+      "evidence": "early signal",
+      "tags": {
+        "cafe_and_coffee": 1,
+        "farm_visits": 1,
+        "local_products": 1,
+        "cultural_food": 1
+      },
+      "places": {
+        "On the road to Liwa": 2
+      },
+      "times": {
+        "morning": 2
+      },
+      "groups": {
+        "Solo": 1,
+        "2": 1
+      },
+      "prices": {
+        "Under AED 50": 2
+      }
+    },
+    {
+      "title": "Locally harvested honey and traditional meals",
+      "count": 2,
+      "offers": 0,
+      "evidence": "early signal",
+      "tags": {
+        "cultural_food": 1,
+        "restaurant_and_catering": 1,
+        "home_food_and_bnb": 1,
+        "local_products": 1,
+        "farm_visits": 1
+      },
+      "places": {
+        "Liwa Oasis villages": 1,
+        "Madinat Zayed": 1
+      },
+      "times": {
+        "evening": 1,
+        "anytime": 1
+      },
+      "groups": {
+        "6 or more": 1,
+        "Solo": 1
+      },
+      "prices": {
+        "Under AED 50": 1
+      }
+    },
+    {
+      "title": "Local photography and self-guided heritage maps",
+      "count": 2,
+      "offers": 0,
+      "evidence": "early signal",
+      "tags": {
+        "photography_and_media": 1,
+        "visitor_information": 1,
+        "heritage_and_storytelling": 1
+      },
+      "places": {
+        "Anywhere in Al Dhafra": 2
+      },
+      "times": {
+        "evening": 1,
+        "anytime": 1
+      },
+      "groups": {
+        "3 to 5": 1,
+        "Solo": 1
+      },
+      "prices": {
+        "Free only": 1
+      }
+    },
+    {
+      "title": "Traditional cooking classes in local homes",
       "count": 1,
       "offers": 0,
       "evidence": "early signal",
       "tags": {
-        "photography_and_media": 1
+        "home_food_and_bnb": 1,
+        "cultural_food": 1
       },
       "places": {
-        "Anywhere in Al Dhafra": 1
+        "Ghayathi": 1
       },
       "times": {
-        "evening": 1
+        "anytime": 1
       },
       "groups": {
-        "3 to 5": 1
+        "Solo": 1
       },
-      "prices": {}
+      "prices": {
+        "AED 50 to 150": 1
+      }
     },
     {
-      "title": "Roadside rest areas and children play spaces",
+      "title": "Roadside rest areas and children's play spots",
       "count": 1,
       "offers": 0,
       "evidence": "early signal",
@@ -452,7 +481,72 @@
       }
     },
     {
-      "title": "Guided fishing lessons and pier rentals",
+      "title": "Pet sitting and dog boarding services",
+      "count": 1,
+      "offers": 0,
+      "evidence": "early signal",
+      "tags": {
+        "other": 1
+      },
+      "places": {
+        "Ruwais": 1
+      },
+      "times": {
+        "afternoon": 1
+      },
+      "groups": {
+        "Solo": 1
+      },
+      "prices": {
+        "Under AED 50": 1
+      }
+    },
+    {
+      "title": "Vehicle recovery boards for desert driving",
+      "count": 1,
+      "offers": 0,
+      "evidence": "early signal",
+      "tags": {
+        "equipment_rental": 1,
+        "desert_activities": 1
+      },
+      "places": {
+        "Liwa Village / Tal Moreeb": 1
+      },
+      "times": {
+        "morning": 1
+      },
+      "groups": {
+        "2": 1
+      },
+      "prices": {
+        "Under AED 50": 1
+      }
+    },
+    {
+      "title": "Pre-packed desert picnic food boxes",
+      "count": 1,
+      "offers": 0,
+      "evidence": "early signal",
+      "tags": {
+        "local_products": 1,
+        "restaurant_and_catering": 1
+      },
+      "places": {
+        "Liwa Oasis villages": 1
+      },
+      "times": {
+        "morning": 1
+      },
+      "groups": {
+        "2": 1
+      },
+      "prices": {
+        "Under AED 50": 1
+      }
+    },
+    {
+      "title": "Pier fishing lessons with equipment included",
       "count": 1,
       "offers": 0,
       "evidence": "early signal",
@@ -475,50 +569,7 @@
       }
     },
     {
-      "title": "Pet sitting and animal boarding services",
-      "count": 1,
-      "offers": 0,
-      "evidence": "early signal",
-      "tags": {
-        "other": 1
-      },
-      "places": {
-        "Ruwais": 1
-      },
-      "times": {
-        "afternoon": 1
-      },
-      "groups": {
-        "Solo": 1
-      },
-      "prices": {
-        "Under AED 50": 1
-      }
-    },
-    {
-      "title": "Vehicle recovery boards and safety equipment",
-      "count": 1,
-      "offers": 0,
-      "evidence": "early signal",
-      "tags": {
-        "equipment_rental": 1,
-        "desert_activities": 1
-      },
-      "places": {
-        "Liwa Village / Tal Moreeb": 1
-      },
-      "times": {
-        "morning": 1
-      },
-      "groups": {
-        "2": 1
-      },
-      "prices": {
-        "Under AED 50": 1
-      }
-    },
-    {
-      "title": "Handmade local souvenirs shopping",
+      "title": "Handmade local souvenirs and crafts",
       "count": 1,
       "offers": 0,
       "evidence": "early signal",
@@ -539,31 +590,32 @@
       }
     },
     {
-      "title": "Self-guided historic heritage and picnic maps",
+      "title": "Ladies-only morning desert walks",
       "count": 1,
       "offers": 0,
       "evidence": "early signal",
       "tags": {
-        "visitor_information": 1,
-        "heritage_and_storytelling": 1
+        "desert_activities": 1,
+        "wellness_and_quiet": 1,
+        "tour_guide": 1
       },
       "places": {
-        "Anywhere in Al Dhafra": 1
+        "Liwa Village / Tal Moreeb": 1
       },
       "times": {
-        "anytime": 1
+        "evening": 1
       },
       "groups": {
-        "Solo": 1
+        "3 to 5": 1
       },
       "prices": {
-        "Free only": 1
+        "Under AED 50": 1
       }
     }
   ],
   "wishes": [
     {
-      "theme": "Guided farm tours and local date experiences",
+      "theme": "Date farm tours and local tastings",
       "ref": "eca7ec274e",
       "offers": 0,
       "offers_verified": 0,
@@ -579,10 +631,13 @@
       "group": "3 to 5",
       "price_person": "AED 50 to 150",
       "price_group": null,
-      "date": "2026-12-08"
+      "date": "2026-12-08",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Bedouin stargazing and cultural storytelling experiences",
+      "theme": "Bedouin storytelling and stargazing experiences",
       "ref": "4144d27e87",
       "offers": 0,
       "offers_verified": 0,
@@ -598,10 +653,13 @@
       "group": "6 or more",
       "price_person": "AED 50 to 150",
       "price_group": null,
-      "date": "2026-12-08"
+      "date": "2026-12-08",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Family desert camping and overnight stays",
+      "theme": "Family camping, tents, and overnight setups",
       "ref": "8a8eec290a",
       "offers": 0,
       "offers_verified": 0,
@@ -616,10 +674,13 @@
       "group": "6 or more",
       "price_person": "AED 150 to 400",
       "price_group": null,
-      "date": "2026-12-08"
+      "date": "2026-12-08",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Beachfront cabana and coastal barbecue rentals",
+      "theme": "Beachfront cabanas and coastal barbecue rentals",
       "ref": "105ca4f3f1",
       "offers": 1,
       "offers_verified": 0,
@@ -634,10 +695,13 @@
       "group": "2",
       "price_person": "Under AED 50",
       "price_group": null,
-      "date": "2026-12-08"
+      "date": "2026-12-08",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Desert transportation and 4x4 driver services",
+      "theme": "Desert 4x4 transfers and driver services",
       "ref": "855a47cbd3",
       "offers": 1,
       "offers_verified": 0,
@@ -652,10 +716,13 @@
       "group": "2",
       "price_person": null,
       "price_group": "AED 200 to 500",
-      "date": "2026-12-08"
+      "date": "2026-12-08",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Camping gear rentals and overnight equipment",
+      "theme": "Camping gear rentals and power equipment",
       "ref": "4c7cd04efc",
       "offers": 0,
       "offers_verified": 0,
@@ -670,10 +737,13 @@
       "group": "3 to 5",
       "price_person": null,
       "price_group": null,
-      "date": "2026-12-08"
+      "date": "2026-12-08",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Local photography services",
+      "theme": "Local photography and self-guided heritage maps",
       "ref": "5a9455bde7",
       "offers": 0,
       "offers_verified": 0,
@@ -687,10 +757,13 @@
       "group": "3 to 5",
       "price_person": null,
       "price_group": null,
-      "date": "2026-12-08"
+      "date": "2026-12-08",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Self-guided historic heritage and picnic maps",
+      "theme": "Local photography and self-guided heritage maps",
       "ref": "fd03619554",
       "offers": 0,
       "offers_verified": 0,
@@ -705,10 +778,13 @@
       "group": "Solo",
       "price_person": "Free only",
       "price_group": null,
-      "date": "2026-12-08"
+      "date": "2026-12-08",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Local food picnic boxes and farm items",
+      "theme": "Pre-packed desert picnic food boxes",
       "ref": "ed0a72003c",
       "offers": 0,
       "offers_verified": 0,
@@ -723,10 +799,13 @@
       "group": "2",
       "price_person": "Under AED 50",
       "price_group": null,
-      "date": "2026-12-08"
+      "date": "2026-12-08",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Family desert camping and overnight stays",
+      "theme": "Family camping, tents, and overnight setups",
       "ref": "29081f25c6",
       "offers": 0,
       "offers_verified": 0,
@@ -741,10 +820,13 @@
       "group": "6 or more",
       "price_person": "AED 50 to 150",
       "price_group": "AED 200 to 500",
-      "date": "2026-12-08"
+      "date": "2026-12-08",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Camel feeding and farm visits for children",
+      "theme": "Camel feeding experiences at local farms",
       "ref": "31c62e4646",
       "offers": 0,
       "offers_verified": 0,
@@ -759,10 +841,13 @@
       "group": "3 to 5",
       "price_person": "AED 50 to 150",
       "price_group": null,
-      "date": "2026-12-09"
+      "date": "2026-12-09",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Sandboarding and dune adventure activities",
+      "theme": "Sandboarding tours and dune safety guides",
       "ref": "d0a0645912",
       "offers": 0,
       "offers_verified": 0,
@@ -777,10 +862,13 @@
       "group": "Solo",
       "price_person": "Under AED 50",
       "price_group": null,
-      "date": "2026-12-09"
+      "date": "2026-12-09",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Roadside rest areas and children play spaces",
+      "theme": "Roadside rest areas and children's play spots",
       "ref": "8317050c36",
       "offers": 0,
       "offers_verified": 0,
@@ -794,10 +882,13 @@
       "group": "3 to 5",
       "price_person": "Free only",
       "price_group": "Free only",
-      "date": "2026-12-09"
+      "date": "2026-12-09",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Showers, lockers, and camping support facilities",
+      "theme": "Showers, changing rooms, and lockers near dunes",
       "ref": "eacc576cd4",
       "offers": 0,
       "offers_verified": 0,
@@ -812,10 +903,13 @@
       "group": "Solo",
       "price_person": "Under AED 50",
       "price_group": null,
-      "date": "2026-12-09"
+      "date": "2026-12-09",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Vehicle recovery boards and safety equipment",
+      "theme": "Vehicle recovery boards for desert driving",
       "ref": "da7c3c0c76",
       "offers": 0,
       "offers_verified": 0,
@@ -830,10 +924,13 @@
       "group": "2",
       "price_person": "Under AED 50",
       "price_group": null,
-      "date": "2026-12-09"
+      "date": "2026-12-09",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Camping gear rentals and overnight equipment",
+      "theme": "Family camping, tents, and overnight setups",
       "ref": "c87746eb7c",
       "offers": 0,
       "offers_verified": 0,
@@ -848,10 +945,13 @@
       "group": "3 to 5",
       "price_person": null,
       "price_group": "AED 200 to 500",
-      "date": "2026-12-09"
+      "date": "2026-12-09",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Traditional cooking and local craft workshops",
+      "theme": "Traditional cooking classes in local homes",
       "ref": "e56352739e",
       "offers": 0,
       "offers_verified": 0,
@@ -866,10 +966,13 @@
       "group": "Solo",
       "price_person": "AED 50 to 150",
       "price_group": null,
-      "date": "2026-12-09"
+      "date": "2026-12-09",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Bedouin stargazing and cultural storytelling experiences",
+      "theme": "Bedouin storytelling and stargazing experiences",
       "ref": "2271bc4cc9",
       "offers": 0,
       "offers_verified": 0,
@@ -883,10 +986,13 @@
       "group": "2",
       "price_person": "Under AED 50",
       "price_group": null,
-      "date": "2026-12-09"
+      "date": "2026-12-09",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Coffee and traditional meals along the road",
+      "theme": "Coffee and fresh local snacks along the road",
       "ref": "3e86412544",
       "offers": 1,
       "offers_verified": 0,
@@ -900,10 +1006,13 @@
       "group": "Solo",
       "price_person": "Under AED 50",
       "price_group": null,
-      "date": "2026-12-09"
+      "date": "2026-12-09",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Beachfront cabana and coastal barbecue rentals",
+      "theme": "Beachfront cabanas and coastal barbecue rentals",
       "ref": "78cb8af872",
       "offers": 0,
       "offers_verified": 0,
@@ -917,10 +1026,13 @@
       "group": "3 to 5",
       "price_person": "AED 50 to 150",
       "price_group": null,
-      "date": "2026-12-09"
+      "date": "2026-12-09",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Camel feeding and farm visits for children",
+      "theme": "Camel feeding experiences at local farms",
       "ref": "a7eacab8be",
       "offers": 0,
       "offers_verified": 0,
@@ -935,10 +1047,13 @@
       "group": "3 to 5",
       "price_person": "Under AED 50",
       "price_group": null,
-      "date": "2026-12-09"
+      "date": "2026-12-09",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Camping gear rentals and overnight equipment",
+      "theme": "Camping gear rentals and power equipment",
       "ref": "d91cb9bb69",
       "offers": 0,
       "offers_verified": 0,
@@ -953,10 +1068,13 @@
       "group": "3 to 5",
       "price_person": null,
       "price_group": "Under AED 200",
-      "date": "2026-12-09"
+      "date": "2026-12-09",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Handmade local souvenirs shopping",
+      "theme": "Handmade local souvenirs and crafts",
       "ref": "fd8640018c",
       "offers": 0,
       "offers_verified": 0,
@@ -970,10 +1088,13 @@
       "group": "Solo",
       "price_person": "Under AED 50",
       "price_group": null,
-      "date": "2026-12-10"
+      "date": "2026-12-10",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Guided farm tours and local date experiences",
+      "theme": "Date farm tours and local tastings",
       "ref": "580bfcca6d",
       "offers": 0,
       "offers_verified": 0,
@@ -988,10 +1109,13 @@
       "group": "2",
       "price_person": "Under AED 50",
       "price_group": null,
-      "date": "2026-12-10"
+      "date": "2026-12-10",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Family desert camping and overnight stays",
+      "theme": "Family camping, tents, and overnight setups",
       "ref": "b38c5130ca",
       "offers": 0,
       "offers_verified": 0,
@@ -1006,10 +1130,13 @@
       "group": "2",
       "price_person": "AED 50 to 150",
       "price_group": null,
-      "date": "2026-12-10"
+      "date": "2026-12-10",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Desert transportation and 4x4 driver services",
+      "theme": "Desert 4x4 transfers and driver services",
       "ref": "c5a7316338",
       "offers": 0,
       "offers_verified": 0,
@@ -1023,10 +1150,13 @@
       "group": "2",
       "price_person": null,
       "price_group": "AED 200 to 500",
-      "date": "2026-12-10"
+      "date": "2026-12-10",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Coffee and traditional meals along the road",
+      "theme": "Locally harvested honey and traditional meals",
       "ref": "23bffacf32",
       "offers": 0,
       "offers_verified": 0,
@@ -1042,10 +1172,13 @@
       "group": "6 or more",
       "price_person": null,
       "price_group": "AED 500 to 1,000",
-      "date": "2026-12-10"
+      "date": "2026-12-10",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Sandboarding and dune adventure activities",
+      "theme": "Ladies-only morning desert walks",
       "ref": "dd480245e9",
       "offers": 0,
       "offers_verified": 0,
@@ -1061,10 +1194,13 @@
       "group": "3 to 5",
       "price_person": "Under AED 50",
       "price_group": null,
-      "date": "2026-12-10"
+      "date": "2026-12-10",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Local food picnic boxes and farm items",
+      "theme": "Locally harvested honey and traditional meals",
       "ref": "83d848babd",
       "offers": 0,
       "offers_verified": 0,
@@ -1079,10 +1215,13 @@
       "group": "Solo",
       "price_person": "Under AED 50",
       "price_group": null,
-      "date": "2026-12-10"
+      "date": "2026-12-10",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Guided fishing lessons and pier rentals",
+      "theme": "Pier fishing lessons with equipment included",
       "ref": "dc5fb548de",
       "offers": 0,
       "offers_verified": 0,
@@ -1098,10 +1237,13 @@
       "group": "2",
       "price_person": "Under AED 50",
       "price_group": null,
-      "date": "2026-12-10"
+      "date": "2026-12-10",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "EV charging and public transport shuttles",
+      "theme": "Mobile EV charging and transport shuttles",
       "ref": "5ba5c50077",
       "offers": 0,
       "offers_verified": 0,
@@ -1116,10 +1258,13 @@
       "group": "Solo",
       "price_person": "AED 50 to 150",
       "price_group": null,
-      "date": "2026-12-10"
+      "date": "2026-12-10",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Showers, lockers, and camping support facilities",
+      "theme": "Showers, changing rooms, and lockers near dunes",
       "ref": "64dc106577",
       "offers": 0,
       "offers_verified": 0,
@@ -1134,10 +1279,13 @@
       "group": "3 to 5",
       "price_person": "Under AED 50",
       "price_group": null,
-      "date": "2026-12-10"
+      "date": "2026-12-10",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Traditional cooking and local craft workshops",
+      "theme": "Traditional artisan weaving and pottery workshops",
       "ref": "ef2ea0267f",
       "offers": 0,
       "offers_verified": 0,
@@ -1152,10 +1300,13 @@
       "group": "3 to 5",
       "price_person": "AED 50 to 150",
       "price_group": null,
-      "date": "2026-12-10"
+      "date": "2026-12-10",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "EV charging and public transport shuttles",
+      "theme": "Mobile EV charging and transport shuttles",
       "ref": "d2247d0e4d",
       "offers": 0,
       "offers_verified": 0,
@@ -1170,10 +1321,13 @@
       "group": "Solo",
       "price_person": "Under AED 50",
       "price_group": null,
-      "date": "2026-12-10"
+      "date": "2026-12-10",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Sandboarding and dune adventure activities",
+      "theme": "Sandboarding tours and dune safety guides",
       "ref": "f2d2232902",
       "offers": 0,
       "offers_verified": 0,
@@ -1189,10 +1343,13 @@
       "group": "3 to 5",
       "price_person": "AED 50 to 150",
       "price_group": null,
-      "date": "2026-12-10"
+      "date": "2026-12-10",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "Local food picnic boxes and farm items",
+      "theme": "Coffee and fresh local snacks along the road",
       "ref": "277bd0d590",
       "offers": 1,
       "offers_verified": 0,
@@ -1208,10 +1365,13 @@
       "group": "2",
       "price_person": "Under AED 50",
       "price_group": null,
-      "date": "2026-12-10"
+      "date": "2026-12-10",
+      "vh": null,
+      "why": null,
+      "trip": null
     },
     {
-      "theme": "EV charging and public transport shuttles",
+      "theme": "Mobile EV charging and transport shuttles",
       "ref": "8fdfd50f57",
       "offers": 0,
       "offers_verified": 0,
@@ -1226,10 +1386,13 @@
       "group": "2",
       "price_person": "Under AED 50",
       "price_group": null,
-      "date": "2026-12-12"
+      "date": "2026-12-12",
+      "vh": "559813ad",
+      "why": "not_available",
+      "trip": "day_trip"
     },
     {
-      "theme": "Traditional cooking and local craft workshops",
+      "theme": "Traditional artisan weaving and pottery workshops",
       "ref": "c25ede4277",
       "offers": 0,
       "offers_verified": 0,
@@ -1244,10 +1407,13 @@
       "group": "Solo",
       "price_person": "AED 50 to 150",
       "price_group": null,
-      "date": "2026-12-12"
+      "date": "2026-12-12",
+      "vh": "559813ad",
+      "why": "not_available",
+      "trip": "resident"
     },
     {
-      "theme": "Pet sitting and animal boarding services",
+      "theme": "Pet sitting and dog boarding services",
       "ref": "eabcf5a241",
       "offers": 0,
       "offers_verified": 0,
@@ -1261,7 +1427,10 @@
       "group": "Solo",
       "price_person": "Under AED 50",
       "price_group": null,
-      "date": "2026-12-12"
+      "date": "2026-12-12",
+      "vh": "06309e43",
+      "why": "not_available",
+      "trip": "day_trip"
     }
   ]
 }

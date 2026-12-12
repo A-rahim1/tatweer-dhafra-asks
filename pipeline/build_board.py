@@ -85,7 +85,8 @@ def count_offers():
 
 def fingerprint(wishes, offers):
     keys = [(w["id"], w["wish_clean"], w.get("tags"), w["place"], w["time_of_day"],
-             w["group_size"], w.get("pay_band"), w.get("pay_group_band")) for w in wishes]
+             w["group_size"], w.get("pay_band"), w.get("pay_group_band"),
+             w.get("visitor_id"), w.get("why_missing"), w.get("trip_type")) for w in wishes]
     return hashlib.sha256(json.dumps([keys, offers], default=str, sort_keys=True).encode()).hexdigest()[:16]
 
 
@@ -124,6 +125,9 @@ def main():
             "price_person": w.get("pay_band"),
             "price_group": w.get("pay_group_band"),
             "date": (w.get("created_at") or "")[:10],
+            "vh": hashlib.sha256(w["visitor_id"].encode()).hexdigest()[:8] if w.get("visitor_id") else None,
+            "why": w.get("why_missing"),
+            "trip": w.get("trip_type"),
         })
 
     themes = []
@@ -142,10 +146,15 @@ def main():
         })
     themes.sort(key=lambda t: -t["count"])
 
+    ids = [w["visitor_id"] for w in wishes if w.get("visitor_id")]
+    visitor_stats = {"wishes_with_id": len(ids), "visitors": len(set(ids)),
+                     "wishes_without_id": len(wishes) - len(ids)}
+
     board = {
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "source_hash": fp if grouped else "",  # empty means: try the AI grouping again next run
         "note": "Early data from a small group of visitors. Indicative, not representative.",
+        "visitor_stats": visitor_stats,
         "total": len(rows),
         "offers_total": sum(r["offers"] for r in rows),
         "offers_verified": sum(r["offers_verified"] for r in rows),
