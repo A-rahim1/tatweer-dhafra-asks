@@ -71,3 +71,4 @@ Dhafra Asks (Track 2). Solo builder. Build phase.
 - 8 Dec: form updated from first-user feedback (clearer prices, group price, anytime, send another, solo)
 - 9 Dec: pipeline scrubs personal data and tags wishes; board with tag lookup live; outreach to local businesses started
 - 10 Dec: board redesign (icon facts, demand bars), scheduled GitHub Actions run working, added one-page launch kit (English and Arabic)
+- 12 Dec: form v3: optional "why couldn't you find it" and "trip type", anonymous visitor number

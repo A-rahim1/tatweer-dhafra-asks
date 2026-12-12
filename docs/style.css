@@ -121,3 +121,10 @@ button:disabled { opacity:.6; cursor:wait; } select:disabled { opacity:.5; curso
 .kit h4 { margin:1rem 0 .2rem; font-size:.85rem; letter-spacing:.04em; text-transform:uppercase; color:var(--clay); }
 .kit-text { margin:0; max-width:65ch; }
 .kit-steps { margin:.2rem 0 .6rem; padding-inline-start:1.3rem; }
+
+
+.more { margin-top:1.2rem; border-top:1px solid var(--line); padding-top:.2rem; }
+.more > summary { cursor:pointer; font-weight:600; padding:.8rem 0; color:var(--palm); list-style:none; }
+.more > summary::-webkit-details-marker { display:none; }
+.more > summary::before { content:"+ "; color:var(--clay); font-weight:700; }
+.more[open] > summary::before { content:"\2212 "; }

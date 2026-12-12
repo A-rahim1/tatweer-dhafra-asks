@@ -24,6 +24,22 @@ function setLastSent() {
   try { localStorage.setItem("lastWish", String(Date.now())); } catch { /* ignore */ }
 }
 
+// Random anonymous number so one person's wishes can be counted as one visitor
+function newId() {
+  if (window.crypto && crypto.randomUUID) return crypto.randomUUID();
+  return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (c) => {
+    const r = Math.floor(Math.random() * 16);
+    return (c === "x" ? r : (r & 3) | 8).toString(16);
+  });
+}
+function getVisitorId() {
+  try {
+    let id = localStorage.getItem("visitorId");
+    if (!id) { id = newId(); localStorage.setItem("visitorId", id); }
+    return id;
+  } catch { return null; }
+}
+
 function showError(message) {
   errorBox.textContent = message;
   errorBox.hidden = false;
@@ -78,6 +94,9 @@ form.addEventListener("submit", async (event) => {
     group_size: form.group.value,
     pay_band: form.pay.value || null,
     pay_group_band: solo ? null : (form.pay_group.value || null),
+    visitor_id: getVisitorId(),
+    why_missing: form.why.value || null,
+    trip_type: form.trip.value || null,
   };
 
   submitBtn.disabled = true;
@@ -113,9 +132,11 @@ form.addEventListener("submit", async (event) => {
 });
 
 anotherBtn.addEventListener("click", () => {
-  const keepGroup = form.group.value; // same group, so keep it
+  const keepGroup = form.group.value; // same group and trip, so keep them
+  const keepTrip = form.trip.value;
   form.reset();
   form.group.value = keepGroup;
+  form.trip.value = keepTrip;
   syncGroupPrice();                    // reset() does not trigger the change event
   count.textContent = "0";
   errorBox.hidden = true;

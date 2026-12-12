@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=12">
+  <link rel="stylesheet" href="style.css?v=13">
 </head>
 <body data-time="anytime">
   <header class="hero">
@@ -86,7 +86,27 @@
         <p id="pay-group-note" class="hint" hidden>A group price is not needed when you are solo. Please choose a price per person.</p>
       </fieldset>
 
-      <p class="privacy">Please do not write your name, phone number or other personal details. Wishes are anonymous and only shared in summary.</p>
+      <details class="more">
+        <summary>Help us understand more <span class="opt">(optional, 10 seconds)</span></summary>
+        <label for="why">Why couldn't you find it?</label>
+        <select id="why" name="why">
+          <option value="">Skip</option>
+          <option value="not_available">It was not available</option>
+          <option value="did_not_know_where">I did not know where to look</option>
+          <option value="too_expensive">It was too expensive</option>
+          <option value="too_far">It was too far away</option>
+          <option value="fully_booked">It was fully booked or closed</option>
+        </select>
+        <label for="trip">Your trip</label>
+        <select id="trip" name="trip">
+          <option value="">Skip</option>
+          <option value="day_trip">Day trip</option>
+          <option value="overnight">Staying overnight</option>
+          <option value="resident">I live in Al Dhafra</option>
+        </select>
+      </details>
+
+      <p class="privacy">Please do not write your name, phone number or other personal details. Wishes are anonymous and only shared in summary. To avoid counting one person's wishes twice, your browser keeps a random anonymous number. It is not linked to your name, phone or any account.</p>
       <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
       <p id="error" class="error" hidden></p>
       <button type="submit">Send my wish</button>
@@ -100,6 +120,6 @@
     </section>
   </main>
 
-  <script src="app.js?v=7"></script>
+  <script src="app.js?v=8"></script>
 </body>
 </html>
