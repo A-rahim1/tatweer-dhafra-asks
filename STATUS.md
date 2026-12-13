@@ -76,3 +76,4 @@ Dhafra Asks (Track 2). Solo builder. Build phase.
 - 10 Dec: board redesign, scheduled GitHub Actions run, launch kits
 - 12 Dec: form v3 (anonymous visitor number, optional questions), snapshot tiles, evidence tiers
 - 12-13 Dec: journey card and sample mode, optional notification box; first local business engaged (WhatsApp); follow-up sent.
+- 13 Dec : Heatmap for wishes When and where is added

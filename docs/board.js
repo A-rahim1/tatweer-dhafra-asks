@@ -4,6 +4,8 @@ const SUPABASE_KEY = "sb_publishable_R74aRznf_KZTC_x3T6CcRQ_EP4b_U9p";
 const DEMO = new URLSearchParams(location.search).get("demo") === "1";
 if (DEMO) document.title = "SAMPLE | " + document.title;
 
+const SLOTS = ["morning", "afternoon", "evening", "night", "anytime"];
+
 const FILTERS = [
   { id: "f-place", key: "place" },
   { id: "f-time", key: "time" },
@@ -331,6 +333,115 @@ function renderInsights(list) {
   }
 }
 
+function selectCell(place, slot) {
+  state.filters.place = place;
+  state.filters.time = slot;
+  document.getElementById("f-place").value = place;
+  document.getElementById("f-time").value = slot;
+  state.page = 0;
+  render();
+  document.getElementById("wishes-top").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function clearCell() {
+  state.filters.place = "";
+  state.filters.time = "";
+  document.getElementById("f-place").value = "";
+  document.getElementById("f-time").value = "";
+  state.page = 0;
+  render();
+}
+
+function renderHeat() {
+  const box = document.getElementById("heat");
+  box.replaceChildren();
+  const f = state.filters;
+  const list = state.data.wishes.filter((w) =>
+    (!state.tags.size || w.tags.some((t) => state.tags.has(t))) &&
+    (!f.group || w.group === f.group) &&
+    (!f.price_person || w.price_person === f.price_person));
+  if (!list.length) { box.appendChild(el("p", "hint", "No wishes match these choices yet.")); return; }
+
+  const grid = {};
+  const slotTotals = {};
+  list.forEach((w) => {
+    const row = grid[w.place] || (grid[w.place] = { total: 0 });
+    row[w.time] = (row[w.time] || 0) + 1;
+    row.total += 1;
+    slotTotals[w.time] = (slotTotals[w.time] || 0) + 1;
+  });
+  const places = Object.keys(grid).sort((a, b) => grid[b].total - grid[a].total);
+  let max = 1;
+  places.forEach((p) => SLOTS.forEach((s) => { max = Math.max(max, grid[p][s] || 0); }));
+
+  const table = el("table", "heat");
+  table.appendChild(el("caption", "sr", "Wishes by place and time of day"));
+  const thead = el("thead");
+  const hr = el("tr");
+  hr.appendChild(el("th", "", "Place"));
+  SLOTS.forEach((s) => hr.appendChild(el("th", "", cap(s))));
+  hr.appendChild(el("th", "", "All"));
+  thead.appendChild(hr);
+  table.appendChild(thead);
+
+  const body = el("tbody");
+  places.forEach((p) => {
+    const tr = el("tr");
+    const th = el("th", "rowh", p);
+    th.scope = "row";
+    tr.appendChild(th);
+    SLOTS.forEach((s) => {
+      const n = grid[p][s] || 0;
+      const td = el("td");
+      const cls = "cell" + (n ? "" : " zero") + (n / max > 0.55 ? " hi" : "") +
+                  (f.place === p && f.time === s ? " sel" : "");
+      const b = el("button", cls, n ? String(n) : "–");
+      b.type = "button";
+      b.style.setProperty("--i", n ? Math.max(0.15, n / max).toFixed(2) : "0");
+      if (!n) {
+        b.disabled = true;
+      } else {
+        b.setAttribute("aria-label", `${p}, ${s}: ${n} wish${n === 1 ? "" : "es"}`);
+        b.addEventListener("click", () => selectCell(p, s));
+      }
+      td.appendChild(b);
+      tr.appendChild(td);
+    });
+    tr.appendChild(el("td", "tot", String(grid[p].total)));
+    body.appendChild(tr);
+  });
+  table.appendChild(body);
+
+  const tfoot = el("tfoot");
+  const fr = el("tr");
+  fr.appendChild(el("th", "rowh", "All places"));
+  SLOTS.forEach((s) => fr.appendChild(el("td", "tot", String(slotTotals[s] || 0))));
+  fr.appendChild(el("td", "tot", String(list.length)));
+  tfoot.appendChild(fr);
+  table.appendChild(tfoot);
+
+  const wrap = el("div", "heat-wrap");
+  wrap.appendChild(table);
+  box.appendChild(wrap);
+
+  const timed = SLOTS.filter((s) => s !== "anytime").sort((a, b) => (slotTotals[b] || 0) - (slotTotals[a] || 0));
+  const topSlot = timed[0];
+  let msg = `${cap(places[0])} has the most wishes (${grid[places[0]].total} of ${list.length} in this view)`;
+  if (slotTotals[topSlot]) msg += `, and ${topSlot} is the most requested time (${slotTotals[topSlot]}).`; else msg += ".";
+  if (list.length < 10) msg += " Very few wishes in this view, so read this as a hint only.";
+  box.appendChild(el("p", "heat-note", msg));
+
+  const tools = el("div", "heat-tools");
+  tools.appendChild(el("span", "hint", "Wishes marked Anytime are included when you pick a time."));
+  if (f.place || f.time) {
+    const clear = el("button", "seg", "Clear place and time");
+    clear.type = "button";
+    clear.addEventListener("click", clearCell);
+    tools.appendChild(clear);
+  }
+  box.appendChild(tools);
+}
+
 function buildControls() {
   const box = document.getElementById("controls");
   const seg = el("div", "kit-lang");
@@ -414,6 +525,7 @@ function render() {
     "Rank and evidence use every wish in a theme, not only those in view. * Earlier wishes have no visitor number, so they are not counted as separate visitors."));
 
   renderInsights(list);
+  renderHeat();
 
   const box = document.getElementById("results");
   const pager = document.getElementById("pager");

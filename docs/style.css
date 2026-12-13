@@ -216,3 +216,23 @@ button:disabled { opacity:.6; cursor:wait; } select:disabled { opacity:.5; curso
 .opp-log .muted { color:var(--muted); }
 .demo-banner { margin:.5rem 0; padding:.5rem .8rem; background:#4c4a6e; color:#fff; border-radius:8px; font-weight:600; }
 @media (max-width:560px) { .steps { grid-template-columns:repeat(3,1fr); gap:.8rem .4rem; } }
+
+
+.sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+.heat-wrap { overflow-x:auto; }
+table.heat { border-collapse:separate; border-spacing:4px; width:100%; min-width:32rem; }
+.heat th { font-size:.8rem; font-weight:600; color:var(--muted); text-align:center; }
+.heat th.rowh { text-align:start; font-size:.9rem; color:var(--ink); white-space:nowrap; padding-inline-end:.6rem; }
+.heat td { padding:0; text-align:center; }
+.heat td.tot { font-size:.9rem; color:var(--muted); font-variant-numeric:tabular-nums; }
+.heat tfoot th, .heat tfoot td { padding-top:.3rem; border-top:1px solid var(--line); }
+.cell { --bg: color-mix(in srgb, var(--clay) calc(var(--i) * 100%), #fffaf0);
+  width:100%; margin:0; padding:.55rem 0; font-size:.95rem; font-weight:700; border-radius:8px;
+  border:1.5px solid transparent; background:var(--bg); color:var(--ink); }
+.cell.hi { color:#fff; }
+.cell:hover { background:var(--bg); border-color:var(--ink); }
+.cell.zero, .cell.zero:hover { background:transparent; color:#b3a58c; border-color:transparent; font-weight:400; cursor:default; opacity:1; }
+.cell.sel { border-color:var(--palm); box-shadow:0 0 0 2px var(--palm); }
+.heat-note { margin:.8rem 0 0; font-size:.95rem; }
+.heat-tools { display:flex; flex-wrap:wrap; align-items:center; gap:.4rem 1rem; margin-top:.4rem; }
+.heat-tools .hint { margin:0; }
