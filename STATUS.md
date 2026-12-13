@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 10 Dec 2026
+Last updated: FILL Dec 2026
 
 ## Summary
 
@@ -17,59 +17,62 @@ Dhafra Asks (Track 2). Solo builder. Build phase.
 
 ## Build parts
 
-- [x] Part 1: repo, README, wish form prototype, GitHub Pages
+- [x] Part 1: repo, README, wish form, GitHub Pages
 - [x] Part 2: Supabase, wishes really save
-- [x] Part 3: Python pipeline
-  - [x] Gemini client with 6-model fallback
-  - [x] Scrub personal data before any AI call
-  - [x] Categorise and tag each wish (1 to 3 tags from a fixed list)
-  - [x] Group similar wishes into themes and export board data
-  - [x] Scheduled automatic run (GitHub Actions, every 30 minutes)
+- [x] Part 3: Python pipeline (scrub, tag, group, evidence tiers, scheduled GitHub Actions run)
 - [ ] Part 4: Demand board for businesses
-  - [x] Board with tag lookup, filters, demand bars (design 2.1)
-  - [x] "I could offer this" button
+  - [x] Tag lookup, filters, details or one-line view with paging
+  - [x] Snapshot for the chosen tags (peak time, main place, price, visitors counted, gap type)
+  - [x] Themes ranked by five visible evidence checks, with a "how this is ranked" note
+  - [x] "I could offer this" with unconfirmed and confirmed counts
   - [x] Launch kits (English and Arabic)
+  - [x] Opportunity journey card (three tracked opportunities, sample mode)
+  - [x] Optional "tell me if someone offers this" box, only the number waiting is shown
+  - [ ] When and where heatmap (in progress)
   - [ ] Arabic interface
-- [ ] Part 5: real visitors, offer signals, proof collection
-- [ ] Part 6: polish, WHAT_EXISTS note, deck, demo video, submission
+- [ ] Part 5: more real visitors, journey evidence, proof collection
+- [ ] Part 6: polish, WHAT_EXISTS, AI_TOOLS, deck, demo video, submission
 
 ## What works right now
 
-- Wish form (price per person and per group, anytime option, send another wish)
-- Wishes save to a Supabase database
-- Pipeline: removes personal details, filters junk, tags each wish with an AI model and a fallback chain, groups wishes into themes
-- Public demand board: pick the tags that match your business, filter by place, time, group size and price
-- Board data updates automatically through GitHub Actions
-- one-page launch kit (English and Arabic) for top wishes.
+- Wish form with optional questions (why it could not be found, trip type, notification contact) and an anonymous visitor number
+- Wishes save to Supabase; the pipeline scrubs personal details, tags and groups them
+- Public board updates automatically through GitHub Actions
+- Businesses can pick their tags and see matching wishes, respond with "I could offer this", and read launch kits
 
-## Proof tracker (update as it grows)
+## Proof tracker
 
-| Measure | Count |
-|---|---|
-| Real wishes collected | 22 |
-| Real people who tested | 10+ |
-| "I could offer this" signals (confirmed) | 0 (0) |
-| Local Al Dhafra entities in contact | FILL |
+| Measure | Count | How it is counted |
+|---|---|---|
+| Wishes collected (approved) | 42 | Every wish that passed the privacy and spam filter |
+| Different visitor numbers | 5 | Counted from wishes sent since 12 Dec; one number per browser, so one person using two devices counts twice |
+| Wishes sent before 12 Dec | 36 | No visitor number, so the number of people behind them is unknown (they arrived in bursts, which suggests a small group sending several each) |
+| Testers who gave written feedback | ongoing | Written up in FEEDBACK.md |
+| Where the link was shared | 3 WhatsApp communities snd  15+ direct messages | Names withheld; the number of members who saw it is not known |
+| "I could offer this" signals (confirmed) | 2 (2) | Confirmed means a person at the business confirmed in writing |
+| Local businesses engaged | 1 | A local honey producer; written confirmation and permission to publish still pending |
 
 ## Outreach log
 
 | Date | Business | Place | Channel | Replied | Screenshot OK | Demo mention OK |
 |---|---|---|---|---|---|---|
-| 9 Dec | (messages sent to cafes, camps and other businesses) | | | No reply yet | | |
+| 9 Dec | Cafes, camps and other businesses (generic message) | Al Dhafra | Instagram, LinkedIn | No reply yet | | |
+| 12 Dec | Local honey producer (name withheld until permission) | to confirm | WhatsApp | Yes: automated assistant first, then a person replied after being asked to respond on the board. Follow-up sent, no answer yet | Pending | Pending |
 
 ## Known risks
 
-- Wishes come from the builder's own network at first (sampling bias, stated openly).
-- Impact on locals is indirect until a local acts on a wish.
-- AI tags can vary between runs, so the board shows the cleaned wish next to each tag.
-- Offers are self-reported until confirmed.
+- Wishes come from the builder's own network at first, so a few people sent many wishes (sampling bias, stated openly). Different visitors are counted only for wishes sent since 12 Dec.
+- Impact on locals is indirect until a business acts on a wish.
+- AI tags and themes can vary between runs, so the board shows the cleaned wish next to each tag.
+- "Confirmed" means a person at the business confirmed in writing. Everything else is unconfirmed.
+- Notifications to visitors are sent by hand in this MVP; contact details are private and deleted by the stated date.
 - Free-tier services have limits, so the design avoids needing a paid server.
 
 ## Log
 
 - 7 Dec: chose the Dhafra Asks concept, created the repo, wish form live
-- 8 Dec: form updated from first-user feedback (clearer prices, group price, anytime, send another, solo)
-- 9 Dec: pipeline scrubs personal data and tags wishes; board with tag lookup live; outreach to local businesses started
-- 10 Dec: board redesign (icon facts, demand bars), scheduled GitHub Actions run working, added one-page launch kit (English and Arabic)
-- 12 Dec: form v3: optional "why couldn't you find it" and "trip type", anonymous visitor number
-- 12 Dec: optional "tell me if someone offers this" on the form, waiting counts on the board
+- 8 Dec: form updated from first-user feedback (prices, group price, anytime, send another, solo)
+- 9 Dec: pipeline scrubs and tags wishes; board with tag lookup live; outreach started
+- 10 Dec: board redesign, scheduled GitHub Actions run, launch kits
+- 12 Dec: form v3 (anonymous visitor number, optional questions), snapshot tiles, evidence tiers
+- 12-13 Dec: journey card and sample mode, optional notification box; first local business engaged (WhatsApp); follow-up sent.

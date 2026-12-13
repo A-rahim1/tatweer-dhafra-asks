@@ -65,6 +65,7 @@ See [AI_TOOLS.md](AI_TOOLS.md).
 - "I could offer this" offers are self-reported interest signals, not sales or commitments, until confirmed.
 - Launch kits are written by an AI from aggregated wish data only, with prices limited to bands seen in that data. They are early guidance, not business or legal advice, and the Arabic text needs native review.
 - Notifications are manual. Automatic sending would need a verified channel and is part of the post-hackathon plan.
+- "Confirmed" means a person at the business confirmed in writing. Offers submitted through the board stay "unconfirmed" until then. Contacts made by the builder are recorded separately as dated events.
 
 ## Partnership
 (To be added)
