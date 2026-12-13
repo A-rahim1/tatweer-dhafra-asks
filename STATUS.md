@@ -54,10 +54,12 @@ Dhafra Asks (Track 2). Solo builder. Build phase.
 
 ## Outreach log
 
+ 
 | Date | Business | Place | Channel | Replied | Screenshot OK | Demo mention OK |
 |---|---|---|---|---|---|---|
-| 9 Dec | Cafes, camps and other businesses (generic message) | Al Dhafra | Instagram, LinkedIn | No reply yet | | |
-| 12 Dec | Local honey producer (name withheld until permission) | to confirm | WhatsApp | Yes: automated assistant first, then a person replied after being asked to respond on the board. Follow-up sent, no answer yet | Pending | Pending |
+| 9 Dec | Cafes, camps and other businesses (generic message) | Al Dhafra | Instagram, LinkedIn, Email | No reply yet | | |
+| 12 Dec | Local honey producer (name withheld until permission) | to confirm | WhatsApp | Yes: automated assistant first, then a person; submitted 2 offers on the board. Follow-up sent | Pending | Pending |
+| 12 Dec | Rub' Al Khali Desert Tourism LLC (licensed tour operator) | Al Dhafra | WhatsApp | Yes: two written replies on 12 and 13 Dec, reviewed the board, submitted 3 offers | OK| OK |
 
 ## Known risks
 
