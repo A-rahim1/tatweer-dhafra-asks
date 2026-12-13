@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:36:56+00:00",
+  "generated_at": "2026-12-13T13:42:21+00:00",
   "notice_en": "Early data from a small number of visitors. Before you start, check which licence or permit applies to your activity with the relevant local authority. The Arabic text is AI-written and should be reviewed by a native speaker.",
   "notice_ar": "بيانات أولية من عدد قليل من الزوار. قبل أن تبدأ، تحقق من الرخصة أو التصريح المطلوب لنشاطك لدى الجهة المحلية المختصة. النص العربي كُتب بالذكاء الاصطناعي ويحتاج إلى مراجعة من متحدث أصلي.",
   "kits": [
@@ -41,39 +41,39 @@
       }
     },
     {
-      "key": "83416dabee20",
-      "title": "Date farms, local food, and farm visits",
-      "count": 9,
+      "key": "d96e467f7cdc",
+      "title": "Date Farm Tours and Local Food Experiences",
+      "count": 6,
       "evidence": "emerging",
       "tags": [
-        "farm_visits",
         "local_products",
-        "cafe_and_coffee",
+        "farm_visits",
         "restaurant_and_catering",
-        "kids_and_family"
+        "cultural_food",
+        "cafe_and_coffee"
       ],
       "en": {
-        "title": "Date Farm Tours And Local Food",
-        "summary": "This is early data from a small number of visitors. People asked for farm visits, local food, and farm stops in places like Liwa Oasis villages.",
-        "price_idea": "Most visitors expected to pay Under AED 50 or AED 50 to 150 per person.",
+        "title": "Date Farm Tours and Local Food Experiences",
+        "summary": "This is early data from a small number of visitors. People are asking for date farm tours, local food, and farm products.",
+        "price_idea": "The price is not known yet.",
         "best_time_and_place": "Most visitors asked for morning visits in Liwa Oasis villages.",
-        "watch_out": "Keep groups small and focus on morning hours as requested.",
+        "watch_out": "Keep groups small, as most visitors asked for groups of two.",
         "start_small": [
-          "Offer guided morning tours of your date farm with coffee.",
-          "Sell pre-packed desert picnic boxes with local food items.",
-          "Set up a small spot to sell good coffee and dates."
+          "Gather local dates, honey, and farm goods to sell as pre-packed picnic boxes.",
+          "Offer guided morning tours to walk through a local date palm farm.",
+          "Serve fresh Arabic coffee alongside local dates and traditional food items."
         ]
       },
       "ar": {
-        "title": "جولات مزرعة التمور والأطعمة المحلية",
-        "summary": "هذه بيانات مبكرة من عدد قليل من الزوار. طلب الناس زيارات المزارع والأطعمة المحلية في أماكن مثل قرى واحة ليوا.",
-        "price_idea": "توقع معظم الزوار دفع أقل من 50 درهماً إماراتياً أو من 50 إلى 150 درهماً إماراتياً لكل شخص.",
+        "title": "جولات مزرعة التمور وتجارب الأطعمة المحلية",
+        "summary": "هذه بيانات مبكرة من عدد قليل من الزوار. يطلب الناس جولات في مزرعة التمور وطعاماً محلياً ومنتجات مزرعة.",
+        "price_idea": "السعر غير معروف بعد.",
         "best_time_and_place": "طلب معظم الزوار زيارات صباحية في قرى واحة ليوا.",
-        "watch_out": "اجعل المجموعات صغيرة وركز على ساعات الصباح حسب الطلب.",
+        "watch_out": "اجعل المجموعات صغيرة، حيث طلب معظم الزوار مجموعات من شخصين.",
         "start_small": [
-          "قدم جولات صباحية مرشدة في مزرعة التمور مع القهوة.",
-          "بع صناديق نزهة صحراوية معبأة مسبقاً تضم أصناف طعام محلية.",
-          "قم بإعداد مكان صغير لبيع القهوة الجيدة والتمور."
+          "اجمع التمور المحلية والعسل ومنتجات المزرعة لبيعها في صناديق نزهة معبأة مسبقاً.",
+          "قدم جولات صباحية مصحوبة بشرح لتجول في مزرعة نخل تمر محلية.",
+          "قدم القهوة العربية الطازجة مع التمور المحلية وأصناف الطعام التقليدي."
         ]
       }
     },
@@ -114,9 +114,9 @@
       }
     },
     {
-      "key": "11f596240929",
-      "title": "Sandboarding, desert adventures, and rentals",
-      "count": 5,
+      "key": "8347b9506f3a",
+      "title": "Sandboarding and Desert Adventure Activities",
+      "count": 4,
       "evidence": "emerging",
       "tags": [
         "desert_activities",
@@ -125,27 +125,63 @@
         "wellness_and_quiet"
       ],
       "en": {
-        "title": "Desert Sandboarding and Equipment Rentals",
-        "summary": "This is early data from a small number of visitors. People are asking for sandboarding, desert rentals, and guides.",
-        "price_idea": "Most visitors asked to pay under AED 50, while some asked for AED 50 to 150.",
-        "best_time_and_place": "Visitors asked for morning, afternoon, evening, and night, mostly around Liwa Village or Tal Moreeb.",
-        "watch_out": "Keep groups small, between 2 and 5 people, since that is what visitors requested.",
+        "title": "Sandboarding and Desert Adventure Services",
+        "summary": "This offer is based on early data from a small number of 4 visitors seeking desert activities and equipment rentals. Requests included sunset sandboarding, dune guided lessons, and quiet group walks.",
+        "price_idea": "The price is not known yet as no price details were provided in the visitor feedback.",
+        "best_time_and_place": "All requests specified Liwa Village / Tal Moreeb. Evenings were the most requested time, alongside morning and afternoon slots for solo guests, pairs, and groups of 3 to 5.",
+        "watch_out": "Pay attention to safety instruction requirements when teaching sandboarding on smaller dunes. Note that some visitors specifically want quiet, ladies-only morning activities.",
         "start_small": [
-          "Gather a few sandboards and recovery boards you already have.",
-          "Offer simple rentals or a one-hour guiding session for small groups.",
-          "Meet visitors directly at Liwa Village or Tal Moreeb."
+          "Offer an hourly guided lesson to teach beginners how to safely climb and sandboard smaller dunes.",
+          "Rent out basic desert gear such as vehicle recovery boards and sandboards.",
+          "Host a quiet morning group walk session for ladies to observe the red dunes."
         ]
       },
       "ar": {
-        "title": "التزلج على الرمال وتأجير المعدات الصحراوية",
-        "summary": "هذه بيانات مبكرة من عدد قليل من الزوار. طلب الزوار خدمات التزلج على الرمال، والتأجير الصحراوي، والمرشدين.",
-        "price_idea": "طلب معظم الزوار الدفع بأقل من 50 درهماً، بينما طلب البعض ما بين 50 و150 درهماً.",
-        "best_time_and_place": "طلب الزوار أوقات الصباح، والظهيرة، والمساء، والليل، وغالباً حول قرية ليوة أو تل مرعب.",
-        "watch_out": "اجعل المجموعات صغيرة تتراوح بين شخصين إلى خمسة أشخاص، فهذا ما طلبه الزوار.",
+        "title": "خدمات التزلج على الرمال والمغامرات الصحراوية",
+        "summary": "تستند هذه الفكرة إلى بيانات أولية من عدد صغير من الزوار يبلغ 4 أفراد يبحثون عن أنشطة صحراوية وتأجير معدات. شملت الطلبات التزلج على الرمال عند الغروب، ودروساً إرشادية، وجولات مشي هادئة.",
+        "price_idea": "السعر غير معروف بعد لعدم ورود أي بيانات تسعير في ملاحظات الزوار.",
+        "best_time_and_place": "حدد جميع الزوار قرية ليوا / تل مرعب كموقع مفضل. وكانت الفترة المسائية الأكثر طلباً، إلى جانب الفترات الصباحية وما بعد الظهيرة للمجموعات الفردية والثنائية والمجموعات من 3 إلى 5 أفراد.",
+        "watch_out": "تأكد من توفير تعليمات السلامة عند تدريب الضيوف على صعود الكثبان والصعود عليها. يرجى مراعاة أن بعض الزوار يفضلون أنشطة صباحية هادئة مخصصة للنساء فقط.",
         "start_small": [
-          "اجمع عدداً قليلاً من ألواح التزلج وألواح إنقاذ المركبات المتوفرة لديك.",
-          "اعرض خدمات تأجير بسيطة أو جلسة إرشادية لمدة ساعة واحدة للمجموعات الصغيرة.",
-          "التقِ بالزوار مباشرة في قرية ليوة أو تل مرعب."
+          "تقديم درس إرشادي لمدة ساعة لتعليم المبتدئين كيفية صعود الكثبان الصغيرة والتزلج عليها بأمان.",
+          "تأجير معدات صحراوية بسيطة مثل ألواح إنقاذ السيارات وألواح التزلج.",
+          "تنظيم جولة مشي صباحية هادئة مخصصة للنساء لمشاهدة الكثبان الحمراء."
+        ]
+      }
+    },
+    {
+      "key": "1e16fe5cc052",
+      "title": "Bedouin Heritage and Stargazing Experiences",
+      "count": 3,
+      "evidence": "emerging",
+      "tags": [
+        "desert_activities",
+        "tour_guide",
+        "heritage_and_storytelling",
+        "equipment_rental"
+      ],
+      "en": {
+        "title": "Bedouin Storytelling and Guided Stargazing",
+        "summary": "This is early data from a small number of visitors looking for stargazing, Bedouin storytelling, and telescope rentals in Al Dhafra. Requests come from solo travelers, couples, and groups of six or more.",
+        "price_idea": "The price is not known yet.",
+        "best_time_and_place": "The requested time is night. Locations include Liwa Village / Tal Moreeb, Liwa Oasis villages, or anywhere in Al Dhafra.",
+        "watch_out": "This feedback is early data from only 3 visitors. Needs vary from solo telescope rentals to storytelling activities for groups of 6 or more.",
+        "start_small": [
+          "Offer a night session sharing Bedouin star navigation stories around a campfire.",
+          "Rent out a telescope for one night of quiet stargazing.",
+          "Guide visitors to a quiet desert spot in Liwa for evening stargazing."
+        ]
+      },
+      "ar": {
+        "title": "سرد القصص البدوية ورصد النجوم مع مرشد",
+        "summary": "هذه بيانات أولية من عدد صغير من الزوار المهتمين برصد النجوم والقصص البدوية وتأجير التلسكوبات في الظفرة. تشمل الطلبات الزوار الفرادى والأزواج والمجموعات المكونة من ستة أشخاص أو أكثر.",
+        "price_idea": "السعر غير معروف بعد.",
+        "best_time_and_place": "الوقت المطلوب هو الليل. الأماكن المطلوبة هي قرية ليوا / تل مرعب، وقرى واحة ليوا، أو أي مكان في الظفرة.",
+        "watch_out": "هذه المعلومات مستمدة من بيانات أولية لثلاثة زوار فقط. تتنوع الطلبات بين تأجير المعدات الفردية والأنشطة الجماعية لستة أشخاص أو أكثر.",
+        "start_small": [
+          "قدم جلسة ليلية حول شبة النار لقصص الملاحة البدوية عبر النجوم.",
+          "أجّر تلسكوباً لليلة واحدة لرصد النجوم بشكل هادئ.",
+          "اصطحب الزوار إلى موقع صحراوي هادئ في ليوا لرصد النجوم مساءً."
         ]
       }
     },
@@ -183,41 +219,6 @@
           "استخدم مطبخ منزلك الحالي أو المجلس لاستضافة جلسات الطبخ الصغيرة.",
           "اجمع خامات سعف النخيل المحلية لورشة عمل بسيطة في السدو أو الخوص.",
           "قدم جلسات بعد الظهر للضيوف الأفراد أو المجموعات الصغيرة."
-        ]
-      }
-    },
-    {
-      "key": "ee27a953b978",
-      "title": "Bedouin culture, storytelling, and stargazing",
-      "count": 2,
-      "evidence": "early signal",
-      "tags": [
-        "desert_activities",
-        "tour_guide",
-        "heritage_and_storytelling"
-      ],
-      "en": {
-        "title": "Bedouin Storytelling and Stargazing Experience",
-        "summary": "This is early data from a small number of visitors interested in desert heritage and night sky observation. Visitors want guided storytelling and stargazing sessions in the Liwa area.",
-        "price_idea": "AED 50 to 150 per person.",
-        "best_time_and_place": "Nighttime at Liwa Village, Tal Moreeb, or Liwa Oasis villages.",
-        "watch_out": "Ensure you have a safe, quiet location away from light pollution for the best stargazing experience.",
-        "start_small": [
-          "Partner with a local guide to host a small group for campfire storytelling.",
-          "Bring a telescope to a quiet spot in Liwa to share Bedouin star navigation stories.",
-          "Offer a simple evening session focused on desert history and the night sky."
-        ]
-      },
-      "ar": {
-        "title": "تجربة رواية القصص البدوية ورصد النجوم",
-        "summary": "هذه بيانات أولية من عدد قليل من الزوار المهتمين بالتراث الصحراوي ورصد النجوم. يرغب الزوار في جلسات إرشادية لرواية القصص ورصد النجوم في منطقة ليوا.",
-        "price_idea": "50 إلى 150 درهماً إماراتياً للشخص الواحد.",
-        "best_time_and_place": "في الليل في قرية ليوا، تل مرعب، أو قرى واحة ليوا.",
-        "watch_out": "تأكد من اختيار موقع آمن وهادئ بعيداً عن التلوث الضوئي للحصول على أفضل تجربة لرصد النجوم.",
-        "start_small": [
-          "تعاون مع مرشد محلي لاستضافة مجموعة صغيرة لرواية القصص حول نار المخيم.",
-          "أحضر تلسكوباً إلى موقع هادئ في ليوا لمشاركة قصص الملاحة بالنجوم عند البدو.",
-          "قدم جلسة مسائية بسيطة تركز على تاريخ الصحراء وجمال السماء ليلاً."
         ]
       }
     }
