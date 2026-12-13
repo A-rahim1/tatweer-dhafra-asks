@@ -2,42 +2,95 @@
 
 **Tatweer Hackathon Edition 2, Track 2: Community (From visitors to opportunity)**
 
-Live site: https://a-rahim1.github.io/tatweer-dhafra-asks/
-Status and progress log: see [STATUS.md](STATUS.md)
+Visitors tell us what they wish they could do, buy or see in Al Dhafra and could not find. We turn those wishes into evidence that local families, farms and small businesses can act on.
+
+- Wish form: https://a-rahim1.github.io/tatweer-dhafra-asks/
+- Demand board for businesses: https://a-rahim1.github.io/tatweer-dhafra-asks/board.html
+- Sample view for demonstration (invented journey events, clearly labelled): https://a-rahim1.github.io/tatweer-dhafra-asks/board.html?demo=1
+- Progress, proof tracker and outreach log: [STATUS.md](STATUS.md)
+- Tester and business feedback: [FEEDBACK.md](FEEDBACK.md)
+- What exists already: [WHAT_EXISTS.md](WHAT_EXISTS.md)
+- AI tools used: [AI_TOOLS.md](AI_TOOLS.md)
 
 ## The problem
 
 Al Dhafra receives huge numbers of visitors. The Liwa International Festival 2026 reported more than 700,000 visitors over 23 days ([WAM](https://www.wam.ae/en/article/bywhjcw-liwa-international-festival-2026-welcomes-over)). The next edition runs 11 December 2026 to 2 January 2027. Most of the value of those visits leaves when the visitors do.
 
-Today, services and experiences for visitors are decided from the supply side: what operators and organisers choose to offer. Visitors' unmet wishes are invisible to the families and young people of Al Dhafra who could serve them.
+Offers for visitors are usually decided from the supply side: what operators and organisers choose to provide. As far as we could find, visitors' unmet wishes rarely reach the families and young people of Al Dhafra who could serve them (see [WHAT_EXISTS.md](WHAT_EXISTS.md)).
 
 ## The idea
 
-Dhafra Asks flips the direction. Visitors tell us what they wish they could do, buy or see in Al Dhafra and could not find. We turn those wishes into evidence for the people of Al Dhafra.
+Dhafra Asks flips the direction. It starts from what visitors cannot find, and ends with something a local person can act on.
 
-1. **Wish:** a visitor completes "I wish I could..." in about 15 seconds. No login, no personal data.
-2. **Cluster and rank:** a Python pipeline with a free AI model tags each wish and groups similar wishes into themes. Each theme is then checked against five transparent questions (at least 5 wishes, at least 3 different visitors, seen on at least 2 days, a price on at least half of the wishes, and at least 1 business showing interest). Themes are ordered by how many they meet, labelled early signal, emerging or strong. Place, time of day and group size are shown as supporting information and are not part of the rank. The labels describe evidence in a small dataset, not market size.
-3. **Opportunity Board:** locals see ranked, evidence-backed opportunities, each with a one-page launch kit (English and Arabic).
-4. **Respond:** businesses can tap "I could offer this" on a wish. These offers are self-reported interest signals, shown as "not yet confirmed" until the builder confirms them with the business.
+1. **Wish:** a visitor completes "I wish I could..." in about 15 seconds. No login, no name.
+2. **Sort:** a Python pipeline removes personal details, then a free AI model rewrites each wish in English, gives it 1 to 3 tags (for example farm visits, camping, tour guide) and groups similar wishes into themes.
+3. **Rank by evidence:** each theme is checked against five visible questions (below). Place, time of day and group size are shown to help decisions but are not part of the rank.
+4. **Act:** a business picks the tags that match what it does and sees matching wishes, a snapshot of when, where and at what price, a when-and-where grid, launch kits in English and Arabic, and can tap "I could offer this".
+5. **Follow the journey:** three tracked opportunities show how far each has really come, from identified to fulfilled. Early stages update from the data. Later stages are added by hand only with real evidence and a date.
+
+### How themes are ranked
+
+A theme meets a check if:
+- it has at least 5 wishes;
+- the wishes come from at least 3 different visitors (only wishes sent since 12 December carry an anonymous visitor number, so earlier wishes cannot be counted as separate people);
+- it has been seen on at least 2 different days;
+- at least half of its wishes say the visitor would pay something (a price above free; "Free only" and "Not sure" do not count);
+- at least 1 business tapped "I could offer this".
+
+Themes are ordered by checks met, then different visitors, then wishes. 0 to 2 checks: early signal. 3 to 4: emerging. All 5: strong. The labels describe how well supported a theme is in a small dataset. They are not market-size estimates or forecasts.
 
 ## Who gains
 
-- Families, farms and young people in Al Dhafra who want to start or extend something, with demand evidence instead of guesswork.
-- Visitors, whose wishes can become real services.
+- Families, farms, small businesses and young people in Al Dhafra who want to start or extend something, with evidence of what visitors asked for instead of guesswork.
+- Visitors, whose wishes can become real services, and who can optionally ask to be told when one does.
+
+## How it works
+
+- `docs/`: the website (HTML, CSS, JavaScript), served by GitHub Pages.
+- Supabase (free tier): stores wishes and offers. The public key can only add rows. Raw wishes are never public.
+- `pipeline/`: Python scripts (scrub personal data, tag, group, rank, write launch kits), using Gemini models from Google AI Studio's free tier with a model fallback chain.
+- GitHub Actions: about every 30 minutes (GitHub may delay scheduled runs) a workflow runs the pipeline and commits the updated `docs/data/board.json` and `docs/data/kits.json` under the builder's own GitHub account. These files hold only cleaned, anonymous data.
+- `docs/data/opportunities.json`: the hand-edited list of tracked opportunities. Each later stage needs a date and evidence (kept in `partnership/` only with the business's permission). Git history shows when each was added.
+
+## Data and privacy
+
+- No accounts. Wishes do not ask for a name, phone number or email, and the form tells visitors not to write any.
+- Personal details that slip into a wish (phone numbers, emails, links, handles) are removed locally before any AI sees the text. Raw wishes stay private.
+- Each wish carries a random anonymous number made in the visitor's browser, only so one person's wishes are not counted as many visitors. It is not linked to a name, phone or account. The public data file contains only a one-way short code derived from it.
+- Two optional questions (why the wish could not be fulfilled, and trip type) store no personal detail.
+- Optional notification: a visitor can leave a WhatsApp number or email, with an explicit tick box, to be told once if their wish becomes available. It is private, never published, never shared with businesses, never stored in this repository, and will be deleted by 15 January 2027. Only the number of people waiting appears on the board. Notifications are sent by hand.
+- Businesses using "I could offer this" can leave an optional contact with a consent tick. It is private and deleted by the same date.
 
 ## What exists already, and how this differs
 
-(To be completed before final submission. See [WHAT_EXISTS.md](WHAT_EXISTS.md).)
+See [WHAT_EXISTS.md](WHAT_EXISTS.md).
 
-## How it works (architecture)
+## AI tools used
 
-- `docs/` : the website (HTML, CSS, JavaScript), served by GitHub Pages
-- Supabase (free tier): stores anonymous wishes (planned, Part 2)
-- `pipeline/` : Python scripts for cleaning, clustering, scoring and launch kits (planned, Part 3)
-- `docs/data/opportunities.json`: a hand-edited list of tracked opportunities (defined by tags). The first two journey stages update from the data. Later stages (contacted, pilot planned, available, fulfilled) are added by hand only with real evidence and a date, kept in `partnership/`. Git history shows when each was added. `board.html?demo=1` shows a clearly labelled sample for demonstration only.
-- GitHub Actions: re-runs the pipeline on a schedule (live)
+See [AI_TOOLS.md](AI_TOOLS.md). AI never decides the ranking: that is plain, rule-based Python. AI output is checked against fixed lists before it is used, and the board never needs a live AI call.
 
-## Run locally
+## Sustainability
+
+- It runs on free tiers (GitHub Pages, Supabase, Google AI Studio, GitHub Actions) at no cost, and the code is open source.
+- A local body could adopt it without technical work: a municipality, chamber of commerce, festival organiser or youth enterprise programme. This is a plan, not an agreement with anyone.
+- What still needs a person: confirming businesses, sending notifications, reviewing the Arabic text of launch kits, and keeping the free Supabase project active.
+
+## Partnership
+
+A local honey producer engaged with the project by WhatsApp. Written confirmation and permission to publish are still pending, so no name or screenshot is shown here. Details and dates are in [STATUS.md](STATUS.md). Proof will be placed in `partnership/` only with the business's permission.
+
+## Honest limits
+
+- Early wishes came from the builder's own network and are not a representative sample. A few people sent many wishes, and wishes before 12 December cannot be counted by person.
+- Evidence tiers describe how well supported a theme is, not how big the market is.
+- "I could offer this" offers are self-reported interest, not sales or commitments. "Confirmed" means a person at the business confirmed in writing.
+- AI tags and themes can vary between runs, so the board shows the cleaned wish next to its tags.
+- Launch kits are written by an AI from aggregated wish data only, with prices limited to bands seen in that data. They are early guidance, not business or legal advice, and the Arabic text needs native review.
+- Notifications are manual. Automatic sending would need a verified channel and is part of the post-hackathon plan.
+
+## Run it yourself
+
+Website only:
 
     git clone https://github.com/A-rahim1/tatweer-dhafra-asks.git
     cd tatweer-dhafra-asks
@@ -45,28 +98,19 @@ Dhafra Asks flips the direction. Visitors tell us what they wish they could do, 
 
 Then open http://localhost:8000
 
-## Data and privacy
+Pipeline (needs your own free Supabase project and Google AI Studio key; copy `.env.example` to `.env` and fill it in):
 
-- No accounts. We do not ask for names, phone numbers or emails.
-- Wishes are anonymous free text plus place, time of day, group size and price band.
-- Wishes are filtered for personal details before anything is shown publicly.
-- The "I could offer this" form has an optional contact field with a consent tick box. It is private, never published, never put in this repository, used only to confirm a business. Business contact details are likewise private.
-- Each wish is stored with a random anonymous number generated in the visitor's browser, only so one person's wishes are not counted as many visitors. It is not linked to a name, phone number or account. Two optional questions (why the wish could not be fulfilled, and trip type) are stored without any personal detail. The public data file only contains a one-way short code derived from that number, used to count different visitors; the number itself is never published.
-- Optional notification: a visitor can leave a WhatsApp number or email, with an explicit tick box, to be told once if their wish becomes available. It is stored privately, never published, never shared with businesses, never put in this repository, and will be deleted by [DATE YOU WILL KEEP, e.g. 15 January 2027]. Only the number of people waiting is shown on the board. Notifications are sent by hand in this MVP.
+    python -m venv .venv
+    .venv\Scripts\activate
+    pip install -r requirements.txt
+    python pipeline/process_wishes.py
+    python pipeline/build_board.py
+    python pipeline/build_kits.py
 
-## AI tools used
+## Repository map
 
-See [AI_TOOLS.md](AI_TOOLS.md).
-
-## Honest limits
-
-- Early wishes come from the builder's own network of visitors and are not a representative sample.
-- Demand scores are indicative, not forecasts.
-- "I could offer this" offers are self-reported interest signals, not sales or commitments, until confirmed.
-- Launch kits are written by an AI from aggregated wish data only, with prices limited to bands seen in that data. They are early guidance, not business or legal advice, and the Arabic text needs native review.
-- Notifications are manual. Automatic sending would need a verified channel and is part of the post-hackathon plan.
-- "Confirmed" means a person at the business confirmed in writing. Offers submitted through the board stay "unconfirmed" until then. Contacts made by the builder are recorded separately as dated events.
-
-## Partnership
-(To be added)
-
+- `docs/`: website and public data files
+- `pipeline/`: Python pipeline
+- `.github/workflows/update-board.yml`: scheduled board update
+- `STATUS.md`, `FEEDBACK.md`, `WHAT_EXISTS.md`, `AI_TOOLS.md`: documentation and evidence
+- `partnership/`: proof of engagement, added only with permission

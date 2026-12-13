@@ -16,7 +16,7 @@ const ORDER = {
   time: ["morning", "afternoon", "evening", "night", "anytime"],
   group: ["Solo", "2", "3 to 5", "6 or more"],
   price_person: ["Free only", "Under AED 50", "AED 50 to 150", "AED 150 to 300",
-                 "AED 150 to 400", "AED 300 to 500", "More than AED 500"],
+                 "AED 150 to 400", "AED 300 to 500", "More than AED 500", "Not sure"],
 };
 
 const WHY = { not_available: "Nothing available", did_not_know_where: "Hard to find",
@@ -89,8 +89,8 @@ function fact(name, text, muted) {
 
 function priceText(w) {
   const parts = [];
-  if (w.price_person) parts.push(`${w.price_person} per person`);
-  if (w.price_group) parts.push(`${w.price_group} per group`);
+  if (w.price_person && w.price_person !== "Not sure") parts.push(`${w.price_person} per person`);
+  if (w.price_group && w.price_group !== "Not sure") parts.push(`${w.price_group} per group`);
   return parts.length ? parts.join(" or ") : "Price not stated";
 }
 
@@ -277,7 +277,7 @@ function renderInsights(list) {
 
   const time = topOf(list, (w) => w.time);
   const place = topOf(list, (w) => w.place);
-  const price = topOf(list, (w) => w.price_person);
+  const price = topOf(list, (w) => (w.price_person === "Not sure" ? null : w.price_person));
   const known = list.filter((w) => w.vh);
   const visitors = new Set(known.map((w) => w.vh)).size;
   const tiles = el("div", "tiles");
@@ -513,7 +513,7 @@ function render() {
       item(m.checks.volume, `${m.count} wishes`);
       item(m.checks.visitors, `${m.visitors} visitors${star}`);
       item(m.checks.days, `${m.days} day${m.days === 1 ? "" : "s"}`);
-      item(m.checks.price, `${m.priced} of ${m.count} priced`);
+      item(m.checks.price, `${m.priced} of ${m.count} would pay`);
       item(m.checks.offers, `${m.offers} business interest`);
       row.appendChild(ul);
     }

@@ -39,10 +39,18 @@ def top_tags(rows, n=30):
     return dict(Counter(t for r in rows for t in r["tags"]).most_common(n))
 
 
+NO_PAY = {"", "Free only", "Not sure"}
+
+
+def pays(m):
+    """True only if the wish names a price above free."""
+    return (m.get("price_person") or "") not in NO_PAY or (m.get("price_group") or "") not in NO_PAY
+
+
 def theme_evidence(members):
     ids = {m["vh"] for m in members if m.get("vh")}
     days = {m["date"] for m in members if m.get("date")}
-    priced = sum(1 for m in members if m.get("price_person") or m.get("price_group"))
+    priced = sum(1 for m in members if pays(m))
     offers = sum(m["offers"] for m in members)
     checks = {
         "volume": len(members) >= 5,

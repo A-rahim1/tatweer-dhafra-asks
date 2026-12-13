@@ -105,8 +105,7 @@ def main():
             "places": top([m["place"] for m in members]),
             "times": top([m["time"] for m in members], 5),
             "groups": top([m["group"] for m in members], 4),
-            "price_per_person": top([m.get("price_person") for m in members]),
-            "price_per_group": top([m.get("price_group") for m in members]),
+
             "service_types": [labels.get(t, t) for t in tag_counts],
             "example_wishes": [m["wish"] for m in members][:5],
         }
