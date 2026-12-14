@@ -1,13 +1,52 @@
 {
-  "stages": ["Identified", "Business interested", "Contacted", "Pilot planned", "Available", "Fulfilled"],
+  "stages": [
+    "Identified",
+    "Business interested",
+    "Contacted",
+    "Pilot planned",
+    "Available",
+    "Fulfilled"
+  ],
   "opportunities": [
-    { "id": "gear-rental", "title": "Camping and outdoor gear rental",
-      "tags": ["equipment_rental", "camping_and_camps"], "events": [] },
-    { "id": "farm-visits", "title": "Farm visits and local farm products",
-      "tags": ["farm_visits", "local_products"], "events": [
-  { "stage": "Contacted", "date": "2026-12-13", "note": "Brief and board link sent by WhatsApp to a local honey producer. After an automated acknowledgement, a person from the business replied that they had responded on the board. Evidence kept privately." }
-]},
-    { "id": "desert-guides", "title": "Desert guides and experiences",
-      "tags": ["tour_guide", "desert_activities", "heritage_and_storytelling"], "events": [] }
+    {
+      "id": "gear-rental",
+      "title": "Camping and outdoor gear rental",
+      "tags": [
+        "equipment_rental",
+        "camping_and_camps"
+      ],
+      "events": []
+    },
+    {
+      "id": "farm-visits",
+      "title": "Farm visits and local farm products",
+      "tags": [
+        "farm_visits",
+        "local_products"
+      ],
+      "events": [
+        {
+          "stage": "Contacted",
+          "date": "2026-12-13",
+          "note": "Brief and board link sent by WhatsApp to a local honey producer. After an automated acknowledgement, a person from the business replied that they had responded on the board. Evidence kept privately."
+        }
+      ]
+    },
+    {
+      "id": "desert-guides",
+      "title": "Desert guides and experiences",
+      "tags": [
+        "tour_guide",
+        "desert_activities",
+        "heritage_and_storytelling"
+      ],
+      "events": [
+        {
+          "stage": "Contacted",
+          "date": "2026-12-13",
+          "note": "Rub' Al Khali Desert Tourism LLC reviewed the board, gave written feedback and responded on it. Not a partnership or endorsement."
+        }
+      ]
+    }
   ]
 }

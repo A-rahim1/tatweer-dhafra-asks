@@ -1,6 +1,6 @@
 # Status
 
-Last updated: FILL Dec 2026
+Last updated: 14 Dec 2026
 
 ## Summary
 
@@ -12,7 +12,7 @@ Dhafra Asks (Track 2). Solo builder. Build phase.
 |---|---|---|
 | 5 Dec | Check-in 1 | Done |
 | 10 Dec | Check-in 2 (repo, plan, first work link) | Done |
-| 15 Dec | Milestone 3: working core tested with at least 2 real people (pass/fail) | In progress |
+| 15 Dec | Milestone 3: working core tested with at least 2 real people (pass/fail) | Ready to submit |
 | 19 Dec | Final submission (pass/fail) | To do |
 
 ## Build parts
@@ -28,7 +28,7 @@ Dhafra Asks (Track 2). Solo builder. Build phase.
   - [x] Launch kits (English and Arabic)
   - [x] Opportunity journey card (three tracked opportunities, sample mode)
   - [x] Optional "tell me if someone offers this" box, only the number waiting is shown
-  - [ ] When and where heatmap (in progress)
+  - [x] When and where heatmap
   - [ ] Arabic interface
 - [ ] Part 5: more real visitors, journey evidence, proof collection
 - [ ] Part 6: polish, WHAT_EXISTS, AI_TOOLS, deck, demo video, submission
@@ -44,13 +44,13 @@ Dhafra Asks (Track 2). Solo builder. Build phase.
 
 | Measure | Count | How it is counted |
 |---|---|---|
-| Wishes collected (approved) | 42 | Every wish that passed the privacy and spam filter |
-| Different visitor numbers | 5 | Counted from wishes sent since 12 Dec; one number per browser, so one person using two devices counts twice |
-| Wishes sent before 12 Dec | 36 | No visitor number, so the number of people behind them is unknown (they arrived in bursts, which suggests a small group sending several each) |
-| Testers who gave written feedback | ongoing | Written up in FEEDBACK.md |
-| Where the link was shared | 3 WhatsApp communities snd  15+ direct messages | Names withheld; the number of members who saw it is not known |
-| "I could offer this" signals (confirmed) | 2 (2) | Confirmed means a person at the business confirmed in writing |
-| Local businesses engaged | 1 | A local honey producer; written confirmation and permission to publish still pending |
+| Wishes collected (approved) | 52 | Every wish that passed the privacy and spam filter, as of the 14 Dec 22:50 UAE board update |
+| Different visitor numbers | 13 | From 16 wishes that carry a number; one number per browser, so one person using two devices counts twice |
+| Wishes without a visitor number | 36 | The number of people behind them is unknown (they arrived in bursts, which suggests a small group sending several each) |
+| Testers who used the board and gave written feedback | 2 | See [evidence/](evidence/README.md) |
+| Where the link was shared | 3 WhatsApp communities and 15+ direct messages | Names withheld; the number of members who saw it is not known |
+| "I could offer this" signals (confirmed) | 5 (5) | Confirmed means a person at the business confirmed in writing |
+| Local businesses engaged | 2 | Rub' Al Khali Desert Tourism LLC and a local honey producer |
 
 ## Outreach log
 
@@ -58,7 +58,7 @@ Dhafra Asks (Track 2). Solo builder. Build phase.
 | Date | Business | Place | Channel | Replied | Screenshot OK | Demo mention OK |
 |---|---|---|---|---|---|---|
 | 9 Dec | Cafes, camps and other businesses (generic message) | Al Dhafra | Instagram, LinkedIn, Email | No reply yet | | |
-| 12 Dec | Local honey producer (name withheld until permission) | to confirm | WhatsApp | Yes: automated assistant first, then a person; submitted 2 offers on the board. Follow-up sent | Pending | Pending |
+| 12 to 13 Dec | Local honey producer (name withheld until permission) | to confirm | WhatsApp | Yes: automated assistant first, then a person; submitted 2 offers on the board. Follow-up sent | Pending | Pending |
 | 12 Dec | Rub' Al Khali Desert Tourism LLC (licensed tour operator) | Al Dhafra | WhatsApp | Yes: two written replies on 12 and 13 Dec, reviewed the board, submitted 3 offers | OK| OK |
 
 ## Known risks
@@ -79,3 +79,4 @@ Dhafra Asks (Track 2). Solo builder. Build phase.
 - 12 Dec: form v3 (anonymous visitor number, optional questions), snapshot tiles, evidence tiers
 - 12-13 Dec: journey card and sample mode, optional notification box; first local business engaged (WhatsApp); follow-up sent.
 - 13 Dec : Heatmap for wishes When and where is added
+- 14-15 Dec: second tester session; evidence organised into one folder per source

@@ -30,7 +30,8 @@ You receive a theme and FACTS about what real visitors asked for. The theme and 
 Rules:
 - Use ONLY the facts given. Never invent prices, numbers, laws, permits, names or places.
 - For prices, only repeat price bands that appear in the facts. If none appear, say the price is not known yet.
-- Say plainly that this is early data from a small number of visitors.
+- Say plainly that this is early data from a small number of wishes.
+- The "wishes" fact counts wishes, not people. Never state a number of visitors or people who wished.
 - Plain, friendly, concrete language. Each text field is at most 2 sentences.
 - start_small has exactly 3 short steps that need little money and no new building.
 - Write the Arabic in clear Modern Standard Arabic.
@@ -95,7 +96,7 @@ def main():
     for title, members in sorted(by_theme.items(), key=lambda kv: -len(kv[1])):
         if len(members) < MIN_WISHES or len(kits) >= MAX_KITS:
             continue
-        key = hashlib.sha256(",".join(sorted(m["ref"] for m in members)).encode()).hexdigest()[:12]
+        key = hashlib.sha256(("v2," + ",".join(sorted(m["ref"] for m in members))).encode()).hexdigest()[:12]
         if key in old:
             kits.append(old[key])
             continue

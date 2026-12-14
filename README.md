@@ -9,6 +9,7 @@ Visitors tell us what they wish they could do, buy or see in Al Dhafra and could
 - Sample view for demonstration (invented journey events, clearly labelled): https://a-rahim1.github.io/tatweer-dhafra-asks/board.html?demo=1
 - Progress, proof tracker and outreach log: [STATUS.md](STATUS.md)
 - Tester and business feedback: [FEEDBACK.md](FEEDBACK.md)
+- Evidence by source: [evidence/](evidence/README.md)
 - What exists already: [WHAT_EXISTS.md](WHAT_EXISTS.md)
 - AI tools used: [AI_TOOLS.md](AI_TOOLS.md)
 
@@ -50,7 +51,7 @@ Themes are ordered by checks met, then different visitors, then wishes. 0 to 2 c
 - Supabase (free tier): stores wishes and offers. The public key can only add rows. Raw wishes are never public.
 - `pipeline/`: Python scripts (scrub personal data, tag, group, rank, write launch kits), using Gemini models from Google AI Studio's free tier with a model fallback chain.
 - GitHub Actions: about every 30 minutes (GitHub may delay scheduled runs) a workflow runs the pipeline and commits the updated `docs/data/board.json` and `docs/data/kits.json` under the builder's own GitHub account. These files hold only cleaned, anonymous data.
-- `docs/data/opportunities.json`: the hand-edited list of tracked opportunities. Each later stage needs a date and evidence (kept in `partnership/` only with the business's permission). Git history shows when each was added.
+- `docs/data/opportunities.json`: the hand-edited list of tracked opportunities. Each later stage needs a date and evidence (kept in `evidence/` only with the business's permission). Git history shows when each was added.
 
 ## Data and privacy
 
@@ -75,9 +76,12 @@ See [AI_TOOLS.md](AI_TOOLS.md). AI never decides the ranking: that is plain, rul
 - A local body could adopt it without technical work: a municipality, chamber of commerce, festival organiser or youth enterprise programme. This is a plan, not an agreement with anyone.
 - What still needs a person: confirming businesses, sending notifications, reviewing the Arabic text of launch kits, and keeping the free Supabase project active.
 
-## Partnership
+## Local engagement
 
-A local honey producer engaged with the project by WhatsApp. Written confirmation and permission to publish are still pending, so no name or screenshot is shown here. Details and dates are in [STATUS.md](STATUS.md). Proof will be placed in `partnership/` only with the business's permission.
+- **Rub' Al Khali Desert Tourism LLC**, a licensed tour operator in Al Dhafra, reviewed the board, gave written feedback and responded on 3 wishes. [Record](evidence/rub-al-khali/README.md)
+- **A local honey producer** responded on 2 wishes. Permission to publish its name is pending. [Record](evidence/honey-producer/README.md)
+
+Neither is a formal partnership or endorsement. Two user tests are recorded in [evidence/](evidence/README.md).
 
 ## Honest limits
 
@@ -113,4 +117,5 @@ Pipeline (needs your own free Supabase project and Google AI Studio key; copy `.
 - `pipeline/`: Python pipeline
 - `.github/workflows/update-board.yml`: scheduled board update
 - `STATUS.md`, `FEEDBACK.md`, `WHAT_EXISTS.md`, `AI_TOOLS.md`: documentation and evidence
-- `partnership/`: proof of engagement, added only with permission
+- `evidence/`: tester and business records, one folder each
+- `partnership/`: summary of local business engagement
