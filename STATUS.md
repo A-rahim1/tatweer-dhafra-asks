@@ -12,7 +12,7 @@ Dhafra Asks (Track 2). Solo builder. Build phase.
 |---|---|---|
 | 5 Dec | Check-in 1 | Done |
 | 10 Dec | Check-in 2 (repo, plan, first work link) | Done |
-| 15 Dec | Milestone 3: working core tested with at least 2 real people (pass/fail) | Ready to submit |
+| 15 Dec | Milestone 3: working core tested with at least 2 real people (pass/fail) | Done |
 | 19 Dec | Final submission (pass/fail) | To do |
 
 ## Build parts
