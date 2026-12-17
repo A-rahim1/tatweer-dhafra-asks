@@ -1,45 +1,8 @@
 {
-  "generated_at": "2026-12-15T05:29:24+00:00",
+  "generated_at": "2026-12-17T21:43:24+00:00",
   "notice_en": "Early data from a small number of visitors. Before you start, check which licence or permit applies to your activity with the relevant local authority. The Arabic text is AI-written and should be reviewed by a native speaker.",
   "notice_ar": "بيانات أولية من عدد قليل من الزوار. قبل أن تبدأ، تحقق من الرخصة أو التصريح المطلوب لنشاطك لدى الجهة المحلية المختصة. النص العربي كُتب بالذكاء الاصطناعي ويحتاج إلى مراجعة من متحدث أصلي.",
   "kits": [
-    {
-      "key": "6fc25457a84e",
-      "title": "Desert camping and facility rentals",
-      "count": 11,
-      "evidence": "strong",
-      "tags": [
-        "camping_and_camps",
-        "equipment_rental",
-        "accommodation",
-        "public_service",
-        "other"
-      ],
-      "en": {
-        "title": "Family desert camping and equipment rentals",
-        "summary": "This is early data based on a small number of 11 wishes from visitors in Al Dhafra. People requested overnight desert camp setups, rental gear, and access to clean facilities.",
-        "price_idea": "The price is not known yet as no price bands were mentioned in the facts.",
-        "best_time_and_place": "Most wishes mentioned night and evening times. Top requested locations were Liwa Village / Tal Moreeb, anywhere in Al Dhafra, and Al Mughaira coast.",
-        "watch_out": "Wishes explicitly mentioned needing safe campsites and clean shower or changing facilities. Make sure your offering stays safe, tidy, and family-friendly.",
-        "start_small": [
-          "Rent out your existing warm winter sleeping bags to small groups.",
-          "Set up a simple, temporary private tent setup for a family of 3 to 5.",
-          "Offer a basic mobile barbecue setup or shaded space for evening campers."
-        ]
-      },
-      "ar": {
-        "title": "التخييم الصحراوي وتأجير المعدات للعائلات",
-        "summary": "هذه بيانات أولية مستمدة من عدد صغير يبلغ 11 أمنية فقط للأنشطة في الظفرة. ركزت الأمنيات على تجارب التخييم العائلي وتأجير المستلزمات والمرافق النظيفة.",
-        "price_idea": "السعر غير معروف بعد لعدم ورود نطاقات أسعار محددة في الحقائق.",
-        "best_time_and_place": "تركزت الأوقات المطلوبة في الليل والمساء. وكانت أبرز الأماكن المذكورة هي قرية ليوا / تل مرعب، وأي مكان في الظفرة، وشاطئ المغيرة.",
-        "watch_out": "أكدت الأمنيات على أهمية توفير مخيمات آمنة ومرافق نظيفة للاستحمام وتغيير الملابس. احرص على النظافة والسلامة لتلبية تطلعات العائلات.",
-        "start_small": [
-          "ابدأ بتأجير أكياس النوم الشتوية المتوفرة لديك للمجموعات الصغيرة.",
-          "جهّز جلسة خيمة صحراوية مؤقتة وبسيطة لعائلة تتكون من 3 إلى 5 أفراد.",
-          "قدّم أدوات شواء أساسية ومظللة لمخيمي الشاطئ والصحراء في الفترة المسائية."
-        ]
-      }
-    },
     {
       "key": "ad2dc5a85713",
       "title": "Date farms and local food experiences",
@@ -74,6 +37,42 @@
           "قم بتحضير صناديق نزهات صحراوية معبأة مسبقاً تضم أصناف طعام محلية من منزلك.",
           "أنشئ منصة قهوة متنقلة صغيرة على الطريق المؤدي إلى ليوا.",
           "قدم جولات صباحية مصحوبة بشرح في مزارع النخيل المحلية."
+        ]
+      }
+    },
+    {
+      "key": "642d8b95f6a2",
+      "title": "Camping, tents, and overnight desert stays",
+      "count": 8,
+      "evidence": "emerging",
+      "tags": [
+        "camping_and_camps",
+        "equipment_rental",
+        "accommodation",
+        "other"
+      ],
+      "en": {
+        "title": "Desert Camping Setup and Equipment Rental",
+        "summary": "This concept is based on early data from a small set of 8 wishes for desert camping in Al Dhafra. Requested services included camping setups, equipment rentals, and accommodation.",
+        "price_idea": "The price is not known yet as no price bands were provided in the facts.",
+        "best_time_and_place": "Most wishes focused on night and evening times, located around Liwa Village / Tal Moreeb or anywhere in Al Dhafra. Most requests came from groups of 3 to 5 or 6 or more.",
+        "watch_out": "Please note that this is early data based on only 8 wishes. Keep your expenses low by starting without constructing any new buildings.",
+        "start_small": [
+          "Offer basic tent and chair setup and pack-down services for arriving guests.",
+          "Rent out essential items like warm winter sleeping bags or portable power stations.",
+          "Prepare simple camping packages tailored for small family groups of 3 to 5."
+        ]
+      },
+      "ar": {
+        "title": "خدمات التخييم الصحراوي وتأجير المعدات",
+        "summary": "تستند هذه الفكرة إلى بيانات أولية من عدد صغير يبلغ 8 أمنيات للتخييم الصحراوي في الظفرة. شملت الخدمات المطلوبة إعداد المخيمات وتأجير المعدات والإقامة.",
+        "price_idea": "السعر غير معروف بعد نظرًا لعدم توفر فئات أسعار في البيانات.",
+        "best_time_and_place": "تركزت معظم الأمنيات على أوقات الليل والمساء، خاصة في قرية ليوا / تل مرعب أو أي مكان في الظفرة. وكانت أغلب الطلبات من مجموعات تتكون من 3 إلى 5 أفراد أو 6 وأكثر.",
+        "watch_out": "يرجى الانتباه إلى أن هذه بيانات أولية مستمدة من 8 أمنيات فقط. ابدأ بأسلوب بسيط ومنخفض التكلفة دون الحاجة لتشييد مبانٍ جديدة.",
+        "start_small": [
+          "قدم خدمة إعداد وتفكيك الخيام والكراسي الأساسية للزوار.",
+          "قم بتأجير أكياس النوم الشتوية الدافئة أو محطات الطاقة المحمولة.",
+          "وفر باقات تخييم مصغرة تناسب المجموعات المكونة من 3 إلى 5 أفراد."
         ]
       }
     },

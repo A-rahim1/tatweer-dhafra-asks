@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T18:50:21+00:00",
-  "source_hash": "6570c41e69978b45",
+  "generated_at": "2026-12-17T21:42:47+00:00",
+  "source_hash": "55b5e2ec23347dc4",
   "note": "Early data from a small group of visitors. Indicative, not representative.",
   "visitor_stats": {
     "wishes_with_id": 16,
@@ -11,6 +11,8 @@
   "total": 52,
   "offers_total": 5,
   "offers_verified": 5,
+  "offers_existing": 5,
+  "offers_could_start": 0,
   "by_category": {
     "food_and_farm": 11,
     "stay_and_camping": 11,
@@ -86,9 +88,11 @@
   },
   "themes": [
     {
-      "title": "Sandboarding and desert adventures",
+      "title": "Desert adventures, sandboarding, and off-road driving",
       "count": 8,
       "offers": 1,
+      "offers_existing": 1,
+      "offers_could_start": 0,
       "evidence": "strong",
       "met": 5,
       "checks": {
@@ -133,6 +137,8 @@
       "title": "Date farms and local food experiences",
       "count": 8,
       "offers": 2,
+      "offers_existing": 2,
+      "offers_could_start": 0,
       "evidence": "emerging",
       "met": 4,
       "checks": {
@@ -176,9 +182,11 @@
       }
     },
     {
-      "title": "Transport and roadside accessibility services",
+      "title": "Transportation, shuttles, and driving support",
       "count": 7,
       "offers": 2,
+      "offers_existing": 2,
+      "offers_could_start": 0,
       "evidence": "emerging",
       "met": 4,
       "checks": {
@@ -222,9 +230,11 @@
       }
     },
     {
-      "title": "Desert camping and facility rentals",
-      "count": 11,
+      "title": "Camping, tents, and overnight desert stays",
+      "count": 8,
       "offers": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "evidence": "emerging",
       "met": 3,
       "checks": {
@@ -237,43 +247,41 @@
       "visitors": 1,
       "wishes_with_visitor": 1,
       "days": 4,
-      "priced": 10,
+      "priced": 7,
       "waiting": 0,
       "tags": {
-        "camping_and_camps": 9,
-        "equipment_rental": 7,
+        "camping_and_camps": 7,
+        "equipment_rental": 5,
         "accommodation": 3,
-        "public_service": 1,
         "other": 1
       },
       "places": {
-        "Liwa Village / Tal Moreeb": 5,
+        "Liwa Village / Tal Moreeb": 4,
         "Anywhere in Al Dhafra": 3,
-        "Al Mughaira coast": 2
+        "Liwa Oasis villages": 1
       },
       "times": {
         "night": 5,
-        "evening": 3,
-        "anytime": 1,
-        "morning": 1,
+        "evening": 2,
         "afternoon": 1
       },
       "groups": {
-        "3 to 5": 5,
+        "3 to 5": 4,
         "6 or more": 3,
-        "2": 2,
-        "Solo": 1
+        "2": 1
       },
       "prices": {
-        "Under AED 50": 3,
-        "AED 50 to 150": 3,
-        "AED 150 to 400": 1
+        "AED 50 to 150": 2,
+        "AED 150 to 400": 1,
+        "Under AED 50": 1
       }
     },
     {
-      "title": "Local photography and guides",
+      "title": "Photography and heritage exploration",
       "count": 4,
       "offers": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "evidence": "early signal",
       "met": 2,
       "checks": {
@@ -315,9 +323,11 @@
       }
     },
     {
-      "title": "Traditional cooking and crafts workshops",
+      "title": "Traditional cooking classes and workshops",
       "count": 4,
       "offers": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "evidence": "early signal",
       "met": 2,
       "checks": {
@@ -359,9 +369,11 @@
       }
     },
     {
-      "title": "Bedouin storytelling and stargazing",
+      "title": "Bedouin stargazing and cultural night experiences",
       "count": 3,
       "offers": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "evidence": "early signal",
       "met": 2,
       "checks": {
@@ -401,9 +413,51 @@
       }
     },
     {
-      "title": "Pet sitting and dog boarding",
+      "title": "Beachfront and coastal recreation setups",
       "count": 2,
       "offers": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
+      "evidence": "early signal",
+      "met": 2,
+      "checks": {
+        "volume": false,
+        "visitors": false,
+        "days": true,
+        "price": true,
+        "offers": false
+      },
+      "visitors": 0,
+      "wishes_with_visitor": 0,
+      "days": 2,
+      "priced": 2,
+      "waiting": 0,
+      "tags": {
+        "equipment_rental": 2,
+        "camping_and_camps": 1
+      },
+      "places": {
+        "Al Mughaira coast": 2
+      },
+      "times": {
+        "anytime": 1,
+        "evening": 1
+      },
+      "groups": {
+        "2": 1,
+        "3 to 5": 1
+      },
+      "prices": {
+        "Under AED 50": 1,
+        "AED 50 to 150": 1
+      }
+    },
+    {
+      "title": "Pet sitting and board services",
+      "count": 2,
+      "offers": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "evidence": "early signal",
       "met": 1,
       "checks": {
@@ -438,9 +492,11 @@
       }
     },
     {
-      "title": "Camel farm visits and feeding",
+      "title": "Camel farm visits and animal feeding",
       "count": 2,
       "offers": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "evidence": "early signal",
       "met": 1,
       "checks": {
@@ -474,9 +530,48 @@
       }
     },
     {
-      "title": "Fishing lessons from the pier",
+      "title": "Guided farm exploration",
       "count": 1,
       "offers": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
+      "evidence": "early signal",
+      "met": 1,
+      "checks": {
+        "volume": false,
+        "visitors": false,
+        "days": false,
+        "price": true,
+        "offers": false
+      },
+      "visitors": 0,
+      "wishes_with_visitor": 0,
+      "days": 1,
+      "priced": 1,
+      "waiting": 0,
+      "tags": {
+        "farm_visits": 1,
+        "local_products": 1
+      },
+      "places": {
+        "Liwa Oasis villages": 1
+      },
+      "times": {
+        "morning": 1
+      },
+      "groups": {
+        "2": 1
+      },
+      "prices": {
+        "Under AED 50": 1
+      }
+    },
+    {
+      "title": "Fishing and pier activities",
+      "count": 1,
+      "offers": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "evidence": "early signal",
       "met": 1,
       "checks": {
@@ -510,9 +605,11 @@
       }
     },
     {
-      "title": "Farm exploration and tours",
+      "title": "Beach and camping shower facilities",
       "count": 1,
       "offers": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "evidence": "early signal",
       "met": 1,
       "checks": {
@@ -528,17 +625,17 @@
       "priced": 1,
       "waiting": 0,
       "tags": {
-        "farm_visits": 1,
-        "local_products": 1
+        "camping_and_camps": 1,
+        "public_service": 1
       },
       "places": {
-        "Liwa Oasis villages": 1
+        "Liwa Village / Tal Moreeb": 1
       },
       "times": {
         "morning": 1
       },
       "groups": {
-        "2": 1
+        "Solo": 1
       },
       "prices": {
         "Under AED 50": 1
@@ -548,6 +645,8 @@
       "title": "Handmade souvenirs shopping",
       "count": 1,
       "offers": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "evidence": "early signal",
       "met": 1,
       "checks": {
@@ -585,6 +684,8 @@
       "ref": "eca7ec274e",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "Join a guided morning tour of a date palm farm to taste local date varieties with fresh Arabic coffee.",
       "category": "food_and_farm",
       "tags": [
@@ -604,10 +705,12 @@
       "trip": null
     },
     {
-      "theme": "Bedouin storytelling and stargazing",
+      "theme": "Bedouin stargazing and cultural night experiences",
       "ref": "4144d27e87",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "Sit around a desert campfire at night with a storyteller and telescope to learn about Bedouin star navigation.",
       "category": "culture_and_heritage",
       "tags": [
@@ -627,10 +730,12 @@
       "trip": null
     },
     {
-      "theme": "Desert camping and facility rentals",
+      "theme": "Camping, tents, and overnight desert stays",
       "ref": "8a8eec290a",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "Book an affordable private overnight desert camp setup with traditional tents, dinner, and breakfast for a family.",
       "category": "stay_and_camping",
       "tags": [
@@ -649,10 +754,12 @@
       "trip": null
     },
     {
-      "theme": "Desert camping and facility rentals",
+      "theme": "Beachfront and coastal recreation setups",
       "ref": "105ca4f3f1",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "Rent a shaded beachfront cabana with a barbecue setup and shower facilities for a family evening by the water.",
       "category": "stay_and_camping",
       "tags": [
@@ -671,10 +778,12 @@
       "trip": null
     },
     {
-      "theme": "Transport and roadside accessibility services",
+      "theme": "Transportation, shuttles, and driving support",
       "ref": "855a47cbd3",
       "offers": 1,
       "offers_verified": 1,
+      "offers_existing": 1,
+      "offers_could_start": 0,
       "wish": "Hire a local driver with a 4x4 to travel between hotels and desert locations when arriving in a small sedan.",
       "category": "transport_and_access",
       "tags": [
@@ -693,10 +802,12 @@
       "trip": null
     },
     {
-      "theme": "Desert camping and facility rentals",
+      "theme": "Camping, tents, and overnight desert stays",
       "ref": "4c7cd04efc",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "Rent warm winter sleeping bags for overnight desert stays.",
       "category": "stay_and_camping",
       "tags": [
@@ -715,10 +826,12 @@
       "trip": null
     },
     {
-      "theme": "Local photography and guides",
+      "theme": "Photography and heritage exploration",
       "ref": "5a9455bde7",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "Book a local photographer for candid pictures.",
       "category": "culture_and_heritage",
       "tags": [
@@ -736,10 +849,12 @@
       "trip": null
     },
     {
-      "theme": "Local photography and guides",
+      "theme": "Photography and heritage exploration",
       "ref": "fd03619554",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "Get a simple map or guide book of historic forts, viewpoints, and safe picnic spots for a self-guided heritage road trip.",
       "category": "culture_and_heritage",
       "tags": [
@@ -762,6 +877,8 @@
       "ref": "ed0a72003c",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "Buy a pre-packed desert picnic box featuring local food items.",
       "category": "food_and_farm",
       "tags": [
@@ -780,10 +897,12 @@
       "trip": null
     },
     {
-      "theme": "Desert camping and facility rentals",
+      "theme": "Camping, tents, and overnight desert stays",
       "ref": "29081f25c6",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "Spend time camping in a safe campsite with family.",
       "category": "stay_and_camping",
       "tags": [
@@ -802,10 +921,12 @@
       "trip": null
     },
     {
-      "theme": "Camel farm visits and feeding",
+      "theme": "Camel farm visits and animal feeding",
       "ref": "31c62e4646",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "Take children to a local camel farm to feed camels and learn about them.",
       "category": "food_and_farm",
       "tags": [
@@ -824,10 +945,12 @@
       "trip": null
     },
     {
-      "theme": "Sandboarding and desert adventures",
+      "theme": "Desert adventures, sandboarding, and off-road driving",
       "ref": "d0a0645912",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "I want to do sunset sandboarding in the desert.",
       "category": "desert_and_adventure",
       "tags": [
@@ -846,10 +969,12 @@
       "trip": null
     },
     {
-      "theme": "Transport and roadside accessibility services",
+      "theme": "Transportation, shuttles, and driving support",
       "ref": "8317050c36",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "I wish for a roadside rest area with a shaded children's play area.",
       "category": "transport_and_access",
       "tags": [
@@ -867,10 +992,12 @@
       "trip": null
     },
     {
-      "theme": "Desert camping and facility rentals",
+      "theme": "Beach and camping shower facilities",
       "ref": "eacc576cd4",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "I want to use clean shower and changing facilities after camping without booking a hotel.",
       "category": "stay_and_camping",
       "tags": [
@@ -889,10 +1016,12 @@
       "trip": null
     },
     {
-      "theme": "Sandboarding and desert adventures",
+      "theme": "Desert adventures, sandboarding, and off-road driving",
       "ref": "da7c3c0c76",
       "offers": 1,
       "offers_verified": 1,
+      "offers_existing": 1,
+      "offers_could_start": 0,
       "wish": "I want to rent vehicle recovery boards.",
       "category": "desert_and_adventure",
       "tags": [
@@ -911,10 +1040,12 @@
       "trip": null
     },
     {
-      "theme": "Desert camping and facility rentals",
+      "theme": "Camping, tents, and overnight desert stays",
       "ref": "c87746eb7c",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "I want someone to set up and pack down a basic tent and chairs before arrival.",
       "category": "stay_and_camping",
       "tags": [
@@ -933,10 +1064,12 @@
       "trip": null
     },
     {
-      "theme": "Traditional cooking and crafts workshops",
+      "theme": "Traditional cooking classes and workshops",
       "ref": "e56352739e",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "I want to learn how to cook a traditional dish in a local home kitchen.",
       "category": "culture_and_heritage",
       "tags": [
@@ -955,10 +1088,12 @@
       "trip": null
     },
     {
-      "theme": "Bedouin storytelling and stargazing",
+      "theme": "Bedouin stargazing and cultural night experiences",
       "ref": "2271bc4cc9",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "I want to rent a telescope for one night of stargazing.",
       "category": "desert_and_adventure",
       "tags": [
@@ -980,6 +1115,8 @@
       "ref": "3e86412544",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "I want to buy good coffee along the road to Liwa.",
       "category": "food_and_farm",
       "tags": [
@@ -997,10 +1134,12 @@
       "trip": null
     },
     {
-      "theme": "Desert camping and facility rentals",
+      "theme": "Beachfront and coastal recreation setups",
       "ref": "78cb8af872",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "I want to rent a barbecue grill by the coast.",
       "category": "stay_and_camping",
       "tags": [
@@ -1018,10 +1157,12 @@
       "trip": null
     },
     {
-      "theme": "Camel farm visits and feeding",
+      "theme": "Camel farm visits and animal feeding",
       "ref": "a7eacab8be",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "I want my children to be able to feed camels up close.",
       "category": "food_and_farm",
       "tags": [
@@ -1040,10 +1181,12 @@
       "trip": null
     },
     {
-      "theme": "Desert camping and facility rentals",
+      "theme": "Camping, tents, and overnight desert stays",
       "ref": "d91cb9bb69",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "I want to rent a portable power station.",
       "category": "stay_and_camping",
       "tags": [
@@ -1066,6 +1209,8 @@
       "ref": "fd8640018c",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "I want to buy handmade souvenirs.",
       "category": "crafts_and_shopping",
       "tags": [
@@ -1083,10 +1228,12 @@
       "trip": null
     },
     {
-      "theme": "Farm exploration and tours",
+      "theme": "Guided farm exploration",
       "ref": "580bfcca6d",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "I want to explore a local date farm.",
       "category": "food_and_farm",
       "tags": [
@@ -1105,10 +1252,12 @@
       "trip": null
     },
     {
-      "theme": "Desert camping and facility rentals",
+      "theme": "Camping, tents, and overnight desert stays",
       "ref": "b38c5130ca",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "I want to camp under the stars.",
       "category": "stay_and_camping",
       "tags": [
@@ -1127,10 +1276,12 @@
       "trip": null
     },
     {
-      "theme": "Transport and roadside accessibility services",
+      "theme": "Transportation, shuttles, and driving support",
       "ref": "c5a7316338",
       "offers": 1,
       "offers_verified": 1,
+      "offers_existing": 1,
+      "offers_could_start": 0,
       "wish": "I want to book a late-night driver service.",
       "category": "transport_and_access",
       "tags": [
@@ -1152,6 +1303,8 @@
       "ref": "23bffacf32",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "I want to eat a fresh traditional mandi meal cooked locally.",
       "category": "food_and_farm",
       "tags": [
@@ -1171,10 +1324,12 @@
       "trip": null
     },
     {
-      "theme": "Sandboarding and desert adventures",
+      "theme": "Desert adventures, sandboarding, and off-road driving",
       "ref": "dd480245e9",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "Join a quiet ladies-only morning group walk session to watch red dunes.",
       "category": "desert_and_adventure",
       "tags": [
@@ -1198,6 +1353,8 @@
       "ref": "83d848babd",
       "offers": 2,
       "offers_verified": 2,
+      "offers_existing": 2,
+      "offers_could_start": 0,
       "wish": "Buy locally harvested wild sidr honey.",
       "category": "food_and_farm",
       "tags": [
@@ -1216,10 +1373,12 @@
       "trip": null
     },
     {
-      "theme": "Fishing lessons from the pier",
+      "theme": "Fishing and pier activities",
       "ref": "dc5fb548de",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "Book a fishing lesson from the pier with rods and bait included.",
       "category": "nature_and_wildlife",
       "tags": [
@@ -1239,10 +1398,12 @@
       "trip": null
     },
     {
-      "theme": "Transport and roadside accessibility services",
+      "theme": "Transportation, shuttles, and driving support",
       "ref": "5ba5c50077",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "Mobile EV charger service in the desert.",
       "category": "transport_and_access",
       "tags": [
@@ -1261,10 +1422,12 @@
       "trip": null
     },
     {
-      "theme": "Desert camping and facility rentals",
+      "theme": "Camping, tents, and overnight desert stays",
       "ref": "64dc106577",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "Store winter coats and camera bags in a secure locker near the dune area.",
       "category": "stay_and_camping",
       "tags": [
@@ -1283,10 +1446,12 @@
       "trip": null
     },
     {
-      "theme": "Traditional cooking and crafts workshops",
+      "theme": "Traditional cooking classes and workshops",
       "ref": "ef2ea0267f",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "Pottery or palm-frond weaving workshop with local artisans.",
       "category": "culture_and_heritage",
       "tags": [
@@ -1305,10 +1470,12 @@
       "trip": null
     },
     {
-      "theme": "Transport and roadside accessibility services",
+      "theme": "Transportation, shuttles, and driving support",
       "ref": "d2247d0e4d",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "Direct shuttle from the rail station to the desert area.",
       "category": "transport_and_access",
       "tags": [
@@ -1327,10 +1494,12 @@
       "trip": null
     },
     {
-      "theme": "Sandboarding and desert adventures",
+      "theme": "Desert adventures, sandboarding, and off-road driving",
       "ref": "f2d2232902",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "Hire a guide for an hour to learn how to safely climb and sandboard smaller dunes.",
       "category": "desert_and_adventure",
       "tags": [
@@ -1354,6 +1523,8 @@
       "ref": "277bd0d590",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "Buy fresh camel milk laban and khameer bread from a farm.",
       "category": "food_and_farm",
       "tags": [
@@ -1373,10 +1544,12 @@
       "trip": null
     },
     {
-      "theme": "Transport and roadside accessibility services",
+      "theme": "Transportation, shuttles, and driving support",
       "ref": "8fdfd50f57",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "Provide a direct weekend shuttle bus to the festival grounds.",
       "category": "transport_and_access",
       "tags": [
@@ -1395,10 +1568,12 @@
       "trip": "day_trip"
     },
     {
-      "theme": "Traditional cooking and crafts workshops",
+      "theme": "Traditional cooking classes and workshops",
       "ref": "c25ede4277",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "Book a women-only pottery class.",
       "category": "culture_and_heritage",
       "tags": [
@@ -1417,10 +1592,12 @@
       "trip": "resident"
     },
     {
-      "theme": "Pet sitting and dog boarding",
+      "theme": "Pet sitting and board services",
       "ref": "eabcf5a241",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "Find a pet-sitting or dog-boarding service.",
       "category": "other",
       "tags": [
@@ -1438,10 +1615,12 @@
       "trip": "day_trip"
     },
     {
-      "theme": "Bedouin storytelling and stargazing",
+      "theme": "Bedouin stargazing and cultural night experiences",
       "ref": "0935c01c41",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "I am looking for a quiet, guided stargazing location.",
       "category": "desert_and_adventure",
       "tags": [
@@ -1460,10 +1639,12 @@
       "trip": "overnight"
     },
     {
-      "theme": "Desert camping and facility rentals",
+      "theme": "Camping, tents, and overnight desert stays",
       "ref": "e2bd171624",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "Rent a carpeted traditional tent with heating for an evening gathering.",
       "category": "stay_and_camping",
       "tags": [
@@ -1482,10 +1663,12 @@
       "trip": "day_trip"
     },
     {
-      "theme": "Pet sitting and dog boarding",
+      "theme": "Pet sitting and board services",
       "ref": "b7ee1943d7",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "I wish for local pet-sitting or dog-boarding services.",
       "category": "other",
       "tags": [
@@ -1503,10 +1686,12 @@
       "trip": "day_trip"
     },
     {
-      "theme": "Local photography and guides",
+      "theme": "Photography and heritage exploration",
       "ref": "a8bc70fc97",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "I wish to go on a family day trip to explore historical monuments.",
       "category": "culture_and_heritage",
       "tags": [
@@ -1526,10 +1711,12 @@
       "trip": null
     },
     {
-      "theme": "Traditional cooking and crafts workshops",
+      "theme": "Traditional cooking classes and workshops",
       "ref": "2ef11ff8c1",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "I wish to learn how to cook a traditional Emirati breakfast.",
       "category": "culture_and_heritage",
       "tags": [
@@ -1549,10 +1736,12 @@
       "trip": null
     },
     {
-      "theme": "Sandboarding and desert adventures",
+      "theme": "Desert adventures, sandboarding, and off-road driving",
       "ref": "80f7fc11a8",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "I want to rent a 4x4 vehicle for off-road driving.",
       "category": "desert_and_adventure",
       "tags": [
@@ -1575,6 +1764,8 @@
       "ref": "6b5c9460ba",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "I want to buy genuine local honey.",
       "category": "food_and_farm",
       "tags": [
@@ -1592,10 +1783,12 @@
       "trip": "day_trip"
     },
     {
-      "theme": "Sandboarding and desert adventures",
+      "theme": "Desert adventures, sandboarding, and off-road driving",
       "ref": "a478e17ba0",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "I want to practice descending steep dunes safely with a local instructor.",
       "category": "desert_and_adventure",
       "tags": [
@@ -1614,10 +1807,12 @@
       "trip": "resident"
     },
     {
-      "theme": "Sandboarding and desert adventures",
+      "theme": "Desert adventures, sandboarding, and off-road driving",
       "ref": "c6231aeba5",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "I want to rent dirt bike helmets for children.",
       "category": "desert_and_adventure",
       "tags": [
@@ -1639,6 +1834,8 @@
       "ref": "0fb3f9427e",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "I want to buy fresh farm eggs and milk.",
       "category": "food_and_farm",
       "tags": [
@@ -1657,10 +1854,12 @@
       "trip": "resident"
     },
     {
-      "theme": "Local photography and guides",
+      "theme": "Photography and heritage exploration",
       "ref": "a42fbec3f7",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "I want to book a drone photography session with a licensed pilot.",
       "category": "nature_and_wildlife",
       "tags": [
@@ -1678,10 +1877,12 @@
       "trip": "day_trip"
     },
     {
-      "theme": "Transport and roadside accessibility services",
+      "theme": "Transportation, shuttles, and driving support",
       "ref": "837a02701b",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "Book an electric vehicle charging van service.",
       "category": "transport_and_access",
       "tags": [
@@ -1700,10 +1901,12 @@
       "trip": "day_trip"
     },
     {
-      "theme": "Sandboarding and desert adventures",
+      "theme": "Desert adventures, sandboarding, and off-road driving",
       "ref": "35ecfe77ac",
       "offers": 0,
       "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
       "wish": "Rent a dirt bike for desert riding.",
       "category": "desert_and_adventure",
       "tags": [
