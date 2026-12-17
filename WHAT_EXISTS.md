@@ -18,6 +18,21 @@ There is a lot that tells visitors what exists (official guides, the festival's 
 | Request-based marketplaces | ServiceMarket, a UAE home-services marketplace: a customer submits a request, it goes to vetted companies, and about 3 to 5 quotes come back [23] | Starts from a customer's request, so "demand first" is not a new idea in general | Aggregate anonymous requests for things that do not exist yet in a region, or publish them as evidence. It also serves home services, not visitor experiences |
 | Review platforms | TripAdvisor, listed as a trip-planning app with over 225 million reviews and opinions [5] | Describe experiences people have had with places that exist | Capture wishes for things that do not exist |
 | Official tourism statistics | DCT Abu Dhabi: Al Dhafra had 147,900 hotel guests in 2025 (up 3%), hotel occupancy up 19%, and a dedicated Al Dhafra strategy is scheduled for 2026 [24][25]; DCT describes a data-first approach [26] | Count who visits and what hotels earn | Publish, in the reports we found, what visitors could not find or would pay for |
+| Other hackathon entries | Ask Liwa and Qadimoon, public repositories read on 17 Dec [27][28] | Ask Liwa is an AI guide that sends visitors to a directory of local places. Qadimoon, as its README describes it, tells local businesses when visitors are expected | See the next section |
+
+## The closest tool we found: Ask Liwa
+
+Another Tatweer entry, Ask Liwa [27], is close to our idea, so we describe it as fairly as we can from its public README (last commit 13 Dec, read 17 Dec; we have not run it). It is an AI guide that answers visitors' questions from a directory of local places. Questions it cannot answer are counted and ranked on a public Opportunity Board, where a local person can tap "I can offer this". Visitors are counted with an anonymous ID.
+
+How Dhafra Asks differs:
+- **Where the signal starts.** Ask Liwa records questions its assistant could not answer from its directory. Dhafra Asks starts from a wish form that is not tied to a directory, so it also captures wishes for things that may exist but were not found, and tags which kind of gap it is.
+- **How evidence is judged.** Ask Liwa counts and ranks questions. Its README did not describe checks such as different visitors, days seen or willingness to pay. Dhafra Asks ranks each theme on five visible checks.
+- **What a business sees.** Dhafra Asks adds a when-and-where grid, a price snapshot, launch kits in English and Arabic, and a journey that shows how far each opportunity has really come.
+- **What it does better than us.** Ask Liwa helps visitors find places now, with directory listings and poster tracking. Dhafra Asks does not. The two could work together, with its unanswered questions feeding a board like ours.
+
+Qadimoon [28], as its README describes it, helps businesses plan for when visitors arrive. Dhafra Asks asks what visitors want. They answer different questions.
+
+Our claim is narrow: we did not find another entry that ranks unmet visitor wishes on visible evidence checks and tracks what happens next. Our search was limited to public repositories and could have missed something.
 
 ## The gap Dhafra Asks addresses
 
@@ -69,3 +84,5 @@ There is a lot that tells visitors what exists (official guides, the festival's 
 24. Zawya, DCT Abu Dhabi 2025 results: https://www.zawya.com/en/press-release/companies-news/dct-abu-dhabi-posts-record-performance-across-culture-and-tourism-in-2025-et610m32
 25. Abu Dhabi Media Office, DCT 2025 results (Al Dhafra strategy planned for 2026): https://www.mediaoffice.abudhabi/en/tourism/abu-dhabis-culture-and-tourism-sectors-delivered-strong-growth-in-2025-with-26m-visitors/
 26. DCT Abu Dhabi annual report 2025 page: https://dct.gov.ae/Pages/AnnualReport2025.aspx
+27. Ask Liwa repository (README read 17 Dec 2026): https://github.com/christyjnv/Ask-Liwa
+28. Qadimoon repository (README read 17 Dec 2026): https://github.com/Muhammadbt99/TatweerHackathon-Track2

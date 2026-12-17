@@ -80,3 +80,4 @@ Dhafra Asks (Track 2). Solo builder. Build phase.
 - 12-13 Dec: journey card and sample mode, optional notification box; first local business engaged (WhatsApp); follow-up sent.
 - 13 Dec : Heatmap for wishes When and where is added
 - 14-15 Dec: second tester session; evidence organised into one folder per source
+- 17 Dec: ranking explained with thresholds and checks met; offers split into "already offer" and "could start"; judges guide, SUSTAINABILITY.md and closest-tool comparison added

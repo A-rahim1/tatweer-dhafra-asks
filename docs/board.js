@@ -173,6 +173,8 @@ function offerStatus(w) {
     pills.appendChild(p);
   }
   if (unconfirmed) pills.appendChild(el("span", "pill unconfirmed", `${unconfirmed} unconfirmed`));
+  if (w.offers_existing) pills.appendChild(el("span", "pill kind", `${w.offers_existing} already offer${w.offers_existing === 1 ? "s" : ""} it`));
+  if (w.offers_could_start) pills.appendChild(el("span", "pill kind", `${w.offers_could_start} could start`));
   box.append(el("span", "os-num", String(w.offers)),
              el("span", "os-label", w.offers === 1 ? "business could offer this" : "businesses could offer this"),
              pills);
@@ -182,6 +184,10 @@ function offerStatus(w) {
 function offerArea(w, labels) {
   const wrap = el("div", "offer");
   if (w.offers) wrap.appendChild(offerStatus(w));
+  if (w.offers_existing) wrap.appendChild(el("p", "hint",
+    "Someone already offers this, so part of the gap may be that visitors cannot find it."));
+  else if (w.offers_could_start) wrap.appendChild(el("p", "hint",
+    "No one is reported to offer this yet. A business says it could start."));
   if (!w.ref) return wrap;
 
   const open = el("button", "offer-btn", "I could offer this");
@@ -197,6 +203,15 @@ function offerArea(w, labels) {
     kind.appendChild(o);
   });
   kindLabel.appendChild(kind);
+
+  const stateLabel = el("label", "", "Which is true for you?");
+  const state = document.createElement("select");
+  [["", "Choose one"], ["existing", "I already offer this"], ["could_start", "I could start offering this"]].forEach(([v, t]) => {
+    const o = el("option", "", t);
+    o.value = v;
+    state.appendChild(o);
+  });
+  stateLabel.appendChild(state);
 
   const contactLabel = el("label", "", "WhatsApp, Instagram or email (optional)");
   const contact = document.createElement("input");
@@ -220,7 +235,7 @@ function offerArea(w, labels) {
   const send = el("button", "offer-send", "Send");
   send.type = "button";
 
-  form.append(kindLabel, contactLabel,
+  form.append(kindLabel, stateLabel, contactLabel,
     el("p", "hint", "Private. Never shown on this site. Used only to confirm your business and to tell you when visitors are waiting. Your contact is never given to visitors without your permission."),
     consentLabel, trap, msg, send);
 
@@ -230,6 +245,7 @@ function offerArea(w, labels) {
     msg.hidden = false;
     if (trap.value) { msg.textContent = "Thank you."; return; }
     if (offeredBefore(w.ref)) { msg.textContent = "You have already sent an offer for this wish."; return; }
+    if (!state.value) { msg.textContent = "Please say whether you already offer this or could start offering it."; return; }
     const c = contact.value.trim();
     if (c && !consent.checked) {
       msg.textContent = "Please tick the box if you want to be contacted, or clear the contact field.";
@@ -240,13 +256,13 @@ function offerArea(w, labels) {
       const res = await fetch(`${SUPABASE_URL}/rest/v1/offers`, {
         method: "POST",
         headers: { "Content-Type": "application/json", apikey: SUPABASE_KEY, Prefer: "return=minimal" },
-        body: JSON.stringify({ wish_ref: w.ref, tag: kind.value, contact: c || null, contact_consent: Boolean(c) && consent.checked }),
+        body: JSON.stringify({ wish_ref: w.ref, tag: kind.value, offer_kind: state.value, contact: c || null, contact_consent: Boolean(c) && consent.checked }),
       });
       if (!res.ok) throw new Error(res.status);
       rememberOffer(w.ref);
       msg.textContent = "Thank you. Your interest is recorded and will appear on the board soon.";
       open.hidden = true;
-      kindLabel.hidden = contactLabel.hidden = consentLabel.hidden = send.hidden = true;
+      kindLabel.hidden = stateLabel.hidden = contactLabel.hidden = consentLabel.hidden = send.hidden = true;
     } catch (err) {
       console.error(err);
       msg.textContent = "Sorry, that did not send. Please try again.";
@@ -495,10 +511,10 @@ function render() {
     const row = el("div", "theme-row");
     const head = el("div", "theme-head");
     head.append(el("span", "theme-name", theme),
-                el("span", "badge", `${count} wish${count === 1 ? "" : "es"} in view · ${tier}`));
+                el("span", "badge", `${m.met || 0} of 5 checks · ${tier} · ${count} wish${count === 1 ? "" : "es"} in view`));
     const bar = el("div", "bar");
     const fill = el("span", "fill " + tier.replace(" ", "-"));
-    fill.style.width = `${Math.max(8, Math.round((count / max) * 100))}%`;
+    fill.style.width = `${Math.max(8, Math.round(((m.met || 0) / 5) * 100))}%`;
     bar.appendChild(fill);
     row.append(head, bar);
     if (m.checks) {
@@ -510,11 +526,12 @@ function render() {
         ul.appendChild(li);
       };
       const star = m.wishes_with_visitor < m.count ? "*" : "";
-      item(m.checks.volume, `${m.count} wishes`);
-      item(m.checks.visitors, `${m.visitors} visitors${star}`);
-      item(m.checks.days, `${m.days} day${m.days === 1 ? "" : "s"}`);
-      item(m.checks.price, `${m.priced} of ${m.count} would pay`);
-      item(m.checks.offers, `${m.offers} business interest`);
+      item(m.checks.volume, `${m.count} wishes (needs 5)`);
+      item(m.checks.visitors, `${m.visitors} different visitors${star} (needs 3)`);
+      item(m.checks.days, `seen on ${m.days} day${m.days === 1 ? "" : "s"} (needs 2)`);
+      item(m.checks.price, `${m.priced} of ${m.count} would pay (needs half)`);
+      const kinds = [m.offers_existing ? `${m.offers_existing} already offer it` : "", m.offers_could_start ? `${m.offers_could_start} could start` : ""].filter(Boolean).join(", ");
+      item(m.checks.offers, `${m.offers} business${m.offers === 1 ? "" : "es"} interested (needs 1)` + (kinds ? `: ${kinds}` : ""));
       row.appendChild(ul);
     }
     if (m.waiting) row.appendChild(el("p", "waiting",
@@ -522,7 +539,7 @@ function render() {
     themeBox.appendChild(row);
   });
   if (ranked.length) themeBox.appendChild(el("p", "foot",
-    "Rank and evidence use every wish in a theme, not only those in view. * Earlier wishes have no visitor number, so they are not counted as separate visitors."));
+    "The bar shows checks met out of 5, not the number of wishes. Rank and evidence use every wish in a theme, not only those in view. * Earlier wishes have no visitor number, so they are not counted as separate visitors."));
 
   renderInsights(list);
   renderHeat();

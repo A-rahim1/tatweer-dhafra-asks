@@ -100,7 +100,7 @@ def wish_ref(wish_id):
 
 
 def count_offers():
-    """Returns {wish_ref: [total offers, confirmed offers]}."""
+    """Returns {wish_ref: [total, confirmed, already offer it, could start it]}."""
     try:
         rows = fetch_offers()
     except Exception as err:
@@ -108,10 +108,14 @@ def count_offers():
         return {}
     counts = {}
     for r in rows:
-        c = counts.setdefault(r["wish_ref"], [0, 0])
+        c = counts.setdefault(r["wish_ref"], [0, 0, 0, 0])
         c[0] += 1
         if r.get("verified"):
             c[1] += 1
+        if r.get("offer_kind") == "existing":
+            c[2] += 1
+        elif r.get("offer_kind") == "could_start":
+            c[3] += 1
     return counts
 
 
@@ -147,8 +151,10 @@ def main():
         rows.append({
             "theme": theme_of[n],
             "ref": wish_ref(w["id"]),
-            "offers": offers.get(wish_ref(w["id"]), [0, 0])[0],
-            "offers_verified": offers.get(wish_ref(w["id"]), [0, 0])[1],
+            "offers": offers.get(wish_ref(w["id"]), [0, 0, 0, 0])[0],
+            "offers_verified": offers.get(wish_ref(w["id"]), [0, 0, 0, 0])[1],
+            "offers_existing": offers.get(wish_ref(w["id"]), [0, 0, 0, 0])[2],
+            "offers_could_start": offers.get(wish_ref(w["id"]), [0, 0, 0, 0])[3],
             "wish": w["wish_clean"],  # cleaned text only, never the raw wish
             "category": w["category"],
             "tags": w.get("tags") or ["other"],
@@ -171,6 +177,8 @@ def main():
             "title": title,
             "count": len(members),
             "offers": sum(m["offers"] for m in members),
+            "offers_existing": sum(m["offers_existing"] for m in members),
+            "offers_could_start": sum(m["offers_could_start"] for m in members),
             **theme_evidence(members),
             "tags": top_tags(members, 5),
             "places": top(members, "place"),
@@ -193,6 +201,8 @@ def main():
         "total": len(rows),
         "offers_total": sum(r["offers"] for r in rows),
         "offers_verified": sum(r["offers_verified"] for r in rows),
+        "offers_existing": sum(r["offers_existing"] for r in rows),
+        "offers_could_start": sum(r["offers_could_start"] for r in rows),
         "by_category": top(rows, "category", 20),
         "by_tag": top_tags(rows),
         "tag_labels": TAGS,

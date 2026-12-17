@@ -104,6 +104,7 @@ button:disabled { opacity:.6; cursor:wait; } select:disabled { opacity:.5; curso
 .pill { display:inline-flex; align-items:center; gap:.3rem; padding:.15rem .7rem; border-radius:999px; font-size:.8rem; font-weight:600; }
 .pill .ico { width:.85rem; height:.85rem; stroke:currentColor; stroke-width:2.4; }
 .pill.confirmed { background:var(--palm); color:#fff; }
+.pill.kind { background:#efe6d2; color:#4a3a1c; }
 .pill.unconfirmed { border:1.5px dashed #a58a55; color:#6b5230; }
 .offer-btn { margin-top:.65rem; }
 

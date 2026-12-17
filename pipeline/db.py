@@ -42,11 +42,13 @@ def fetch_approved(limit=2000):
 
 
 def fetch_offers(limit=5000):
-    r = requests.get(
-        f"{URL}/rest/v1/offers",
-        headers=HEADERS,
-        params={"select": "wish_ref,verified", "limit": limit},
-        timeout=30,
-    )
+    for cols in ("wish_ref,verified,offer_kind", "wish_ref,verified"):  # second form works before the column exists
+        r = requests.get(
+            f"{URL}/rest/v1/offers",
+            headers=HEADERS,
+            params={"select": cols, "limit": limit},
+            timeout=30,
+        )
+        if r.ok:
+            return r.json()
     r.raise_for_status()
-    return r.json()

@@ -7,4 +7,4 @@ offers = fetch_offers()
 print("offer rows:", len(offers), "| approved wishes:", len(refs))
 for o in offers:
     print(o["wish_ref"], "->", refs.get(o["wish_ref"], "NO MATCHING APPROVED WISH"),
-          "| confirmed:", o["verified"])
+          "| confirmed:", o["verified"], "| kind:", o.get("offer_kind", "n/a"))

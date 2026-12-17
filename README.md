@@ -10,8 +10,21 @@ Visitors tell us what they wish they could do, buy or see in Al Dhafra and could
 - Progress, proof tracker and outreach log: [STATUS.md](STATUS.md)
 - Tester and business feedback: [FEEDBACK.md](FEEDBACK.md)
 - Evidence by source: [evidence/](evidence/README.md)
+- How it could keep running: [SUSTAINABILITY.md](SUSTAINABILITY.md)
 - What exists already: [WHAT_EXISTS.md](WHAT_EXISTS.md)
 - AI tools used: [AI_TOOLS.md](AI_TOOLS.md)
+
+## Judges guide (2 minutes)
+
+| Criterion | Where to look |
+|---|---|
+| Novelty (25) | [WHAT_EXISTS.md](WHAT_EXISTS.md), including the closest tool we found. Then "The idea" below. |
+| Proof (30) | The [live board](https://a-rahim1.github.io/tatweer-dhafra-asks/board.html), the proof tracker in [STATUS.md](STATUS.md), tester and business records in [evidence/](evidence/README.md), code in `docs/` and `pipeline/`. |
+| Impact on Al Dhafra (25) | "Who gains" below, the launch kits on the board, and the local business feedback in [evidence/](evidence/README.md). |
+| Sustainability (20) | [SUSTAINABILITY.md](SUSTAINABILITY.md) |
+| Partnership bonus | [partnership/README.md](partnership/README.md), which links to the evidence. No formal partnership or endorsement is claimed. |
+
+Fastest route: open the board, read "How to read this" above the themes, open one launch kit, then open [evidence/](evidence/README.md). The "sample view" link on the board shows invented journey events and is labelled as such. AI use is listed in [AI_TOOLS.md](AI_TOOLS.md).
 
 ## The problem
 
@@ -26,7 +39,7 @@ Dhafra Asks flips the direction. It starts from what visitors cannot find, and e
 1. **Wish:** a visitor completes "I wish I could..." in about 15 seconds. No login, no name.
 2. **Sort:** a Python pipeline removes personal details, then a free AI model rewrites each wish in English, gives it 1 to 3 tags (for example farm visits, camping, tour guide) and groups similar wishes into themes.
 3. **Rank by evidence:** each theme is checked against five visible questions (below). Place, time of day and group size are shown to help decisions but are not part of the rank.
-4. **Act:** a business picks the tags that match what it does and sees matching wishes, a snapshot of when, where and at what price, a when-and-where grid, launch kits in English and Arabic, and can tap "I could offer this".
+4. **Act:** a business picks the tags that match what it does and sees matching wishes, a snapshot of when, where and at what price, a when-and-where grid, launch kits in English and Arabic, and can tap "I could offer this", saying whether it already offers the service or could start it.
 5. **Follow the journey:** three tracked opportunities show how far each has really come, from identified to fulfilled. Early stages update from the data. Later stages are added by hand only with real evidence and a date.
 
 ### How themes are ranked
@@ -72,9 +85,7 @@ See [AI_TOOLS.md](AI_TOOLS.md). AI never decides the ranking: that is plain, rul
 
 ## Sustainability
 
-- It runs on free tiers (GitHub Pages, Supabase, Google AI Studio, GitHub Actions) at no cost, and the code is open source.
-- A local body could adopt it without technical work: a municipality, chamber of commerce, festival organiser or youth enterprise programme. This is a plan, not an agreement with anyone.
-- What still needs a person: confirming businesses, sending notifications, reviewing the Arabic text of launch kits, and keeping the free Supabase project active.
+It runs on free tiers at no cost, the code is open source, and the board never needs a live AI call. Who could run it, what still needs a person and what could go wrong are in [SUSTAINABILITY.md](SUSTAINABILITY.md). Adoption by a local body is a plan, not an agreement with anyone.
 
 ## Local engagement
 
@@ -87,6 +98,7 @@ Neither is a formal partnership or endorsement. Two user tests are recorded in [
 
 - Early wishes came from the builder's own network and are not a representative sample. A few people sent many wishes, and wishes before 12 December cannot be counted by person.
 - Evidence tiers describe how well supported a theme is, not how big the market is.
+- Offers sent before 17 Dec do not say whether the business already offers the service or could start it, so they show as unspecified.
 - "I could offer this" offers are self-reported interest, not sales or commitments. "Confirmed" means a person at the business confirmed in writing.
 - AI tags and themes can vary between runs, so the board shows the cleaned wish next to its tags.
 - Launch kits are written by an AI from aggregated wish data only, with prices limited to bands seen in that data. They are early guidance, not business or legal advice, and the Arabic text needs native review.
