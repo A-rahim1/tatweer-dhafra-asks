@@ -1,3 +1,5 @@
+<img src="docs/logo.svg" width="72" alt="Dhafra Asks logo">
+
 # Dhafra Asks
 
 **Tatweer Hackathon Edition 2, Track 2: Community (From visitors to opportunity)**

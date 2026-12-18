@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Dhafra Asks logo">
+  <defs><clipPath id="r"><rect width="64" height="64" rx="14"/></clipPath></defs>
+  <rect width="64" height="64" rx="14" fill="#a8481f"/>
+  <g clip-path="url(#r)">
+    <path d="M0 54c9-7 18-7 27-1s24 5 37-3v18H0z" fill="#1f4a37"/>
+  </g>
+  <path d="M22.5 24.5a9.5 9.5 0 1 1 14.6 8c-3.2 2-5.1 3.6-5.1 7.5" fill="none" stroke="#fffaf0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="48.2" r="3.9" fill="#fffaf0"/>
+</svg>
