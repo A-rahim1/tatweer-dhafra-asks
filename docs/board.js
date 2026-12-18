@@ -205,13 +205,13 @@ function offerArea(w, labels) {
   kindLabel.appendChild(kind);
 
   const stateLabel = el("label", "", "Which is true for you?");
-  const state = document.createElement("select");
+  const statusSel = document.createElement("select");
   [["", "Choose one"], ["existing", "I already offer this"], ["could_start", "I could start offering this"]].forEach(([v, t]) => {
     const o = el("option", "", t);
     o.value = v;
-    state.appendChild(o);
+    statusSel.appendChild(o);
   });
-  stateLabel.appendChild(state);
+  stateLabel.appendChild(statusSel);
 
   const contactLabel = el("label", "", "WhatsApp, Instagram or email (optional)");
   const contact = document.createElement("input");
@@ -245,7 +245,7 @@ function offerArea(w, labels) {
     msg.hidden = false;
     if (trap.value) { msg.textContent = "Thank you."; return; }
     if (offeredBefore(w.ref)) { msg.textContent = "You have already sent an offer for this wish."; return; }
-    if (!state.value) { msg.textContent = "Please say whether you already offer this or could start offering it."; return; }
+    if (!statusSel.value) { msg.textContent = "Please say whether you already offer this or could start offering it."; return; }
     const c = contact.value.trim();
     if (c && !consent.checked) {
       msg.textContent = "Please tick the box if you want to be contacted, or clear the contact field.";
@@ -256,7 +256,7 @@ function offerArea(w, labels) {
       const res = await fetch(`${SUPABASE_URL}/rest/v1/offers`, {
         method: "POST",
         headers: { "Content-Type": "application/json", apikey: SUPABASE_KEY, Prefer: "return=minimal" },
-        body: JSON.stringify({ wish_ref: w.ref, tag: kind.value, offer_kind: state.value, contact: c || null, contact_consent: Boolean(c) && consent.checked }),
+        body: JSON.stringify({ wish_ref: w.ref, tag: kind.value, offer_kind: statusSel.value, contact: c || null, contact_consent: Boolean(c) && consent.checked }),
       });
       if (!res.ok) throw new Error(res.status);
       rememberOffer(w.ref);
@@ -505,7 +505,8 @@ function render() {
     return ((mb.met || 0) - (ma.met || 0)) || ((mb.visitors || 0) - (ma.visitors || 0)) || (cb - ca);
   });
   const max = ranked.reduce((m, [, c]) => Math.max(m, c), 1);
-  ranked.forEach(([theme, count]) => {
+  const visibleThemes = state.showAllThemes ? ranked : ranked.slice(0, 5);
+  visibleThemes.forEach(([theme, count]) => {
     const m = meta[theme] || {};
     const tier = m.evidence || "early signal";
     const row = el("div", "theme-row");
@@ -538,6 +539,12 @@ function render() {
       `${m.waiting} visitor${m.waiting === 1 ? "" : "s"} asked to be told when this is offered (not used in the rank)`));
     themeBox.appendChild(row);
   });
+  if (ranked.length > 5) {
+    const more = el("button", "seg more", state.showAllThemes ? "Show fewer themes" : `Show all ${ranked.length} themes`);
+    more.type = "button";
+    more.addEventListener("click", () => { state.showAllThemes = !state.showAllThemes; render(); });
+    themeBox.appendChild(more);
+  }
   if (ranked.length) themeBox.appendChild(el("p", "foot",
     "The bar shows checks met out of 5, not the number of wishes. Rank and evidence use every wish in a theme, not only those in view. * Earlier wishes have no visitor number, so they are not counted as separate visitors."));
 
@@ -742,6 +749,67 @@ function renderJourney() {
   });
 }
 
+function jumpTo(id, push = true) {
+  const t = document.getElementById(id);
+  if (!t || t.hidden) return;
+  if (t.tagName === "DETAILS") t.open = true;
+  t.scrollIntoView({ behavior: "smooth", block: "start" });
+  if (push) history.replaceState(null, "", "#" + id);
+}
+
+function syncNav() {
+  document.querySelectorAll("#jump a").forEach((a) => {
+    const t = document.getElementById(a.getAttribute("href").slice(1));
+    a.hidden = !t || t.hidden;
+  });
+}
+
+function updateActive() {
+  const nav = document.getElementById("jump");
+  const links = [...nav.querySelectorAll("a:not([hidden])")];
+  let cur = null;
+  links.forEach((a) => {
+    const t = document.getElementById(a.getAttribute("href").slice(1));
+    if (t && !t.hidden && t.getBoundingClientRect().top <= 140) cur = a;
+  });
+  links.forEach((a) => a.classList.toggle("on", a === cur));
+  if (cur) nav.scrollTo({ left: cur.offsetLeft - nav.clientWidth / 2 + cur.clientWidth / 2, behavior: "smooth" });
+  document.getElementById("totop").classList.toggle("show", window.scrollY > 700);
+}
+
+function buildNav() {
+  document.querySelectorAll("#jump a").forEach((a) => {
+    a.addEventListener("click", (e) => { e.preventDefault(); jumpTo(a.getAttribute("href").slice(1)); });
+  });
+  document.getElementById("totop").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+  let ticking = false;
+  window.addEventListener("scroll", () => {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(() => { ticking = false; updateActive(); });
+  }, { passive: true });
+  window.addEventListener("hashchange", () => jumpTo(location.hash.slice(1), false));
+  syncNav();
+  updateActive();
+}
+
+function renderGlance() {
+  const d = state.data;
+  const tile = (n, label) => {
+    const t = el("div", "tile");
+    t.append(el("b", "", String(n)), el("span", "", label));
+    return t;
+  };
+  document.getElementById("glance-tiles").replaceChildren(
+    tile(d.total, "wishes"),
+    tile(d.visitor_stats.visitors, "visitor numbers"),
+    tile(d.offers_total, "business offers"),
+    tile(d.themes.length, "themes"));
+  const when = new Date(d.generated_at);
+  document.getElementById("glance-date").textContent = isNaN(when) ? "" :
+    "Board updated " + when.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }) + ".";
+}
+
 async function load() {
   try {
     const res = await fetch("data/board.json?t=" + Date.now());
@@ -770,6 +838,9 @@ async function load() {
   buildControls();
   render();
   renderJourney();
+  renderGlance();
+  buildNav();
+  if (location.hash.length > 1) setTimeout(() => jumpTo(location.hash.slice(1), false), 300);
 }
 
 load();

@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20">
+  <link rel="stylesheet" href="style.css?v=21">
 </head>
 <body data-time="anytime">
   <header class="hero small">
@@ -25,7 +25,24 @@
   </header>
 
   <main class="wide">
-    <section class="card">
+    <nav class="jump" id="jump" aria-label="Jump to a section">
+      <a href="#sec-tags">Your tags</a>
+      <a href="#sec-snapshot">Snapshot</a>
+      <a href="#sec-heat">When and where</a>
+      <a href="#sec-themes">Themes</a>
+      <a href="#journey-card" hidden>Journey</a>
+      <a href="#kits-card" hidden>Launch kits</a>
+      <a href="#wishes-top">Wishes</a>
+    </nav>
+
+    <section class="card glance" id="sec-glance">
+      <h2>What visitors asked for, at a glance</h2>
+      <div class="tiles" id="glance-tiles"></div>
+      <p class="hint"><span id="glance-date"></span> Wishes are anonymous. Visitor numbers only cover wishes sent since 12 Dec, so earlier wishes count as wishes, not as separate people.</p>
+      <p class="hint">Start with step 1, or use the bar above to jump to the ranked themes, the launch kits or the journey from wish to offer.</p>
+    </section>
+
+    <section class="card" id="sec-tags">
       <h2>1. What does your business do?</h2>
       <p class="hint">Pick one or more. Leave all unticked to see every wish.</p>
       <div id="tag-picker" class="tag-picker"></div>
@@ -41,33 +58,33 @@
       </div>
     </section>
 
-    <section class="card">
+    <section class="card" id="sec-snapshot">
       <h2>Snapshot for your choices</h2>
       <p class="hint">A summary of the wishes that match the choices above. It updates as you tick tags and filters.</p>
       <div id="insights"></div>
     </section>
 
-    <section class="card">
-      <h2>When and where</h2>
+    <details class="card fold" id="sec-heat">
+      <summary><div><h2>When and where</h2><span class="sum-hint">Which places and times of day visitors asked for</span></div></summary>
       <p class="hint">How many wishes fall in each place and time of day, for the tags, group size and price you chose. Click a number to list those wishes.</p>
       <div id="heat"></div>
-    </section>
+    </details>
 
-    <section class="card" id="journey-card" hidden>
-      <h2>From wish to real offer</h2>
+    <details class="card fold" id="journey-card" hidden>
+      <summary><div><h2>From wish to real offer</h2><span class="sum-hint">How far each tracked opportunity has really come</span></div></summary>
       <p class="hint">Tracked opportunities and how far each has actually come. The first two stages update from the data. Later stages are added by hand only when there is real evidence, with a date.</p>
       <p class="demo-banner" id="journey-demo" hidden>SAMPLE DATA. Events marked SAMPLE are invented to show how the tracker works. They are not real.</p>
       <div id="journey"></div>
-    </section>
+    </details>
 
-    <section class="card" id="kits-card" hidden>
-      <h2>Launch kits <span lang="ar">· أدلة الإطلاق</span></h2>
+    <details class="card fold" id="kits-card" hidden>
+      <summary><div><h2>Launch kits <span lang="ar">· أدلة الإطلاق</span></h2><span class="sum-hint">Starter plans for a business, in English and Arabic</span></div></summary>
       <p class="hint" id="kits-note"></p>
       <div class="kit-lang" id="kit-lang"></div>
       <div id="kits"></div>
-    </section>
+    </details>
 
-    <section class="card">
+    <section class="card" id="sec-themes">
       <h2 id="summary">Loading…</h2>
       <p class="hint" id="note"></p>
       <h3>Themes, ranked by evidence</h3>
@@ -97,6 +114,8 @@
 </section>
   </main>
 
-  <script src="board.js?v=16"></script>
+  <button type="button" class="totop" id="totop" aria-label="Back to top">↑</button>
+
+  <script src="board.js?v=18"></script>
 </body>
 </html>

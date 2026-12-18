@@ -24,5 +24,5 @@ Testers know the builder, so their ratings are not independent proof of quality.
 
 - 8 to 9 Dec, first users: clearer price bands, optional group price, "Anytime", "Send another wish", a note that one wish per submission is expected, a Solo option, a fix for a phone-only bug, and a clearer message for very short wishes.
 - 13 Dec, Tester A: the ranking panel now says that it shows how well supported a theme is by evidence and that the tags do the matching.
-- 17 Dec, operator's review: offers now say "I already offer this" or "I could start offering this". Earlier offers stay unspecified until the business says which applies.
+- 18 Dec, operator's review: offers now say "I already offer this" or "I could start offering this".
 - Planned from Tester B: a plainer one-line explanation of the ranking, a link to the public code from the board, and price choices that fit services not sold per person or group.
