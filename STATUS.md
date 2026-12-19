@@ -83,3 +83,4 @@ Dhafra Asks (Track 2). Solo builder. Build phase.
 - 18 Dec: ranking explained with thresholds and checks met; offers split into "already offer" and "could start"; judges guide, SUSTAINABILITY.md and closest-tool comparison added
 - 18 Dec: board gets a jump bar, an at-a-glance card, folding sections, a themes limit and a phone layout fix
 - 18 Dec: logo and favicon added
+- 19 Dec: JUDGES.md, database schema file and a keyless ranking check added; final submission prepared

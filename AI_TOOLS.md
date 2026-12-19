@@ -5,7 +5,7 @@
 | Claude (Anthropic) | Planning, design and code review, drafting code, documentation and outreach messages. The builder ran and tested everything. | Throughout the build |
 | ChatGPT (OpenAI) | Organising feedback into a list of possible improvements. Its suggestions were reviewed; several were changed or dropped. | Planning only |
 | Gemini models via Google AI Studio (free tier) | In the pipeline: rewrite each wish in English, tag it, group similar wishes into themes, write launch kits in English and Arabic. Several models are tried in order if one is busy. | `pipeline/classify.py`, `build_board.py`, `build_kits.py`, `gemini_client.py` |
-| Groq (Llama models), optional | Backup if Gemini is unavailable. Only used when a Groq key is configured. (Delete this row if it is not used.) | `pipeline/gemini_client.py` |
+| Groq (Llama models), optional | Backup if Gemini is unavailable. Only used when a Groq key is configured. | `pipeline/gemini_client.py` |
 
 ## How AI is kept in check
 

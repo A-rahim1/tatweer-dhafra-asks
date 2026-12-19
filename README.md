@@ -6,6 +6,9 @@
 
 Visitors tell us what they wish they could do, buy or see in Al Dhafra and could not find. We turn those wishes into evidence that local families, farms and small businesses can act on.
 
+- **Demo video (3 minutes):** ADD-VIDEO-LINK-HERE
+- **For judges: start with [JUDGES.md](JUDGES.md)** (what is real, data flow, what is new and where, how to run it)
+- Pitch deck: [deck/dhafra-asks.pdf](deck/dhafra-asks.pdf)
 - Wish form: https://a-rahim1.github.io/tatweer-dhafra-asks/
 - Demand board for businesses: https://a-rahim1.github.io/tatweer-dhafra-asks/board.html
 - Sample view for demonstration (invented journey events, clearly labelled): https://a-rahim1.github.io/tatweer-dhafra-asks/board.html?demo=1
@@ -17,6 +20,8 @@ Visitors tell us what they wish they could do, buy or see in Al Dhafra and could
 - AI tools used: [AI_TOOLS.md](AI_TOOLS.md)
 
 ## Judges guide
+
+One file has everything in one place: **[JUDGES.md](JUDGES.md)**. It has a real-versus-sample table, the data-flow diagram, what is new with links to the code, and how to run and recompute the ranking. The table below points to the same material by criterion.
 
 | Criterion | Where to look |
 |---|---|
@@ -116,7 +121,9 @@ Website only:
 
 Then open http://localhost:8000
 
-Pipeline (needs your own free Supabase project and Google AI Studio key; copy `.env.example` to `.env` and fill it in):
+Recompute the ranking from the public data (no keys needed): `python pipeline/verify_ranking.py`
+
+Pipeline (needs your own free Supabase project, set up with `supabase/schema.sql`, and a Google AI Studio key; copy `.env.example` to `.env` and fill it in):
 
     python -m venv .venv
     .venv\Scripts\activate
@@ -131,5 +138,8 @@ Pipeline (needs your own free Supabase project and Google AI Studio key; copy `.
 - `pipeline/`: Python pipeline
 - `.github/workflows/update-board.yml`: scheduled board update
 - `STATUS.md`, `FEEDBACK.md`, `WHAT_EXISTS.md`, `AI_TOOLS.md`: documentation and evidence
+- `JUDGES.md`: one-file guide for judges
+- `deck/`: the pitch deck (PDF)
+- `supabase/`: database structure and the offer-kind migration
 - `evidence/`: tester and business records, one folder each
 - `partnership/`: summary of local business engagement
