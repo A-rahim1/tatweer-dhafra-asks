@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:47:56+00:00",
+  "generated_at": "2026-12-19T15:11:58+00:00",
   "notice_en": "Early data from a small number of visitors. Before you start, check which licence or permit applies to your activity with the relevant local authority. The Arabic text is AI-written and should be reviewed by a native speaker.",
   "notice_ar": "بيانات أولية من عدد قليل من الزوار. قبل أن تبدأ، تحقق من الرخصة أو التصريح المطلوب لنشاطك لدى الجهة المحلية المختصة. النص العربي كُتب بالذكاء الاصطناعي ويحتاج إلى مراجعة من متحدث أصلي.",
   "kits": [
@@ -78,10 +78,10 @@
       }
     },
     {
-      "key": "6e8a49433c2e",
-      "title": "Desert Adventure, Sandboarding, and Off-Roading",
-      "count": 10,
-      "evidence": "strong",
+      "key": "dddbaf64095a",
+      "title": "Sandboarding and Desert Adventures",
+      "count": 9,
+      "evidence": "emerging",
       "tags": [
         "desert_activities",
         "equipment_rental",
@@ -90,27 +90,27 @@
         "transport_and_driver"
       ],
       "en": {
-        "title": "Desert Sandboarding and Off-Roading Experiences",
-        "summary": "This is early data from 10 wishes. Visitors are looking for sandboarding, equipment rentals, and guided desert tours.",
+        "title": "Sandboarding and Desert Adventures",
+        "summary": "This is early data from a small number of 9 wishes for desert activities, rentals, and guides. Visitors asked for evening, morning, and afternoon experiences at Liwa Village, Tal Moreeb, and Liwa Oasis villages.",
         "price_idea": "The price is not known yet.",
-        "best_time_and_place": "Most interest is for Liwa Village or Tal Moreeb, especially during the evening or morning.",
-        "watch_out": "Ensure all activities prioritize safety and follow local desert guidelines.",
+        "best_time_and_place": "Popular times are evening, morning, and afternoon, mostly around Liwa Village, Tal Moreeb, and Liwa Oasis villages.",
+        "watch_out": "Keep groups small, as wishes came mostly from solo visitors, pairs, and small groups of 3 to 5.",
         "start_small": [
-          "Offer guided sandboarding sessions on smaller dunes.",
-          "Rent out sandboards and vehicle recovery boards.",
-          "Host small, quiet morning walking groups to view the dunes."
+          "Offer simple equipment rentals like sandboards and vehicle recovery boards.",
+          "Provide a one-hour guide service to help visitors safely climb and sandboard smaller dunes.",
+          "Organize ladies-only morning group walks to watch the red dunes."
         ]
       },
       "ar": {
-        "title": "تجارب التزلج على الرمال والمغامرات الصحراوية",
-        "summary": "هذه بيانات أولية مستمدة من 10 رغبات. يبحث الزوار عن أنشطة التزلج على الرمال، وتأجير المعدات، والجولات الإرشادية.",
-        "price_idea": "السعر غير معروف بعد.",
-        "best_time_and_place": "يتركز الاهتمام في قرية ليوا أو تل مرعب، خاصة خلال فترتي المساء أو الصباح.",
-        "watch_out": "تأكد من إعطاء الأولوية للسلامة واتباع الإرشادات المحلية الخاصة بالصحراء.",
+        "title": "التزلج على الرمال ومغامرات الصحراء",
+        "summary": "هذه بيانات مبكرة من عدد صغير يبلغ 9 امنيات لأنشطة الصحراء، وخدمات التأجير، والمرشدين. طلب الزوار تجارب في المساء والصباح وبعد الظهر في قرية ليوا وتل مرعب وقرى واحة ليوا.",
+        "price_idea": "السعر غير معروف حتى الآن.",
+        "best_time_and_place": "الأوقات المفضلة هي المساء والصباح وبعد الظهر، وتركزت الطلبات حول قرية ليوا وتل مرعب وقرى واحة ليوا.",
+        "watch_out": "حافظ على مجموعات صغيرة، حيث جاءت الامنيات غالباً من زوار أفراد وأزواج ومجموعات صغيرة من 3 إلى 5 أشخاص.",
         "start_small": [
-          "قدم جلسات تزلج على الرمال بصحبة مرشد على الكثبان الصغيرة.",
-          "قم بتأجير ألواح التزلج على الرمال وألواح استعادة المركبات.",
-          "نظم مجموعات مشي صباحية هادئة لمشاهدة الكثبان الرملية."
+          "قدم خدمات تأجير معدات بسيطة مثل ألواح التزلج وألواح استخراج المركبات.",
+          "وفر خدمة إرشاد لمدة ساعة واحدة لمساعدة الزوار على تسوق الكثبان الصغيرة والتزلج عليها بأمان.",
+          "قم بتنظيم جولات صباحية جماعية خاصة للسيدات لمشاهدة الكثبان الحمراء."
         ]
       }
     },
@@ -152,39 +152,39 @@
       }
     },
     {
-      "key": "3d4c2052eceb",
-      "title": "Traditional Crafts and Cooking Workshops",
-      "count": 4,
+      "key": "ee8b2e4a77c2",
+      "title": "Traditional Workshops and Cooking Classes",
+      "count": 7,
       "evidence": "emerging",
       "tags": [
+        "heritage_and_storytelling",
         "home_food_and_bnb",
         "cultural_food",
-        "heritage_and_storytelling",
         "crafts_and_souvenirs",
         "events_and_entertainment"
       ],
       "en": {
-        "title": "Traditional Crafts and Cooking Workshops",
-        "summary": "This is early data from a small number of 4 wishes. Visitors asked for home cooking, Emirati food, heritage storytelling, and crafts.",
+        "title": "Traditional Workshops and Cooking Classes",
+        "summary": "This is early data from a small number of 7 wishes. Visitors are asking for hands-on heritage crafts and local home cooking.",
         "price_idea": "The price is not known yet.",
-        "best_time_and_place": "Popular places are Ghayathi, Ruwais, and Liwa Oasis villages, with afternoons and mornings being the most requested times.",
-        "watch_out": "Keep groups small since most requests were for solo participants or small groups of 3 to 5.",
+        "best_time_and_place": "Morning or afternoon sessions fit best in Ghayathi, Liwa Oasis villages, and Al Mughaira coast.",
+        "watch_out": "Some guests specifically requested women-only classes, so plan your group setup carefully.",
         "start_small": [
-          "Use your existing kitchen or shaded outdoor space for a single craft or cooking session.",
-          "Gather basic local ingredients and craft materials you already have at home.",
-          "Invite your first small group to try a hands-on workshop."
+          "Use your existing kitchen or shaded yard to host the class.",
+          "Gather basic cooking ingredients or local crafting materials you already have.",
+          "Invite a small group of solo guests or small groups to join you."
         ]
       },
       "ar": {
-        "title": "ورش العمل التقليدية للحرف الطهي",
-        "summary": "هذه بيانات مبكرة من عدد صغير يبلغ 4 أمنيات. طلب الزوار الطهي المنزلي، والأطعمة الإماراتية، ورواية القصص التراثية، والحرف اليدوية.",
+        "title": "ورش عمل تقليدية ودروس طهي",
+        "summary": "هذه بيانات مبكرة من عدد صغير يبلغ 7 أمنيات. يطلب الزوار حرف التراث العملية والطهي المنزلي المحلي.",
         "price_idea": "السعر غير معروف بعد.",
-        "best_time_and_place": "الأماكن الشائعة هي غياثي، والرويس، وقرى واحة ليوا، مع كون فترة بعد الظهر والصباح هي الأوقات الأكثر طلباً.",
-        "watch_out": "حافظ على صغر حجم المجموعات نظراً لأن معظم الطلبات كانت للمشاركين الأفراد أو المجموعات الصغيرة من 3 إلى 5 أفراد.",
+        "best_time_and_place": "تناسب جلسات الصباح أو بعد الظهر مناطق غياثي وقرى واحة ليوا وساحل المغيرية.",
+        "watch_out": "طلب بعض الزوار حصصاً مخصصة للنساء فقط، لذا خطط لتنظيم مجموعتك بعناية.",
         "start_small": [
-          "استخدم مطبخك الحالي أو مساحتك الخارجية المظللة لجلسة حرفية أو طبخ واحدة.",
-          "اجمع المكونات المحلية البسيطة ومواد الحرف التي تملكها بالفعل في منزلك.",
-          "ادعُ مجموعتك الأولى الصغيرة لتجربة ورشة عمل تفاعلية."
+          "استخدم مطبخك الحالي أو ساحتك المظللة لاستضافة الدرس.",
+          "اجمع مكونات الطهي الأساسية أو مواد الحرف اليدوية التي تمتلكها بالفعل.",
+          "قم بدعوة مجموعة صغيرة من الأفراد أو المجموعات الصغيرة للانضمام إليك."
         ]
       }
     },
