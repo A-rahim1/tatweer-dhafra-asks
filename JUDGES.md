@@ -97,6 +97,8 @@ The automatic board update is paused after the submission deadline so that the j
 
 The published board data is the build of 18 Dec, which matches the pitch deck and the demo video. The counts are the same in every build from that day: 61 wishes, 20 visitor numbers and 5 business offers. The AI groups wishes into themes again on each run, so theme names and groupings can differ slightly between builds of the same wishes. A later 19 Dec build is in the commit history. You can recompute any build's ranking with `python pipeline/verify_ranking.py`.
 
+A build on 19 Dec briefly counted 69 wishes because of test wishes sent while recording the demo video. They were deleted from the database, and the later builds are back to 61.
+
 ## 6. AI tools
 
 All AI use is listed in [AI_TOOLS.md](AI_TOOLS.md).
