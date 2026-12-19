@@ -1,79 +1,42 @@
 {
-  "generated_at": "2026-12-19T19:00:19+00:00",
+  "generated_at": "2026-12-19T19:12:16+00:00",
   "notice_en": "Early data from a small number of visitors. Before you start, check which licence or permit applies to your activity with the relevant local authority. The Arabic text is AI-written and should be reviewed by a native speaker.",
   "notice_ar": "بيانات أولية من عدد قليل من الزوار. قبل أن تبدأ، تحقق من الرخصة أو التصريح المطلوب لنشاطك لدى الجهة المحلية المختصة. النص العربي كُتب بالذكاء الاصطناعي ويحتاج إلى مراجعة من متحدث أصلي.",
   "kits": [
     {
-      "key": "bd30b8e23b28",
-      "title": "Local Farm Tours and Food Experiences",
-      "count": 22,
-      "evidence": "strong",
-      "tags": [
-        "local_products",
-        "farm_visits",
-        "crafts_and_souvenirs",
-        "restaurant_and_catering",
-        "cultural_food"
-      ],
-      "en": {
-        "title": "Local Farm Tours and Emirati Food Experience",
-        "summary": "This idea comes from early data based on a small set of 22 wishes. Recreations requested include farm tours, date tasting with Arabic coffee, camel feeding, and local desert picnic boxes.",
-        "price_idea": "The price is not known yet because no price facts were provided.",
-        "best_time_and_place": "Morning is the most requested time with 13 wishes. Liwa Oasis villages is the top location with 7 wishes, followed by Madinat Zayed with 4 wishes.",
-        "watch_out": "Solo group size had the highest interest with 13 wishes, so design activities for single travelers too. Keep in mind this is early data from only 22 wishes.",
-        "start_small": [
-          "Offer a short morning walking tour of your date farm with fresh coffee and dates.",
-          "Pack simple local food items into ready-made desert picnic boxes.",
-          "Create a small safe area for children to feed camels up close."
-        ]
-      },
-      "ar": {
-        "title": "جولات المزارع المحلية وتجارب الطعام الإماراتي",
-        "summary": "تعتمد هذه الفكرة على بيانات مبكرة من عدد صغير يبلغ 22 رغبة. شملت الطلبات زيارة المزارع، وتذوق التمور مع القهوة العربية، وإطعام الجمال، وصناديق النزهة المحلية.",
-        "price_idea": "السعر غير معروف بعد لعدم تضمن البيانات أي أسعار.",
-        "best_time_and_place": "الصباح هو الوقت الأكثر طلباً بواقع 13 رغبة. تعد قرى واحة ليوا الوجهة الأكثر طلباً بـ 7 رغبات، تليها مدينة زايد بـ 4 رغبات.",
-        "watch_out": "أعلى عدد رغبات كان للفئات الفردية بواقع 13 رغبة، لذا ينبغي ملائمة العرض للأفراد والمجموعات. يُرجى الانتباه إلى أن هذه البيانات مبكرة وتستند إلى 22 رغبة فقط.",
-        "start_small": [
-          "قدم جولة صباحية سيرًا على الأقدام في مزرعة النخيل مع تقديم القهوة والتمور.",
-          "جهّز صناديق نزهة صحراوية بسيطة تحتوي على أطعمة محلية جاهزة.",
-          "هيئ منطقة آمنة ليتمكن الأطفال من إطعام الجمال عن قرب."
-        ]
-      }
-    },
-    {
-      "key": "5d08cd253102",
-      "title": "Desert Camping and Overnight Stays",
-      "count": 12,
+      "key": "6fc25457a84e",
+      "title": "Overnight Desert Camping and Beachfront Setup Rentals",
+      "count": 11,
       "evidence": "strong",
       "tags": [
         "camping_and_camps",
         "equipment_rental",
         "accommodation",
-        "heritage_and_storytelling",
-        "desert_activities"
+        "public_service",
+        "other"
       ],
       "en": {
-        "title": "Family Desert Camping and Overnight Stays",
-        "summary": "This offer is based on early data from 12 wishes collected in Al Dhafra. Requested services include camping camps, equipment rental, and heritage storytelling.",
-        "price_idea": "The price is not known yet because no pricing facts were provided.",
-        "best_time_and_place": "Most wishes asked for night or evening experiences. The top requested places are Liwa Village / Tal Moreeb and Al Mughaira coast.",
-        "watch_out": "Group sizes vary from solo stays to 6 or more, with 3 to 5 people being the most common group size requested.",
+        "title": "Overnight Desert Camping and Beachfront Setup Rentals",
+        "summary": "This is early data from 11 wishes. Visitors asked for desert camp setups, beachfront cabanas, and camping gear rentals.",
+        "price_idea": "The price is not known yet.",
+        "best_time_and_place": "Most wishes asked for nighttime or evening at Liwa Village / Tal Moreeb or Al Mughaira coast.",
+        "watch_out": "Check that your gear is clean and reliable before every booking.",
         "start_small": [
-          "Rent out basic gear such as warm winter sleeping bags and barbecue setups.",
-          "Host night campfire sessions with Bedouin star navigation storytelling.",
-          "Prepare simple private tent setups for small family groups."
+          "Gather existing tents, sleeping bags, and basic barbecue equipment you already own.",
+          "Offer simple setup and delivery for local families visiting nearby coastal or desert spots.",
+          "Keep bookings organized through a basic messaging chat without renting a shop."
         ]
       },
       "ar": {
-        "title": "التخييم الصحراوي والإقامات الليلية للعائلات",
-        "summary": "تعتمد هذه الفكرة على بيانات أولية مستمدة من 12 رغبة في الظفرة. شملت الخدمات المطلوبة التخييم وتأجير المعدات ورواية القصص التراثية.",
-        "price_idea": "السعر غير معروف بعد لعدم توفر بيانات حول الأسعار.",
-        "best_time_and_place": "تركزت معظم الرغبات في فترات الليل والمساء. وكانت أكثر الأماكن طلباً هي قرية ليوا / تل مرعب وساحل المغيرة.",
-        "watch_out": "تتنوع أحجام المجموعات بين الفردية والمجموعات المكونة من 6 أو أكثر، بينما كانت المجموعات من 3 إلى 5 هي الأكثر طلباً.",
+        "title": "التخييم الصحراوي الليلي وتأجير تجهيزات الشواطئ",
+        "summary": "هذه بيانات مبكرة من 11 أمنية. طلب الزوار إعداد مخيمات صحراوية، وأكواخ شاطئية، وتأجير معدات التخييم.",
+        "price_idea": "السعر غير معروف حتى الآن.",
+        "best_time_and_place": "طلبت معظم الأمنيات أوقات الليل أو المساء في قرية ليوا أو تل مرعب أو ساحل المغيرة.",
+        "watch_out": "تأكد من نظافة معداتك وجاهزيتها قبل كل حجز.",
         "start_small": [
-          "تأجير معدات أساسية مثل أكياس النوم الدافئة للشتاء وأدوات الشواء.",
-          "استضافة جلسات سمر ليلية لرواية قصص عن الملاحة بالنجوم عند البدو.",
-          "تجهيز جلسات تخييم خاصة وبسيطة للمجموعات العائلية الصغيرة."
+          "اجمع الخيام وأكياس النوم ومعدات الشواء الأساسية التي تملكها بالفعل.",
+          "قدم خدمة تجهيز وتوصيل بسيطة للعائلات المحلية التي تزور المواقع الساحلية أو الصحراوية القريبة.",
+          "نظم الححوزات من خلال محادثة نصية بسيطة دون الحاجة لاستئجار متجر."
         ]
       }
     },
@@ -115,10 +78,47 @@
       }
     },
     {
-      "key": "c4c923de2eb5",
-      "title": "Cultural Heritage and Local Workshops",
+      "key": "aeb8371f3ac3",
+      "title": "Date Farm Tours and Local Food Experiences",
       "count": 10,
       "evidence": "strong",
+      "tags": [
+        "local_products",
+        "farm_visits",
+        "restaurant_and_catering",
+        "cultural_food",
+        "cafe_and_coffee"
+      ],
+      "en": {
+        "title": "Date Farm Tours and Local Food Experiences",
+        "summary": "This is early data from a small number of 10 wishes. Visitors are asking for date farm tours, local products, and traditional food experiences across Al Dhafra.",
+        "price_idea": "The price is not known yet.",
+        "best_time_and_place": "Wishes mention times like morning and evening, and places such as Liwa Oasis villages and Madinat Zayed.",
+        "watch_out": "Remember this is based on a small sample of wishes, so start small and test your offer first.",
+        "start_small": [
+          "Offer pre-packed desert picnic boxes with local food items using existing ingredients.",
+          "Host guided morning farm tours to taste local dates and fresh coffee.",
+          "Sell locally harvested wild sidr honey and farm goods directly."
+        ]
+      },
+      "ar": {
+        "title": "جولات مزرعة التمور وتجارب الأطعمة المحلية",
+        "summary": "هذه بيانات مبكرة مستمدة من عدد قليل يبلغ 10 امنيات. يطلب الزوار جولات في مزارع التمور والمنتجات المحلية وتجارب الطعام التقليدي في مختلف أنحاء الظفرة.",
+        "price_idea": "السعر غير معروف بعد.",
+        "best_time_and_place": "تشير الأمنيات إلى أوقات مثل الصباح والمساء، وأماكن مثل قرى واحة ليوة ومدينتي زايد.",
+        "watch_out": "تذكر أن هذا يعتمد على عينة صغيرة من الأمنيات، لذا ابدأ على نطاق صغير واختبر عرضك أولاً.",
+        "start_small": [
+          "قم بتقديم صناديق نزهة صحراوية معبأة مسبقاً تضم أصناف طعام محلية باستخدام المكونات المتوفرة لديك.",
+          "استضف جولات صباحية مرشدة في المزرعة لتذوق التمور المحلية والقهوة الطازجة.",
+          "قم ببيع عسل السدر البري المحصول محلياً ومنتجات المزرعة مباشرة."
+        ]
+      }
+    },
+    {
+      "key": "d07cc12dd154",
+      "title": "Bedouin Stargazing and Cultural Heritage Activities",
+      "count": 9,
+      "evidence": "emerging",
       "tags": [
         "heritage_and_storytelling",
         "tour_guide",
@@ -127,27 +127,27 @@
         "crafts_and_souvenirs"
       ],
       "en": {
-        "title": "Cultural workshops and heritage experiences in Al Dhafra",
-        "summary": "This offer is based on early data from a small number of 10 wishes. Requested activities include local crafts, heritage storytelling, home cooking, and tour guiding.",
+        "title": "Bedouin Stargazing and Cultural Heritage Activities",
+        "summary": "This is early data from a small number of 9 wishes for Bedouin stargazing and cultural heritage activities. Visitors asked for night campfires with storytellers, cooking in local homes, and craft workshops.",
         "price_idea": "The price is not known yet.",
-        "best_time_and_place": "Requested places include anywhere in Al Dhafra, Ghayathi, and Liwa Oasis villages. Most wishes favored morning times, followed by evening, afternoon, or anytime.",
-        "watch_out": "This feedback comes from early data representing only 10 wishes in total. Specific wishes included niche requests like women-only pottery classes or candid local photography.",
+        "best_time_and_place": "Activities were requested in Ghayathi, Liwa Oasis villages, and Al Mughaira coast, mostly in the morning, afternoon, and evening.",
+        "watch_out": "Keep groups small since most requests came from solo visitors and small groups of 3 to 5.",
         "start_small": [
-          "Host a simple traditional cooking class or palm-frond weaving workshop using existing tools.",
-          "Design a basic printed map of historic forts, viewpoints, and picnic spots for heritage road trips.",
-          "Start with small morning sessions tailored for solo visitors or groups of 3 to 5."
+          "Use your existing home kitchen or outdoor space to host a small cooking or craft session.",
+          "Borrow or use simple items like a telescope or storytelling mats you already own.",
+          "Spread the word locally in Ghayathi, Liwa Oasis villages, and Al Mughaira coast to find your first guests."
         ]
       },
       "ar": {
-        "title": "ورش العمل التراثية والتجارب الثقافية في الظفرة",
-        "summary": "يعتمد هذا العرض على بيانات مبكرة من عدد صغير يبلغ 10 أمنيات. شملت الأنشطة المطلوبة الحرف المحلية ورواية التراث والطهي المنزلي والإرشاد السياحي.",
-        "price_idea": "السعر غير معروف بعد.",
-        "best_time_and_place": "شملت الأماكن المطلوبة أي مكان في الظفرة وغياثي وقرى واحة ليوا. فضلت معظم الأمنيات وقت الصباح، يليه المساء أو بعد الظهر أو أي وقت.",
-        "watch_out": "هذه المعلومات مأخوذة من بيانات مبكرة تمثل 10 أمنيات فقط. تضمنت بعض الأمنيات طلبات خاصة مثل ورش الفخار للنساء فقط أو التصوير الفوتوغرافي المحلي.",
+        "title": "رصد النجوم على الطريقة البدوية والأنشطة التراثية الثقافية",
+        "summary": "هذه بيانات مبكرة من عدد صغير يبلغ 9 أمنيات لأنشطة رصد النجوم والتراث البدوي. طلب الزوار جلسات نار المخيم ليلاً مع الرواة، والطبخ في المنازل المحلية، ورش العمل الحرفية.",
+        "price_idea": "السعر غير معروف حتى الآن.",
+        "best_time_and_place": "تم طلب الأنشطة في غياثي، وقرى واحة ليوا، وساحل المغيرة، وغالباً في الفترة الصباحية والمسائية وبعد الظهر.",
+        "watch_out": "اجعل المجموعات صغيرة نظراً لأن معظم الطلبات جاءت من زوار بمفردهم ومجموعات صغيرة من 3 إلى 5 أشخاص.",
         "start_small": [
-          "استضف حصة طهي تقليدية بسيطة أو ورشة لنسيج خوص النخيل باستخدام الأدوات المتاحة لديك.",
-          "صمم خريطة مطبوعة بسيطة للقلاع التاريخية ومطلات المشاهدة وأماكن التنزه للرحلات التراثية.",
-          "ابدأ بجلسات صباحية صغيرة مخصصة للزوار المنفردين أو المجموعات المكونة من 3 إلى 5 أفراد."
+          "استخدم مطبخ منزلك الحالي أو مساحتك الخارجية لاستضافة جلسة طهي أو حرفة بسيطة.",
+          "استعِر أو استخدم أشياء بسيطة مثل تلسكوب أو حصائر رواية القصص التي تملكها بالفعل.",
+          "انشر الخبر محلياً في غياثي، وقرى واحة ليوا، وساحل المغيرة للعثور على ضيوفك الأوائل."
         ]
       }
     },
@@ -189,38 +189,37 @@
       }
     },
     {
-      "key": "827229376fb4",
-      "title": "Fishing and Wildlife Photography",
-      "count": 2,
-      "evidence": "early signal",
+      "key": "8a878f8c08d2",
+      "title": "Photography and Self-Guided Heritage Tours",
+      "count": 3,
+      "evidence": "emerging",
       "tags": [
-        "equipment_rental",
-        "tour_guide",
-        "kids_and_family",
-        "photography_and_media"
+        "photography_and_media",
+        "visitor_information",
+        "heritage_and_storytelling"
       ],
       "en": {
-        "title": "Fishing and Wildlife Photography",
-        "summary": "This is early data from a small number of wishes. Visitors asked for evening fishing lessons and drone photography.",
+        "title": "Photography and Self-Guided Heritage Tours",
+        "summary": "This is early data from a small number of wishes. Visitors asked for photography, heritage stories, and self-guided maps.",
         "price_idea": "The price is not known yet.",
-        "best_time_and_place": "Evening at Al Mughaira coast and Liwa Village or Tal Moreeb.",
-        "watch_out": "Make sure your pilot is licensed for drone photography.",
+        "best_time_and_place": "Most wishes asked for the evening anywhere in Al Dhafra, as well as Liwa Village or Tal Moreeb anytime.",
+        "watch_out": "Keep tours simple and make sure to use a licensed pilot if offering drone photography.",
         "start_small": [
-          "Gather basic fishing rods and bait.",
-          "Offer simple evening photography help.",
-          "Keep bookings small for two guests."
+          "Create a simple paper map of local heritage spots and safe picnic areas.",
+          "Offer basic photography services for small groups using your current camera.",
+          "Share simple stories about local heritage to guide visitors on self-guided trips."
         ]
       },
       "ar": {
-        "title": "صيد الأسماك وتصوير الحياة البرية",
-        "summary": "هذه بيانات مبكرة من عدد قليلة من الرغبات. طلب الزوار دروس صيد مسائية وتصوير بالدرون.",
-        "price_idea": "السعر غير معروف بعد.",
-        "best_time_and_place": "في المساء عند ساحل المغيرة وقرية ليوا أو تل مرعب.",
-        "watch_out": "تأكد من حصول الطيار على رخصة لتصوير الدرون.",
+        "title": "التصوير الجيولوجي وجولات التراث الذاتية",
+        "summary": "هذه بيانات مبكرة من عدد قليل من الرغبات. طلب الزوار التصوير، وقصص التراث، والخرائط الإرشادية الذاتية.",
+        "price_idea": "السعر غير معروف حتى الآن.",
+        "best_time_and_place": "طلبت معظم الرغبات فترة المساء في أي مكان في الظفرة، بالإضافة إلى قرية ليوا أو تل مرعب في أي وقت.",
+        "watch_out": "اجعل الجولات بسيطة وتأكد من استخدام طيار مرخص إذا كنت تقدم تصوير بالدرون.",
         "start_small": [
-          "اجمع صنارات صيد وطعماً أساسياً.",
-          "قدم مساعدة تصوير مسائية بسيطة.",
-          "اجعل الحجوزات صغيرة لضيفين."
+          "اصنع خريطة ورقية بسيطة للمواقع التراثية وأماكن النزهات الآمنة.",
+          "قدم خدمات تصوير أساسية للمجموعات الصغيرة باستخدام كاميرتك الحالية.",
+          "شارك قصصاً بسيطة عن التراث المحلي لتوجيه الزوار في الرحلات الذاتية."
         ]
       }
     }
