@@ -1,23 +1,29 @@
-<img src="docs/logo.svg" width="72" alt="Dhafra Asks logo">
+<p align="center"><img src="docs/logo.svg" width="96" alt="Dhafra Asks logo"></p>
+<h1 align="center">Dhafra Asks</h1>
+<p align="center"><b>Know what visitors wished for in Al Dhafra and could not find.</b><br>
+A free, anonymous wish board that turns visitor wishes into ranked evidence local businesses can act on.</p>
+<p align="center">Tatweer Hackathon Edition 2 &middot; Track 2: Community (From visitors to opportunity)</p>
+<p align="center">
+<a href="https://a-rahim1.github.io/tatweer-dhafra-asks/board.html"><img src="https://img.shields.io/badge/LIVE%20BOARD-1F4A37?style=for-the-badge" alt="LIVE BOARD"></a>
+<a href="https://a-rahim1.github.io/tatweer-dhafra-asks/"><img src="https://img.shields.io/badge/WISH%20FORM-A84A21?style=for-the-badge" alt="WISH FORM"></a>
+<a href="https://drive.google.com/file/d/1YVu0l_Zq0hqfK2rMHFTQL-IsF5H4ydOG/view?usp=sharing"><img src="https://img.shields.io/badge/DEMO%20VIDEO-2A1F17?style=for-the-badge" alt="DEMO VIDEO"></a>
+<a href="deck/dhafra-asks.pdf"><img src="https://img.shields.io/badge/PITCH%20DECK-A84A21?style=for-the-badge" alt="PITCH DECK"></a>
+<a href="JUDGES.md"><img src="https://img.shields.io/badge/JUDGES%20FILE-6B5A3A?style=for-the-badge" alt="JUDGES FILE"></a>
+<a href="evidence/README.md"><img src="https://img.shields.io/badge/EVIDENCE-1F4A37?style=for-the-badge" alt="EVIDENCE"></a>
+</p>
+<p align="center">English and Arabic launch kits</p>
 
-# Dhafra Asks
+| 61 | 20 | 5 | 4 | Free |
+|:---:|:---:|:---:|:---:|:---:|
+| wishes | visitor numbers | business offers | testers and businesses | open source, free hosting |
 
-**Tatweer Hackathon Edition 2, Track 2: Community (From visitors to opportunity)**
+<p align="center"><sub>Data as of 18 Dec 2026. Early data, partly from the builder's own network. Offers show interest, not sales. No formal partnership is claimed.</sub></p>
 
-Visitors tell us what they wish they could do, buy or see in Al Dhafra and could not find. We turn those wishes into evidence that local families, farms and small businesses can act on.
+**How it works:** a visitor sends a wish in 15 seconds (no login, no name) &rarr; personal details are removed before any AI sees it &rarr; AI sorts wishes into themes, then plain Python ranks each theme on five visible checks &rarr; a business filters by what it does, reads a launch kit and answers "I already offer this" or "I could start offering it".
 
-- **Demo video (3 minutes):** ADD-VIDEO-LINK-HERE
-- **For judges: start with [JUDGES.md](JUDGES.md)** (what is real, data flow, what is new and where, how to run it)
-- Pitch deck: [deck/dhafra-asks.pdf](deck/dhafra-asks.pdf)
-- Wish form: https://a-rahim1.github.io/tatweer-dhafra-asks/
-- Demand board for businesses: https://a-rahim1.github.io/tatweer-dhafra-asks/board.html
-- Sample view for demonstration (invented journey events, clearly labelled): https://a-rahim1.github.io/tatweer-dhafra-asks/board.html?demo=1
-- Progress, proof tracker and outreach log: [STATUS.md](STATUS.md)
-- Tester and business feedback: [FEEDBACK.md](FEEDBACK.md)
-- Evidence by source: [evidence/](evidence/README.md)
-- How it could keep running: [SUSTAINABILITY.md](SUSTAINABILITY.md)
-- What exists already: [WHAT_EXISTS.md](WHAT_EXISTS.md)
-- AI tools used: [AI_TOOLS.md](AI_TOOLS.md)
+**For judges, start with [JUDGES.md](JUDGES.md):** what is real, the data-flow diagram, what is new and where in the code, and how to run it.
+
+More links: [sample view](https://a-rahim1.github.io/tatweer-dhafra-asks/board.html?demo=1) (invented journey events, clearly labelled) &middot; [STATUS.md](STATUS.md) &middot; [FEEDBACK.md](FEEDBACK.md) &middot; [WHAT_EXISTS.md](WHAT_EXISTS.md) &middot; [SUSTAINABILITY.md](SUSTAINABILITY.md) &middot; [AI_TOOLS.md](AI_TOOLS.md)
 
 ## Judges guide
 

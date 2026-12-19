@@ -4,7 +4,7 @@ Everything the judges need is on this page, with links. Software project: there 
 
 - Live board: https://a-rahim1.github.io/tatweer-dhafra-asks/board.html
 - Wish form: https://a-rahim1.github.io/tatweer-dhafra-asks/
-- Demo video : [Demo]()
+- Demo video (3 minutes): https://drive.google.com/file/d/1YVu0l_Zq0hqfK2rMHFTQL-IsF5H4ydOG/view?usp=sharing
 - Pitch deck: [deck/dhafra-asks.pdf](deck/dhafra-asks.pdf)
 - Evidence from real people and businesses: [evidence/](evidence/README.md)
 
@@ -90,6 +90,12 @@ Stack: static HTML, CSS and JavaScript (`docs/`, GitHub Pages), Supabase free ti
 The work was built step by step, not in one commit. The history runs from 7 Dec to the submission, with more than 50 commits: the form, the database, the pipeline, the board, the launch kits, the evidence and the features that came from tester and business feedback. Each step is dated in [STATUS.md](STATUS.md).
 
 Commits appear under two names. Both are the same single registered builder: one is the local git name and the other is the GitHub username. The automated board updates are made by the GitHub Actions workflow under the builder's own account (see the last step of [update-board.yml](.github/workflows/update-board.yml)) and change only `docs/data/board.json` and `docs/data/kits.json`.
+
+### Board version and the paused update
+
+The automatic board update is paused after the submission deadline so that the judged version stays fixed. Wishes sent after that are still stored in the database but will not appear on the board until the update is switched on again.
+
+The published board data is the build of 18 Dec, which matches the pitch deck and the demo video. The counts are the same in every build from that day: 61 wishes, 20 visitor numbers and 5 business offers. The AI groups wishes into themes again on each run, so theme names and groupings can differ slightly between builds of the same wishes. A later 19 Dec build is in the commit history. You can recompute any build's ranking with `python pipeline/verify_ranking.py`.
 
 ## 6. AI tools
 
