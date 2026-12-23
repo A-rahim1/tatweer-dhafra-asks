@@ -13,7 +13,7 @@ Everything the judges need is on this page, with links. Software project: there 
 | Part | Status |
 |---|---|
 | Wishes on the board | **Real.** Sent by real people through the live form. They came from the builder's own network and from WhatsApp communities beyond it. 36 early wishes carry no visitor number, so the number of people behind them is unknown |
-| Visitor numbers | Real. One random number per browser, so one person on two devices counts twice |
+| Visitor numbers | Real. One random number per browser. Since 23 Dec, a private window or second browser on the same device and network is usually recognised. Another device still counts again |
 | Ranking and the five checks | **Real.** Plain Python. Anyone can recompute it (section 4) |
 | Business offers | Real, and self-reported interest, not sales. All 5 so far say the business already offers the service. Each was confirmed with the business in writing |
 | Tester sessions | Real. Two user tests and two local business responses, recorded in [evidence/](evidence/README.md) |
@@ -91,13 +91,11 @@ The work was built step by step, not in one commit. The history runs from 7 Dec 
 
 Commits appear under two names. Both are the same single registered builder: one is the local git name and the other is the GitHub username. The automated board updates are made by the GitHub Actions workflow under the builder's own account (see the last step of [update-board.yml](.github/workflows/update-board.yml)) and change only `docs/data/board.json` and `docs/data/kits.json`.
 
-### Board version and the paused update
+### Board versions
 
-The automatic board update is paused after the submission deadline so that the judged version stays fixed. Wishes sent after that are still stored in the database but will not appear on the board until the update is switched on again.
+The pitch deck and demo video submitted on 19 Dec use the 18 Dec build: 61 wishes, 20 visitor numbers and 5 business offers (git tag `submission-19-dec`). The automatic update was paused after the deadline and switched back on on 23 Dec, after the finalists were told they may keep improving. The live board now changes as wishes arrive. The AI groups wishes into themes again on each run, so theme names can differ between builds. You can recompute any build's ranking with `python pipeline/verify_ranking.py`. Changes since the submission are listed in the [README](README.md#changes-since-19-december).
 
-The published board data is the build of 18 Dec, which matches the pitch deck and the demo video. The counts are the same in every build from that day: 61 wishes, 20 visitor numbers and 5 business offers. The AI groups wishes into themes again on each run, so theme names and groupings can differ slightly between builds of the same wishes. A later 19 Dec build is in the commit history. You can recompute any build's ranking with `python pipeline/verify_ranking.py`.
-
-A build on 19 Dec briefly counted 69 wishes because of test wishes sent while recording the demo video. They were deleted from the database, and the later builds are back to 61.
+A build on 19 Dec briefly counted 69 wishes because of test wishes sent while recording the demo video. They were deleted from the database, and the later builds went back to 61.
 
 ## 6. AI tools
 

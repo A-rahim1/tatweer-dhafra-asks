@@ -13,17 +13,25 @@ A free, anonymous wish board that turns visitor wishes into ranked evidence loca
 </p>
 <p align="center">English and Arabic launch kits</p>
 
-| 61 | 20 | 5 | 4 | Free |
+| 66 | 24 | 5 | 4 | Free |
 |:---:|:---:|:---:|:---:|:---:|
 | wishes | visitor numbers | business offers | testers and businesses | open source, free hosting |
 
-<p align="center"><sub>Data as of 18 Dec 2026. Early data, partly from the builder's own network. Offers show interest, not sales. No formal partnership is claimed.</sub></p>
+<p align="center"><sub>Data as of 23 Dec 2026. Early data, partly from the builder's own network. Offers show interest, not sales. No formal partnership is claimed.</sub></p>
 
 **How it works:** a visitor sends a wish in 15 seconds (no login, no name) &rarr; personal details are removed before any AI sees it &rarr; AI sorts wishes into themes, then plain Python ranks each theme on five visible checks &rarr; a business filters by what it does, reads a launch kit and answers "I already offer this" or "I could start offering it".
 
 **For judges, start with [JUDGES.md](JUDGES.md):** what is real, the data-flow diagram, what is new and where in the code, and how to run it.
 
 More links: [sample view](https://a-rahim1.github.io/tatweer-dhafra-asks/board.html?demo=1) (invented journey events, clearly labelled) &middot; [STATUS.md](STATUS.md) &middot; [FEEDBACK.md](FEEDBACK.md) &middot; [WHAT_EXISTS.md](WHAT_EXISTS.md) &middot; [SUSTAINABILITY.md](SUSTAINABILITY.md) &middot; [AI_TOOLS.md](AI_TOOLS.md)
+
+## Changes since 19 December
+
+Dhafra Asks was announced as a Track 2 top 10 finalist on 21 December. Since the submission (git tag `submission-19-dec`):
+
+- **Repeat protection.** The same wish from what looks like the same device and network is now counted once, including from a private window or another browser. Different wishes from one device still count, as one visitor. Code: [`pipeline/dedupe.py`](pipeline/dedupe.py) and [`supabase/repeat-protection.sql`](supabase/repeat-protection.sql). Tests: `python pipeline/test_dedupe.py`.
+- **Clearer confirmation.** After sending, the form now says the wish is saved, when it should appear, and links to the board.
+- **Board updates switched back on** (23 Dec). On 23 Dec the board showed 66 wishes, 24 visitor numbers and 5 business offers, compared with 61, 20 and 5 at submission.
 
 ## Judges guide
 
@@ -84,6 +92,7 @@ Themes are ordered by checks met, then different visitors, then wishes. 0 to 2 c
 - No accounts. Wishes do not ask for a name, phone number or email, and the form tells visitors not to write any.
 - Personal details that slip into a wish (phone numbers, emails, links, handles) are removed locally before any AI sees the text. Raw wishes stay private.
 - Each wish carries a random anonymous number made in the visitor's browser, only so one person's wishes are not counted as many visitors. It is not linked to a name, phone or account. The public data file contains only a one-way short code derived from it.
+- To limit repeats, the database also makes a scrambled code from the network address and basic device details (system, screen size, time zone) with a private random secret. The details are not stored, the code is never published, and it will be deleted by 15 January 2027.
 - Two optional questions (why the wish could not be fulfilled, and trip type) store no personal detail.
 - Optional notification: a visitor can leave a WhatsApp number or email, with an explicit tick box, to be told once if their wish becomes available. It is private, never published, never shared with businesses, never stored in this repository, and will be deleted by 15 January 2027. Only the number of people waiting appears on the board. Notifications are sent by hand.
 - Businesses using "I could offer this" can leave an optional contact with a consent tick. It is private and deleted by the same date.
@@ -110,6 +119,7 @@ Neither is a formal partnership or endorsement. Two user tests are recorded in [
 ## Honest limits
 
 - Early wishes came from the builder's own network and are not a representative sample. A few people sent many wishes, and wishes before 12 December cannot be counted by person.
+- Repeat protection is a safeguard, not identity checking. Another device or network still counts again. Identical devices on one network that send the same wish are counted once. Differently worded versions of one wish may not be caught. Wishes sent before it was added are unchanged.
 - Evidence tiers describe how well supported a theme is, not how big the market is.
 - Offers sent before 18 Dec do not say whether the business already offers the service or could start it, so they show as unspecified.
 - "I could offer this" offers are self-reported interest, not sales or commitments. "Confirmed" means a person at the business confirmed in writing.
@@ -127,9 +137,11 @@ Website only:
 
 Then open http://localhost:8000
 
+Check the repeat rules: `python pipeline/test_dedupe.py`
+
 Recompute the ranking from the public data (no keys needed): `python pipeline/verify_ranking.py`
 
-Pipeline (needs your own free Supabase project, set up with `supabase/schema.sql`, and a Google AI Studio key; copy `.env.example` to `.env` and fill it in):
+Pipeline (needs your own free Supabase project, set up with `supabase/schema.sql` then `supabase/repeat-protection.sql`, and a Google AI Studio key; copy `.env.example` to `.env` and fill it in):
 
     python -m venv .venv
     .venv\Scripts\activate

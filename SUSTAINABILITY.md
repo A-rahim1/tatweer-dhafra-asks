@@ -38,7 +38,7 @@ Businesses use the board for free. There are no ads, commissions, listing fees o
 ## Hand-over
 
 1. Fork the repository.
-2. Create a free Supabase project and recreate the tables from `supabase/schema.sql`.
+2. Create a free Supabase project and recreate the tables from `supabase/schema.sql`, then run `supabase/repeat-protection.sql`.
 3. Add the keys listed in `.env.example` as GitHub secrets.
 4. Turn on GitHub Pages for the `docs/` folder.
 5. Run the "Update board" workflow.

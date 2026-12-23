@@ -6,6 +6,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from db import fetch_approved, fetch_offers
+from dedupe import drop_repeats
 from classify import _parse, TAGS
 from gemini_client import ask_gemini
 
@@ -135,6 +136,9 @@ def main():
         return
 
     offers = count_offers()
+    wishes, repeats = drop_repeats(wishes, lambda w: offers.get(wish_ref(w["id"]), [0])[0])
+    if repeats:
+        print(f"  {repeats} repeat wish(es) counted once")
     fp = fingerprint(wishes, offers)
     if OUT.exists() and "--force" not in sys.argv:
         try:
@@ -197,6 +201,7 @@ def main():
         "source_hash": fp if grouped else "",  # empty means: try the AI grouping again next run
         "note": "Early data from a small group of visitors. Indicative, not representative.",
         "visitor_stats": visitor_stats,
+        "repeats_not_counted": repeats,
         "waiting_total": sum(1 for r in rows if r["notify"]),
         "total": len(rows),
         "offers_total": sum(r["offers"] for r in rows),

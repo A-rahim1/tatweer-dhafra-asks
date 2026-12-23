@@ -40,6 +40,19 @@ function getVisitorId() {
   } catch { return null; }
 }
 
+// Basic device facts that stay the same across browsers and private windows.
+// The database turns them into a scrambled code with the network address and does not keep them.
+function deviceHint() {
+  try {
+    const ua = navigator.userAgent;
+    const os = /iPhone|iPad|iPod/.test(ua) ? "ios" : /Android/.test(ua) ? "android"
+      : /Windows/.test(ua) ? "windows" : /Mac/.test(ua) ? "mac" : "other";
+    const sides = [screen.width, screen.height].sort((a, b) => a - b).join("x");
+    const zone = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+    return `${os}|${sides}|${zone}`;
+  } catch { return null; }
+}
+
 function showError(message) {
   errorBox.textContent = message;
   errorBox.hidden = false;
@@ -105,6 +118,7 @@ form.addEventListener("submit", async (event) => {
     pay_band: form.pay.value || null,
     pay_group_band: solo ? null : (form.pay_group.value || null),
     visitor_id: getVisitorId(),
+    device_hint: deviceHint(),
     why_missing: form.why.value || null,
     trip_type: form.trip.value || null,
     notify_contact: contactOk && contact ? contact : null,

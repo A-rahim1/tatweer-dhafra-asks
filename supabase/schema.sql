@@ -19,6 +19,8 @@ create table if not exists public.wishes (
   notify_contact  text,          -- private, deleted by the stated date
   notify_consent  boolean not null default false,
   status          text not null default 'new',
+  device_hint     text,          -- emptied by the trigger in repeat-protection.sql, never stored
+  same_device     text,          -- private scrambled code of network + device, see repeat-protection.sql
   -- written by the pipeline
   wish_clean      text,
   language        text,

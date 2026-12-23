@@ -115,7 +115,7 @@
         <p class="hint">This box is optional and separate from your wish. Your contact stays private, is never shown on this site or shared with businesses, and is deleted after the hackathon.</p>
       </details>
 
-      <p class="privacy">Your browser keeps a random anonymous number, only so one person's wishes are not counted twice. It is not linked to your name, phone or any account.</p>
+      <p class="privacy">Your browser keeps a random anonymous number, only so one person's wishes are not counted twice. It is not linked to your name, phone or any account. To stop repeats, we also keep a scrambled code made from your internet connection and basic device details (system, screen size, time zone). It is never published.</p>
       <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
       <p id="error" class="error" hidden></p>
       <button type="submit">Send my wish</button>
@@ -124,11 +124,12 @@
     <section id="thanks" class="card" hidden>
       <h2>Thank you</h2>
       <p id="thanks-count"></p>
-      <p>Your wish is on its way to the Opportunity Board. Know someone visiting Al Dhafra? Send them this page.</p>
+      <p>Your wish is saved. It will appear on the <a href="board.html">Opportunity Board</a> after the next update, usually within an hour. If it repeats one you already sent, it is counted once.</p>
+      <p>Know someone visiting Al Dhafra? Send them this page.</p>
       <button type="button" id="another">Send another wish</button>
     </section>
   </main>
 
-  <script src="app.js?v=10"></script>
+  <script src="app.js?v=11"></script>
 </body>
 </html>
