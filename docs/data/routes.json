@@ -3,8 +3,8 @@
   "routes": [
     {
       "tags": [],
-      "en": "Licence: the Tajer Abu Dhabi licence is open to UAE nationals, UAE residents and GCC nationals. The basic fee is AED 790 and no office lease is needed for the first three years. Check that your activity is on its list.",
-      "ar": "الرخصة: رخصة تاجر أبوظبي متاحة لمواطني الإمارات والمقيمين ومواطني دول الخليج. الرسوم الأساسية 790 درهماً ولا يلزم استئجار مكتب خلال السنوات الثلاث الأولى. تأكد من أن نشاطك مدرج ضمنها.",
+      "en": "Licence: the Tajer Abu Dhabi licence is a mainland licence with fees starting at AED 790 and no office lease needed for the first three years. Who can apply depends on the legal form, so check the eligibility and that your activity is on the list.",
+      "ar": "الرخصة: رخصة «تاجر أبوظبي» رخصة اقتصادية تبدأ رسومها من 790 درهماً ولا يلزم استئجار مكتب خلال السنوات الثلاث الأولى. تختلف شروط التقديم حسب الشكل القانوني، فتأكد من أهليتك ومن أن نشاطك ضمن القائمة.",
       "url": "https://www.adra.gov.ae/en/establishing/tajer-abu-dhabi-licence",
       "source": "Abu Dhabi Registration Authority"
     },
@@ -50,13 +50,13 @@
       ],
       "en": "Guiding: DCT runs the tourist guide licence. You must be 18 or older and a UAE resident of any nationality. It is valid for two years.",
       "ar": "الإرشاد السياحي: تصدر دائرة الثقافة والسياحة رخصة المرشد السياحي. يشترط ألا يقل العمر عن 18 عاماً وأن تكون مقيماً في الإمارات من أي جنسية. وهي صالحة لمدة سنتين.",
-      "url": "https://dct.gov.ae/en/what.we.do/tourism/industry.initiatives.emiratisation/tourist.guide.training.and.licensing.programme.aspx",
+      "url": "https://adtt.dct.gov.ae/",
       "source": "DCT Abu Dhabi"
     },
     {
       "tags": [],
-      "en": "Funding: Khalifa Fund finance is for businesses in Abu Dhabi that are 100% owned by UAE nationals, with owners aged 18 to 65. Other conditions apply.",
-      "ar": "التمويل: تمويل صندوق خليفة مخصص للمشاريع في أبوظبي المملوكة بالكامل لمواطني الإمارات، على أن يتراوح عمر المالك بين 18 و65 عاماً. وتطبق شروط أخرى.",
+      "en": "Funding: Khalifa Fund runs financing programmes for Abu Dhabi businesses, including one for Emirati nationals starting their first business. Requirements include a business legally established in Abu Dhabi and 100% owned by UAE nationals, with an owner or partner aged 18 to 65. Requirements vary by programme.",
+      "ar": "التمويل: يقدم صندوق خليفة برامج تمويل للمشاريع في أبوظبي، منها برنامج للمواطنين الإماراتيين الذين يؤسسون مشروعهم الأول. من الشروط أن يكون المشروع مؤسساً قانونياً في أبوظبي ومملوكاً بالكامل لمواطنين إماراتيين، وأن يكون عمر المالك أو الشريك بين 18 و65 عاماً. وتختلف الشروط حسب البرنامج.",
       "url": "https://www.khalifafund.ae/services/funding-scheme/",
       "source": "Khalifa Fund"
     }

@@ -68,6 +68,24 @@ def clean_section(d):
     return out
 
 
+# Every kit must be about Al Dhafra and must leave licences and funding to the sourced steps in routes.json
+GENERIC_PLACE_WORDS = {"anywhere", "village", "villages", "oasis", "area", "areas"}
+EXTRA_PLACE_WORDS = ("dhafra", "liwa", "moreeb", "madinat zayed", "ghayathi", "ruwais", "mezaira", "sila")
+LICENCE_EN = re.compile(r"licen[cs]|permit|\bloans?\b|funding|financ|khalifa|tajer|approval", re.I)
+LICENCE_AR = re.compile("رخصة|ترخيص|تصريح|تمويل|قرض")
+
+
+def check_context(en, ar, facts):
+    english = " ".join([en[k] for k in FIELDS] + en["start_small"]).lower()
+    arabic = " ".join([ar[k] for k in FIELDS] + ar["start_small"])
+    words = {w.lower() for place in facts.get("places", {}) for w in re.findall(r"[A-Za-z]{4,}", place)}
+    words = (words - GENERIC_PLACE_WORDS) | set(EXTRA_PLACE_WORDS)
+    if not any(w in english for w in words):
+        raise ValueError("the kit does not name a place in Al Dhafra")
+    if LICENCE_EN.search(english) or LICENCE_AR.search(arabic):
+        raise ValueError("the kit mentions licences or funding, which are added from routes.json")
+
+
 def make_kit(title, facts):
     text, model = ask_gemini(PROMPT + json.dumps({"theme": title, "facts": facts}, ensure_ascii=False),
                              models=KIT_MODELS, tries_per_model=1, json_mode=True, timeout=60)
@@ -78,6 +96,7 @@ def make_kit(title, facts):
     arabic = " ".join([ar[k] for k in FIELDS] + ar["start_small"])
     if re.search(r"[A-Za-z]", arabic):
         raise ValueError("Latin letters in the Arabic text")
+    check_context(en, ar, facts)
     print(f"  kit written with {model}")
     return en, ar
 
@@ -117,7 +136,7 @@ def main():
             "example_wishes": [m["wish"] for m in members][:5],
         }
         en = ar = None
-        for attempt in (1, 2):
+        for attempt in (1, 2, 3):
             try:
                 en, ar = make_kit(title, facts)
                 break
