@@ -34,7 +34,10 @@ Rules:
 - The "wishes" fact counts wishes, not people. Never state a number of visitors or people who wished.
 - Plain, friendly, concrete language. Each text field is at most 2 sentences.
 - start_small has exactly 3 short steps that need little money and no new building.
-- Write the Arabic in clear Modern Standard Arabic.
+- Make it specific to Al Dhafra: name the places from the facts and use the visitors' own requests in the steps. Do not give generic business advice such as writing a business plan.
+- Do not mention licences or funding. Official steps are added separately.
+- Do not repeat that the data is early in more than one field.
+- Write the Arabic in clear Modern Standard Arabic with no Latin letters at all. Write AED as درهم, 4x4 as الدفع الرباعي and Madinat Zayed as مدينة زايد.
 - Titles must describe the offer (for example "Family overnight desert camping") and must not contain the words "launch kit".
 Return ONLY a JSON object with keys "en" and "ar". Each has the keys: title (max 8 words), summary, start_small (array of 3 strings), price_idea, best_time_and_place, watch_out.
 
@@ -72,6 +75,9 @@ def make_kit(title, facts):
     en, ar = clean_section(data.get("en")), clean_section(data.get("ar"))
     if not (en["summary"] and ar["summary"] and en["start_small"] and ar["start_small"]):
         raise ValueError("incomplete kit")
+    arabic = " ".join([ar[k] for k in FIELDS] + ar["start_small"])
+    if re.search(r"[A-Za-z]", arabic):
+        raise ValueError("Latin letters in the Arabic text")
     print(f"  kit written with {model}")
     return en, ar
 
@@ -96,7 +102,7 @@ def main():
     for title, members in sorted(by_theme.items(), key=lambda kv: -len(kv[1])):
         if len(members) < MIN_WISHES or len(kits) >= MAX_KITS:
             continue
-        key = hashlib.sha256(("v2," + ",".join(sorted(m["ref"] for m in members))).encode()).hexdigest()[:12]
+        key = hashlib.sha256(("v3," + ",".join(sorted(m["ref"] for m in members))).encode()).hexdigest()[:12]
         if key in old:
             kits.append(old[key])
             continue
@@ -110,10 +116,17 @@ def main():
             "service_types": [labels.get(t, t) for t in tag_counts],
             "example_wishes": [m["wish"] for m in members][:5],
         }
-        try:
-            en, ar = make_kit(title, facts)
-        except Exception as err:
-            print("  kit failed, skipped for now:", err)
+        en = ar = None
+        for attempt in (1, 2):
+            try:
+                en, ar = make_kit(title, facts)
+                break
+            except Exception as err:
+                print(f"  kit attempt {attempt} failed:", err)
+        if not en:
+            previous = next((k for k in old_list if k["title"] == title), None)
+            if previous:
+                kits.append(previous)  # keep the last kit rather than showing none
             continue
         kits.append({"key": key, "title": title, "count": len(members),
                      "evidence": evidence(len(members)), "tags": list(tag_counts), "en": en, "ar": ar})

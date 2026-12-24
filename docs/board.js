@@ -643,6 +643,27 @@ function buildKitLang() {
   });
 }
 
+// Licensing and funding steps are written and sourced by hand, never by the AI
+function addRoutes(box, kit, lang) {
+  const data = state.routes;
+  if (!data) return;
+  const rows = data.routes.filter((r) => !r.tags.length || r.tags.some((t) => kit.tags.includes(t)));
+  const list = el("ul", "kit-steps");
+  rows.forEach((r) => {
+    const li = el("li", "", r[lang] + " ");
+    const a = el("a", "", r.source);
+    a.href = r.url;
+    a.target = "_blank";
+    a.rel = "noopener";
+    li.appendChild(a);
+    list.appendChild(li);
+  });
+  box.append(el("h4", "", lang === "ar" ? "الخطوات الرسمية في أبوظبي" : "Official steps in Abu Dhabi"), list,
+    el("p", "hint", lang === "ar"
+      ? `تم التحقق من المصادر في ${data.checked}. القواعد قد تتغير، فتأكد من الجهة المختصة.`
+      : `Sources checked on ${data.checked}. Rules change, so confirm with the authority.`));
+}
+
 function renderKits() {
   const card = document.getElementById("kits-card");
   if (!state.kits || !state.kits.kits.length) { card.hidden = true; return; }
@@ -673,6 +694,7 @@ function renderKits() {
     add(t.price, s.price_idea);
     add(t.when, s.best_time_and_place);
     add(t.watch, s.watch_out);
+    addRoutes(d, k, lang);
     box.appendChild(d);
   });
 }
@@ -834,6 +856,12 @@ async function load() {
   try {
     const kr = await fetch("data/kits.json?t=" + Date.now());
     if (kr.ok) state.kits = await kr.json();
+  } catch (err) {
+    console.error(err);
+  }
+  try {
+    const rr = await fetch("data/routes.json?t=" + Date.now());
+    if (rr.ok) state.routes = await rr.json();
   } catch (err) {
     console.error(err);
   }

@@ -1,0 +1,64 @@
+{
+  "checked": "2026-12-24",
+  "routes": [
+    {
+      "tags": [],
+      "en": "Licence: the Tajer Abu Dhabi licence is open to UAE nationals, UAE residents and GCC nationals. The basic fee is AED 790 and no office lease is needed for the first three years. Check that your activity is on its list.",
+      "ar": "الرخصة: رخصة تاجر أبوظبي متاحة لمواطني الإمارات والمقيمين ومواطني دول الخليج. الرسوم الأساسية 790 درهماً ولا يلزم استئجار مكتب خلال السنوات الثلاث الأولى. تأكد من أن نشاطك مدرج ضمنها.",
+      "url": "https://www.adra.gov.ae/en/establishing/tajer-abu-dhabi-licence",
+      "source": "Abu Dhabi Registration Authority"
+    },
+    {
+      "tags": [
+        "home_food_and_bnb",
+        "cultural_food",
+        "restaurant_and_catering",
+        "cafe_and_coffee",
+        "local_products"
+      ],
+      "en": "Food: before selling food, ask the Abu Dhabi Agriculture and Food Safety Authority (ADAFSA) which approval applies.",
+      "ar": "الأغذية: قبل بيع الأطعمة، استفسر من هيئة أبوظبي للزراعة والسلامة الغذائية عن الموافقة المطلوبة.",
+      "url": "http://www.adafsa.gov.ae/English/Services/Pages/FoodService022019.aspx",
+      "source": "ADAFSA"
+    },
+    {
+      "tags": [
+        "farm_visits",
+        "local_products",
+        "accommodation"
+      ],
+      "en": "On a farm: ADAFSA lists 71 economic activities allowed on farms, including holiday homes. Conditions apply, such as a minimum planted area.",
+      "ar": "في المزرعة: تسمح هيئة أبوظبي للزراعة والسلامة الغذائية بـ71 نشاطاً اقتصادياً في المزارع، منها بيوت العطلات. وتطبق شروط مثل الحد الأدنى للمساحة المزروعة.",
+      "url": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-agriculture-and-food-safety-authority-identifies-plant-and-animal-activities-for-engaging-in-economic-activities-on-farms/",
+      "source": "Abu Dhabi Media Office, March 2024"
+    },
+    {
+      "tags": [
+        "accommodation",
+        "camping_and_camps"
+      ],
+      "en": "Overnight stays: farm stays and caravans can be licensed as holiday homes by the Department of Culture and Tourism (DCT). For tented camps, ask DCT which permit applies.",
+      "ar": "المبيت: يمكن ترخيص الإقامة في المزارع والكرفانات كبيوت عطلات لدى دائرة الثقافة والسياحة. وللمخيمات، استفسر من الدائرة عن التصريح المطلوب.",
+      "url": "https://www.mediaoffice.abudhabi/en/tourism/department-of-culture-and-tourism-abu-dhabi-extends-holiday-homes-permits-to-include-farmhouses/",
+      "source": "Abu Dhabi Media Office, 2023"
+    },
+    {
+      "tags": [
+        "tour_guide",
+        "heritage_and_storytelling",
+        "desert_activities"
+      ],
+      "en": "Guiding: DCT runs the tourist guide licence. You must be 18 or older and a UAE resident of any nationality. It is valid for two years.",
+      "ar": "الإرشاد السياحي: تصدر دائرة الثقافة والسياحة رخصة المرشد السياحي. يشترط ألا يقل العمر عن 18 عاماً وأن تكون مقيماً في الإمارات من أي جنسية. وهي صالحة لمدة سنتين.",
+      "url": "https://dct.gov.ae/en/what.we.do/tourism/industry.initiatives.emiratisation/tourist.guide.training.and.licensing.programme.aspx",
+      "source": "DCT Abu Dhabi"
+    },
+    {
+      "tags": [],
+      "en": "Funding: Khalifa Fund finance is for businesses in Abu Dhabi that are 100% owned by UAE nationals, with owners aged 18 to 65. Other conditions apply.",
+      "ar": "التمويل: تمويل صندوق خليفة مخصص للمشاريع في أبوظبي المملوكة بالكامل لمواطني الإمارات، على أن يتراوح عمر المالك بين 18 و65 عاماً. وتطبق شروط أخرى.",
+      "url": "https://www.khalifafund.ae/services/funding-scheme/",
+      "source": "Khalifa Fund"
+    }
+  ]
+}

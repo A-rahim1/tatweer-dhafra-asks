@@ -32,6 +32,7 @@ Dhafra Asks was announced as a Track 2 top 10 finalist on 21 December. Since the
 - **Repeat protection.** The same wish from what looks like the same device and network is now counted once, including from a private window or another browser. Different wishes from one device still count, as one visitor. Code: [`pipeline/dedupe.py`](pipeline/dedupe.py) and [`supabase/repeat-protection.sql`](supabase/repeat-protection.sql). Tests: `python pipeline/test_dedupe.py`.
 - **Stricter junk filter** (24 Dec). The AI is told to reject demands for unrelated free goods, impossible requests and jokes, while keeping sincere complaints about price or public services.
 - **Separate list for public bodies** (24 Dec). Wishes a business probably cannot meet are shown apart from the ranked themes, so wish counts on the board can be a little lower than the number collected. The AI's split was checked by hand and corrections are made in the database.
+- **Launch kits with local steps** (24 Dec). Each kit now shows licensing and funding steps written and sourced by hand in [`docs/data/routes.json`](docs/data/routes.json). The AI writes only the idea, and Arabic text containing Latin letters is rejected.
 - **Clearer confirmation.** After sending, the form now says the wish is saved, when it should appear, and links to the board.
 - **Board updates switched back on** (23 Dec). On 23 Dec the board showed 66 wishes, 24 visitor numbers and 5 business offers, compared with 61, 20 and 5 at submission.
 
