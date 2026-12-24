@@ -810,6 +810,17 @@ function renderGlance() {
     "Board updated " + when.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }) + ".";
 }
 
+function renderPublic() {
+  const rows = state.data.public_requests || [];
+  const box = document.getElementById("sec-public");
+  box.hidden = !rows.length;
+  if (!rows.length) return;
+  document.getElementById("public-count").textContent =
+    `${rows.length} wish${rows.length === 1 ? "" : "es"} about public services or event rules`;
+  document.getElementById("public-list").replaceChildren(
+    ...rows.map((r) => el("li", "", `${r.wish} (${r.place})`)));
+}
+
 async function load() {
   try {
     const res = await fetch("data/board.json?t=" + Date.now());
@@ -839,6 +850,7 @@ async function load() {
   render();
   renderJourney();
   renderGlance();
+  renderPublic();
   buildNav();
   if (location.hash.length > 1) setTimeout(() => jumpTo(location.hash.slice(1), false), 300);
 }

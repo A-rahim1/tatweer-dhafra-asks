@@ -123,7 +123,7 @@ def count_offers():
 def fingerprint(wishes, offers):
     keys = [(w["id"], w["wish_clean"], w.get("tags"), w["place"], w["time_of_day"],
              w["group_size"], w.get("pay_band"), w.get("pay_group_band"),
-             w.get("visitor_id"), w.get("why_missing"), w.get("trip_type"),
+             w.get("visitor_id"), w.get("why_missing"), w.get("trip_type"), w.get("is_commercial"),
              bool(w.get("notify_consent") and w.get("notify_contact"))) for w in wishes]
     return hashlib.sha256(json.dumps([keys, offers], default=str, sort_keys=True).encode()).hexdigest()[:16]
 
@@ -147,6 +147,10 @@ def main():
                 return
         except ValueError:
             pass
+
+    # Wishes no business could act on are listed separately, never ranked and never thrown away
+    public = [w for w in wishes if w.get("is_commercial") is False]
+    wishes = [w for w in wishes if w.get("is_commercial") is not False]
 
     by_n, theme_of, grouped = assign_themes(wishes)
 
@@ -202,6 +206,8 @@ def main():
         "note": "Early data from a small group of visitors. Indicative, not representative.",
         "visitor_stats": visitor_stats,
         "repeats_not_counted": repeats,
+        "public_requests": [{"wish": w["wish_clean"], "place": w["place"],
+                             "date": (w.get("created_at") or "")[:10]} for w in public],
         "waiting_total": sum(1 for r in rows if r["notify"]),
         "total": len(rows),
         "offers_total": sum(r["offers"] for r in rows),
