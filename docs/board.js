@@ -104,6 +104,21 @@ function sortValues(key, values) {
   });
 }
 
+const TAG_ICON = {
+  farm_visits: "🌴", home_food_and_bnb: "🍲", cultural_food: "🍽️", cafe_and_coffee: "☕",
+  restaurant_and_catering: "🍴", local_products: "🍯", tour_guide: "🧭", desert_activities: "🏜️",
+  camping_and_camps: "⛺", accommodation: "🛏️", equipment_rental: "🧰", transport_and_driver: "🚙",
+  photography_and_media: "📷", crafts_and_souvenirs: "🧺", heritage_and_storytelling: "📜",
+  events_and_entertainment: "🎪", kids_and_family: "👨‍👩‍👧", wellness_and_quiet: "🌙",
+  visitor_information: "🗺️", public_service: "🏛️", other: "✨",
+};
+
+function tagIcon(key) {
+  const i = el("span", "tag-ico", TAG_ICON[key] || TAG_ICON.other);
+  i.setAttribute("aria-hidden", "true");
+  return i;
+}
+
 function buildTagPicker() {
   const picker = document.getElementById("tag-picker");
   const labels = state.data.tag_labels;
@@ -119,7 +134,7 @@ function buildTagPicker() {
         state.page = 0;
         render();
       });
-      label.append(input, el("span", "", `${labels[key] || key} (${count})`));
+      label.append(input, tagIcon(key), el("span", "", `${labels[key] || key} (${count})`));
       picker.appendChild(label);
     });
 }
@@ -596,7 +611,7 @@ function render() {
     const tagRow = el("div", "tagrow");
     w.tags.forEach((t) => {
       const chip = el("span", "chip tag");
-      chip.append(icon("tag"), el("span", "", labels[t] || t));
+      chip.append(tagIcon(t), el("span", "", labels[t] || t));
       tagRow.appendChild(chip);
     });
     card.appendChild(tagRow);

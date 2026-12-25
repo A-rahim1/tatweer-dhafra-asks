@@ -121,7 +121,7 @@ def main():
     for title, members in sorted(by_theme.items(), key=lambda kv: -len(kv[1])):
         if len(members) < MIN_WISHES or len(kits) >= MAX_KITS:
             continue
-        key = hashlib.sha256(("v3," + ",".join(sorted(m["ref"] for m in members))).encode()).hexdigest()[:12]
+        key = hashlib.sha256(("v4," + ",".join(sorted(m["ref"] for m in members))).encode()).hexdigest()[:12]
         if key in old:
             kits.append(old[key])
             continue
@@ -132,6 +132,8 @@ def main():
             "times": top([m["time"] for m in members], 5),
             "groups": top([m["group"] for m in members], 4),
 
+            "price_per_person": top([m.get("price_person") for m in members if m.get("price_person") != "Not sure"]),
+            "price_per_group": top([m.get("price_group") for m in members if m.get("price_group") != "Not sure"]),
             "service_types": [labels.get(t, t) for t in tag_counts],
             "example_wishes": [m["wish"] for m in members][:5],
         }
