@@ -1,17 +1,21 @@
-"""Count repeats of the same wish from the same device once.
+"""Catch quick repeats from the same device, without merging different people in a crowd.
 
 Each new wish carries `same_device`: a private scrambled code of network + basic device
 details, made inside the database (supabase/repeat-protection.sql). It is never published.
+Phones of the same model on the same Wi-Fi can share a code, so the code alone is not
+treated as one person. It only counts when wishes arrive close together.
 
-Rules, in plain code:
-  * Same device, same wish (near-identical wording)  -> counted once.
-  * Same device, different wishes                    -> each wish counts, one visitor.
-  * Different devices                                -> counted separately.
-Wishes without the code (sent before this was added) are left exactly as they were.
+Within WINDOW of the first wish from a code, in plain code:
+  * the same wish (near-identical wording) is counted once;
+  * different wishes each count, but as one visitor.
+After WINDOW, a new round starts and wishes count normally again.
+Wishes without the code are left exactly as they were.
 """
 import re
+from datetime import datetime, timedelta
 
 SIMILAR = 0.6  # share of meaningful words two cleaned wishes must have in common
+WINDOW = timedelta(minutes=10)
 
 STOP = set("a an and at be book can could do for from get go have i in is it like my of on or "
            "some someone somewhere the to want wish with would".split())
@@ -30,18 +34,25 @@ def same_wish(a, b):
     return len(x & y) / len(x | y) >= SIMILAR
 
 
+def when(wish):
+    return datetime.fromisoformat(wish["created_at"].replace("Z", "+00:00"))
+
+
 def drop_repeats(wishes, offer_count=lambda w: 0):
     """wishes: oldest first. Returns (kept wishes, number of repeats left out).
 
     A wish that already has a business offer is always kept, so an offer is never lost.
     """
-    kept, seen, visitor_of, repeats = [], {}, {}, 0
+    kept, rounds, repeats = [], {}, 0
     for w in wishes:
         code = w.get("same_device")
         if not code:
             kept.append(w)
             continue
-        earlier = next((k for k in seen.get(code, []) if same_wish(k["wish_clean"], w["wish_clean"])), None)
+        current = rounds.get(code)
+        if not current or when(w) - current["start"] > WINDOW:
+            current = rounds[code] = {"start": when(w), "wishes": [], "visitor": None}
+        earlier = next((k for k in current["wishes"] if same_wish(k["wish_clean"], w["wish_clean"])), None)
         if earlier is not None and not offer_count(w):
             repeats += 1
             # if the repeat asked to be told, keep that request on the wish we count
@@ -50,8 +61,9 @@ def drop_repeats(wishes, offer_count=lambda w: 0):
             continue
         w = dict(w)
         if w.get("visitor_id"):
-            # one device = one visitor, even if a private window made a new number
-            w["visitor_id"] = visitor_of.setdefault(code, w["visitor_id"])
-        seen.setdefault(code, []).append(w)
+            # quick private windows make new numbers: count them as one visitor
+            current["visitor"] = current["visitor"] or w["visitor_id"]
+            w["visitor_id"] = current["visitor"]
+        current["wishes"].append(w)
         kept.append(w)
     return kept, repeats

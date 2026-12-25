@@ -29,7 +29,7 @@ More links: [sample view](https://a-rahim1.github.io/tatweer-dhafra-asks/board.h
 
 Dhafra Asks was announced as a Track 2 top 10 finalist on 21 December. Since the submission (git tag `submission-19-dec`):
 
-- **Repeat protection.** The same wish from what looks like the same device and network is now counted once, including from a private window or another browser. Different wishes from one device still count, as one visitor. Code: [`pipeline/dedupe.py`](pipeline/dedupe.py) and [`supabase/repeat-protection.sql`](supabase/repeat-protection.sql). Tests: `python pipeline/test_dedupe.py`.
+- **Repeat protection.** The same wish from what looks like the same device and network, sent within 10 minutes, is counted once, including from a private window or another browser. Different wishes in that time count as one visitor. The 10-minute limit (25 Dec) avoids merging different people who use similar phones on shared Wi-Fi. Code: [`pipeline/dedupe.py`](pipeline/dedupe.py) and [`supabase/repeat-protection.sql`](supabase/repeat-protection.sql). Tests: `python pipeline/test_dedupe.py`.
 - **Stricter junk filter** (24 Dec). The AI is told to reject demands for unrelated free goods, impossible requests and jokes, while keeping sincere complaints about price or public services.
 - **Separate list for public bodies** (24 Dec). Wishes a business probably cannot meet are shown apart from the ranked themes, so wish counts on the board can be a little lower than the number collected. The AI's split was checked by hand and corrections are made in the database.
 - **Launch kits with local steps** (24 Dec). Each kit now shows licensing and funding steps written and sourced by hand in [`docs/data/routes.json`](docs/data/routes.json). The AI writes only the idea, and Arabic text containing Latin letters is rejected.
@@ -122,7 +122,7 @@ Neither is a formal partnership or endorsement. Two user tests are recorded in [
 ## Honest limits
 
 - Early wishes came from the builder's own network and are not a representative sample. A few people sent many wishes, and wishes before 12 December cannot be counted by person.
-- Repeat protection is a safeguard, not identity checking. Another device or network still counts again. Identical devices on one network that send the same wish are counted once. Differently worded versions of one wish may not be caught. Wishes sent before it was added are unchanged.
+- Repeat protection is a safeguard, not identity checking. Another device or network still counts again. Identical devices on one network that send the same wish within 10 minutes are counted once. Someone who waits longer can repeat. Differently worded versions of one wish may not be caught. Wishes sent before it was added are unchanged.
 - Evidence tiers describe how well supported a theme is, not how big the market is.
 - Offers sent before 18 Dec do not say whether the business already offers the service or could start it, so they show as unspecified.
 - "I could offer this" offers are self-reported interest, not sales or commitments. "Confirmed" means a person at the business confirmed in writing.
