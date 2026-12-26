@@ -1,49 +1,12 @@
 {
-  "generated_at": "2026-12-26T00:43:30+00:00",
+  "generated_at": "2026-12-26T06:50:54+00:00",
   "notice_en": "Early data from a small number of visitors. Before you start, check which licence or permit applies to your activity with the relevant local authority. The Arabic text is AI-written and should be reviewed by a native speaker.",
   "notice_ar": "بيانات أولية من عدد قليل من الزوار. قبل أن تبدأ، تحقق من الرخصة أو التصريح المطلوب لنشاطك لدى الجهة المحلية المختصة. النص العربي كُتب بالذكاء الاصطناعي ويحتاج إلى مراجعة من متحدث أصلي.",
   "kits": [
     {
-      "key": "9dde6f0a01ee",
-      "title": "Date Farm Tours and Local Food Experiences",
-      "count": 15,
-      "evidence": "strong",
-      "tags": [
-        "local_products",
-        "restaurant_and_catering",
-        "farm_visits",
-        "cafe_and_coffee",
-        "cultural_food"
-      ],
-      "en": {
-        "title": "Date Farm Tours and Local Food Experiences",
-        "summary": "This information comes from early data based on 15 wishes. People expressed interest in exploring date palm farms, drinking Arabic coffee, and tasting local traditional food.",
-        "price_idea": "Most per-person wishes selected under AED 50, with a few choosing AED 50 to 150 or free only. One group wish requested a price of AED 500 to 1,000.",
-        "best_time_and_place": "The main requested places are Liwa Oasis villages, on the road to Liwa, and anywhere in Al Dhafra. Morning is the most requested time, followed by anytime and evening.",
-        "watch_out": "Most interest came from solo individuals and small groups of 2 to 5 people.",
-        "start_small": [
-          "Offer a guided morning walking tour in Liwa Oasis villages featuring local date tasting and fresh Arabic coffee.",
-          "Prepare pre-packed picnic boxes containing fresh local farm goods and cooked mandi meals.",
-          "Serve local coffee to travelers on the road to Liwa."
-        ]
-      },
-      "ar": {
-        "title": "جولات مزارع النخيل وتجارب الأغذية المحلية",
-        "summary": "تستند هذه المعلومات إلى بيانات أولية من 15 طلباً. أظهرت الطلبات اهتماماً باستكشاف مزارع التمور وشرب القهوة العربية وتذوق الأطعمة المحلية.",
-        "price_idea": "فضلت معظم الطلبات الفردية أسعاراً أقل من 50 درهم، بينما اختار البعض من 50 إلى 150 درهم أو مجاناً فقط. وطلب طلب واحد سعراً للمجموعة بين 500 إلى 1,000 درهم.",
-        "best_time_and_place": "أبرز المواقع المطلوبة هي قرى واحة ليوا وعلى الطريق إلى ليوا وأي مكان في الظفرة. وتعد أوقات الصباح والمساء من أكثر الأوقات تفضيلاً.",
-        "watch_out": "تركزت الطلبات بشكل رئيسي على الزوار بمفردهم والمجموعات الصغيرة المكونة من شخصين إلى 5 أشخاص.",
-        "start_small": [
-          "نظم جولة صباحية مع مرشد في قرى واحة ليوا لتذوق أنواع التمور مع القهوة العربية الطازجة.",
-          "جهز صناديق نزهة معبأة مسبقاً تحتوي على منتجات مزارع محلية ووجبات مندي تقليدية.",
-          "قدم القهوة للمسافرين على الطريق إلى ليوا."
-        ]
-      }
-    },
-    {
-      "key": "ce316a4f991d",
-      "title": "Camping Gear and Desert Accommodation Rentals",
-      "count": 15,
+      "key": "52a4f75ebb96",
+      "title": "Camping gear rentals and overnight desert setups",
+      "count": 11,
       "evidence": "strong",
       "tags": [
         "camping_and_camps",
@@ -53,72 +16,35 @@
         "other"
       ],
       "en": {
-        "title": "Desert Camping and Equipment Rental Services",
-        "summary": "This offer is based on 15 wishes collected for camping and gear rentals in Al Dhafra. This is early data from a small number of wishes.",
-        "price_idea": "Per-person price bands requested include Under AED 50, AED 50 to 150, and AED 150 to 400. Group price bands include Under AED 200 and AED 200 to 500.",
-        "best_time_and_place": "Top requested locations are Liwa Village / Tal Moreeb, Sir Bani Yas Island, and Anywhere in Al Dhafra. Most requests were for night and evening times.",
-        "watch_out": "Visitors specifically requested clean shower and changing facilities after camping and safe campsites for families.",
+        "title": "Family overnight desert camping and gear rentals",
+        "summary": "This is early data from 11 wishes. Visitors want affordable camping gear rentals and overnight desert setups in Al Dhafra.",
+        "price_idea": "Per person prices range from Under AED 50 to AED 400, while group prices range from Under AED 200 to AED 500.",
+        "best_time_and_place": "Most visitors asked for nighttime and evening slots at Liwa Village / Tal Moreeb, Al Mughaira coast, and anywhere in Al Dhafra.",
+        "watch_out": "Some visitors asked for clean shower and changing facilities after camping without booking a hotel.",
         "start_small": [
-          "Rent out warm winter sleeping bags for overnight desert stays.",
-          "Set up a simple overnight family desert camp using traditional tents.",
-          "Offer a shaded beachfront cabana with barbecue facilities for evening family use."
+          "Gather your current gear to rent out warm winter sleeping bags for overnight desert stays.",
+          "Offer a private overnight desert camp setup with traditional tents, dinner, and breakfast for a family.",
+          "Set up a shaded beachfront cabana with a barbecue setup for a family evening by the water."
         ]
       },
       "ar": {
-        "title": "خدمات التخييم الصحراوي وتأجير المعدات",
-        "summary": "تستند هذه الفكرة إلى 15 أمنية تم جمعها حول التخييم وتأجير المعدات في الظفرة. هذه بيانات أولية من عدد صغير من الأمنيات.",
-        "price_idea": "شملت فئات الأسعار الفردية أقل من 50 درهم، و50 إلى 150 درهم، و150 إلى 400 درهم. وشملت فئات أسعار المجموعات أقل من 200 درهم و200 إلى 500 درهم.",
-        "best_time_and_place": "أكثر الأماكن طلباً هي قرية ليوا / تل مرعب، وجزيرة صير بني ياس، وأي مكان في الظفرة. وكانت أغلب الطلبات لأوقات الليل والمساء.",
-        "watch_out": "أبدى المشاركون حاجتهم لمخيمات آمنة للعائلات ومرافق نظيفة للاستحمام وتبديل الملابس بعد التخييم.",
+        "title": "تخييم عائلتي ليلي في الصحراء وتأجير المعدات",
+        "summary": "هذه بيانات مبكرة من 11 أمنية. يطلب الزوار تأجير معدات التخييم وتجهيز المخيمات الليلية في الظفرة.",
+        "price_idea": "تتراوح أسعار الفرد بين أقل من 50 درهماً و400 درهم، بينما تتراوح أسعار المجموعة بين أقل من 200 درهم و500 درهم.",
+        "best_time_and_place": "طلب معظم الزوار أوقات المساء والليل في قرية ليوا أو تل مرعب، شاطئ المغيرة، وفي أي مكان في الظفرة.",
+        "watch_out": "طلب بعض الزوار توفير مرافق نظيفة للاستحمام وتغيير الملابس بعد التخييم دون الحاجة لحجز فندق.",
         "start_small": [
-          "تأجير أكياس نوم شتوية دافئة للإقامة الليلية في الصحراء.",
-          "تجهيز مخيم صحراوي عائلي بسيط للإقامة الليلية باستخدام خيام تقليدية.",
-          "توفير كابانا شاطئية مظللة مع تجهيزات شواء للاستخدام المسائي للعائلات."
+          "اجمع معداتك الحالية لتأجير أكياس نوم دافئة لفصل الشتاء للإقامة الليلية في الصحراء.",
+          "قدم تجهيز مخيم صحراوي ليلي خاص وعائلي مع خيام تقليدية وجبة عشاء وجبة إفطار.",
+          "جهز مظلة شاطئية مع معدات شواء لقضاء أمسية عائلية على شاطئ البحر."
         ]
       }
     },
     {
-      "key": "174f9b2961b3",
-      "title": "Bedouin Heritage and Culture Workshops",
-      "count": 11,
-      "evidence": "strong",
-      "tags": [
-        "heritage_and_storytelling",
-        "tour_guide",
-        "home_food_and_bnb",
-        "cultural_food",
-        "crafts_and_souvenirs"
-      ],
-      "en": {
-        "title": "Bedouin Heritage and Culture Workshops",
-        "summary": "This offer is based on early data from a small number of 11 wishes. It focuses on Bedouin storytelling, home cooking, and traditional crafts.",
-        "price_idea": "Per person price requests range from Free only, AED 50 to 150, to AED 150 to 300. Group prices were requested at AED 200 to 500.",
-        "best_time_and_place": "Morning and evening are the most popular requested times. Preferred locations include Ghayathi, Liwa Oasis villages, and anywhere in Al Dhafra.",
-        "watch_out": "Most wishes came from solo guests or small groups of 3 to 5. Ensure your setup comfortably accommodates individual participants and small groups.",
-        "start_small": [
-          "Organize a pottery or palm-frond weaving workshop with local artisans in Ghayathi or Liwa Oasis villages.",
-          "Teach guests how to cook a traditional dish in your home kitchen.",
-          "Host a campfire gathering at night to tell stories about Bedouin star navigation."
-        ]
-      },
-      "ar": {
-        "title": "ورش التراث والثقافة البدوية",
-        "summary": "تستند هذه الفكرة إلى بيانات مبكرة من عدد صغير يبلغ 11 أمنية. وهي تركز على الحكايات البدوية والطهي المنزلي والحرف اليدوية التقليدية.",
-        "price_idea": "تتراوح أسعار الفرد المطلوبة بين مجاني فقط، و50 إلى 150 درهم، و150 إلى 300 درهم. كما طلبت أسعار للمجموعات بين 200 و500 درهم.",
-        "best_time_and_place": "الفترة الصباحية والمسائية هي الأكثر طلباً. وتشمل الأماكن المفضلة غياثي، وقرى واحة ليوا، وأي مكان في الظفرة.",
-        "watch_out": "معظم الأماني جاءت من ضيوف منفردين أو مجموعات صغيرة من 3 إلى 5 أفراد. تأكد من أن تجاربك تناسب الأفراد والمجموعات الصغيرة بسهولة.",
-        "start_small": [
-          "نظم ورشة عمل للفخار أو نسيج خوص النخيل مع حرفيين محليين في غياثي أو قرى واحة ليوا.",
-          "علم الضيوف كيفية طهي طبق تقليدي في مطبخ منزلك.",
-          "استضف جلسة حول موقد نار في الليل لمشاركة قصص الملاحة بالنجم عند البدو."
-        ]
-      }
-    },
-    {
-      "key": "deedf9638ad0",
-      "title": "Desert Adventures and Sandboarding",
-      "count": 10,
-      "evidence": "strong",
+      "key": "766b46bf63d3",
+      "title": "Desert adventure and sandboarding activities",
+      "count": 9,
+      "evidence": "emerging",
       "tags": [
         "desert_activities",
         "equipment_rental",
@@ -127,98 +53,174 @@
         "transport_and_driver"
       ],
       "en": {
-        "title": "Desert Adventures and Sandboarding",
-        "summary": "This is early data from a small number of 10 wishes, mostly asking for Liwa Village / Tal Moreeb.",
-        "price_idea": "The price per person is usually AED 50 to 150 or Under AED 50.",
-        "best_time_and_place": "Most visitors asked for the evening at Liwa Village / Tal Moreeb.",
-        "watch_out": "Keep groups small since most requests are for solo visitors or pairs.",
+        "title": "Desert Adventure and Sandboarding in Liwa",
+        "summary": "This offer is based on early data from a small number of 9 wishes for desert activities in Al Dhafra. Most requests focus on sunset sandboarding, dune walks, and gear rentals.",
+        "price_idea": "Wishes indicated price expectations of Under AED 50 or AED 50 to 150 per person.",
+        "best_time_and_place": "The most requested locations are Liwa Village / Tal Moreeb and Liwa Oasis villages. Popular times include evening, morning, and afternoon.",
+        "watch_out": "Requests came from solo participants, pairs, and small groups of 3 to 5. Make sure your activities suit both single guests and small groups.",
         "start_small": [
-          "Rent out a telescope for one night of stargazing.",
-          "Offer sunset sandboarding in the desert.",
-          "Hire out as a guide for an hour to learn how to safely climb and sandboard smaller dunes."
+          "Offer a one-hour guide service to teach sandboarding and dune climbing on smaller dunes near Liwa Village / Tal Moreeb.",
+          "Organize a quiet ladies-only morning group walk to watch the red dunes around Liwa Oasis villages.",
+          "Rent out equipment like sandboards and 4x4 vehicle recovery boards to visitors in the evening."
         ]
       },
       "ar": {
-        "title": "مغامرات الصحراء التزلج على الرمال",
-        "summary": "هذه بيانات مبكرة من عدد صغير يبلغ 10 طلبات، تركز معظمها على قرية ليوا أو تل مرعب.",
-        "price_idea": "السعر للشخص الواحد عادة ما بين 50 إلى 150 درهماً أو أقل من 50 درهماً.",
-        "best_time_and_place": "طلب معظم الزوار فترة المساء في قرية ليوا أو تل مرعب.",
-        "watch_out": "اجعل المجموعات صغيرة نظراً لأن معظم الطلبات كانت للزوار الأفراد أو الثنائيات.",
+        "title": "أنشطة المغامرات الصحراوية والتزلج على الرمال",
+        "summary": "تستند هذه الفكرة إلى بيانات مبكرة من عدد صغير يبلغ 9 أمنيات للأنشطة الصحراوية في منطقة الظفرة. تركز معظم الطلبات على التزلج على الرمال عند غروب الشمس والمشي بين الكثبان وتأجير المعدات.",
+        "price_idea": "أظهرت الأمنيات تفضيل أسعار أقل من 50 درهم أو من 50 إلى 150 درهم للشخص الواحد.",
+        "best_time_and_place": "الأماكن الأكثر طلباً هي قرية ليوا / تل مرعب وقرى واحة ليوا. تشمل الأوقات المفضلة المساء والصباح وبعد الظهيرة.",
+        "watch_out": "جاءت الطلبات من أفراد بمفردهم، وثنائيات، ومجموعات صغيرة من 3 إلى 5 أشخاص. احرص على تقديم خدمات تناسب الأفراد والمجموعات الصغيرة.",
         "start_small": [
-          "قم بتأجير تلسكوب لليلة واحدة لمراقبة النجوم.",
-          "قدم تجربة التزلج على الرمال عند الغروب في الصحراء.",
-          "اعمل مرشداً لمدة ساعة لتعليم كيفية تسلق التزلج على الكثبان الصغيرة بأمان."
+          "قدم خدمة مرشد لمدة ساعة لتعلم التزلج وتسلق الكثبان الصغيرة بأمان قرب قرية ليوا / تل مرعب.",
+          "نظم جولة مشي صباحية هادئة للنساء فقط لمشاهدة الكثبان الحمراء في قرى واحة ليوا.",
+          "وفر معدات للتأجير مثل ألواح التزلج على الرمال وألواح إنقاذ سيارات الدفع الرباعي للزوار في المساء."
         ]
       }
     },
     {
-      "key": "80f3f56f14d3",
-      "title": "Transportation and Vehicle Support Services",
+      "key": "594e8854c760",
+      "title": "Roadside coffee and local food purchases",
       "count": 8,
+      "evidence": "emerging",
+      "tags": [
+        "local_products",
+        "restaurant_and_catering",
+        "cafe_and_coffee",
+        "farm_visits"
+      ],
+      "en": {
+        "title": "Roadside Coffee and Local Farm Food Sales",
+        "summary": "This idea comes from early data based on a small number of 8 wishes. Visitors asked for good coffee, fresh farm eggs, milk, and local sidr honey in Al Dhafra.",
+        "price_idea": "The wishes specified price per person bands of Under AED 50, AED 50 to 150, or Free only.",
+        "best_time_and_place": "Requested places include Madinat Zayed, the road to Liwa, and anywhere in Al Dhafra. Most popular times were anytime and morning, alongside afternoon, evening, and night.",
+        "watch_out": "Group sizes vary from solo travelers to pairs and groups of 3 to 5. Ensure you have portion sizes suitable for individual buyers as well as small groups.",
+        "start_small": [
+          "Offer good coffee and breakfast options to drivers along the road to Liwa.",
+          "Package locally harvested wild sidr honey and genuine local honey for solo travelers or small groups.",
+          "Sell fresh farm eggs and milk directly to visitors in Madinat Zayed or anywhere in Al Dhafra."
+        ]
+      },
+      "ar": {
+        "title": "بيع القهوة والأغذية المحلية على الطريق",
+        "summary": "تستند هذه الفكرة إلى بيانات مبكرة من عدد صغير يبلغ 8 أمنيات. أظهرت الطلبات رغبة في شراء القهوة الجيدة وبيض المزرعة الطازج والحليب وعسل السدر المحلي في الظفرة.",
+        "price_idea": "حددت الأمنيات فئات السعر للشخص الواحد بين أقل من 50 درهم، ومن 50 إلى 150 درهم، أو مجاني فقط.",
+        "best_time_and_place": "شملت المواقع المطلوبة مدينة زايد، والطريق إلى ليوا، وأي مكان في الظفرة. وكانت أفضل الأوقات المطلوبة هي في أي وقت والصباح، بالإضافة إلى بعد الظهر والمساء والليل.",
+        "watch_out": "تراوحت المجموعات بين أشخاص بمفردهم، وفردين، ومجموعات من 3 إلى 5 أفراد. احرص على توفير منتجات تناسب الزوار الفرديين والمجموعات الصغيرة.",
+        "start_small": [
+          "قدم القهوة الجيدة ووجبات الإفطار للسائقين على الطريق إلى ليوا.",
+          "قم بتعبئة عسل السدر البري المحلي والعسل الأصلي للمتسوقين بمفردهم أو المجموعات الصغيرة.",
+          "بع بيض المزرعة الطازج والحليب مباشرة للمشاركين في مدينة زايد أو في أي مكان في الظفرة."
+        ]
+      }
+    },
+    {
+      "key": "34a1a8823795",
+      "title": "Transportation and shuttle services",
+      "count": 7,
       "evidence": "emerging",
       "tags": [
         "transport_and_driver",
         "public_service",
         "desert_activities",
-        "equipment_rental",
-        "other"
+        "other",
+        "equipment_rental"
       ],
       "en": {
-        "title": "Desert transport and vehicle support services",
-        "summary": "This is early data from 8 wishes. Visitors asked for transport and drivers, vehicle recovery boards, late-night drivers, mobile EV chargers, and desert shuttles.",
-        "price_idea": "Prices range from under AED 50 up to AED 500 depending on the service.",
-        "best_time_and_place": "Most requests are for anytime or morning at Liwa Village / Tal Moreeb and مدينة زايد.",
-        "watch_out": "Be ready to handle late-night requests and transfers for small sedans arriving without four-wheel drive.",
+        "title": "Local 4x4 Driver and Shuttle Services",
+        "summary": "This idea is based on early data from 7 wishes collected from visitors. It focuses on local transport options between towns and desert locations in Al Dhafra.",
+        "price_idea": "Per-person price options in the requests were Under AED 50 and AED 50 to 150, while group options were AED 200 to 500.",
+        "best_time_and_place": "Most requests mentioned Liwa Village / Tal Moreeb, followed by Madinat Zayed. Desired times span anytime, morning, afternoon, and night.",
+        "watch_out": "All current wishes came from solo travelers or groups of 2, so start with small vehicle capacity.",
         "start_small": [
-          "Offer a direct shuttle from the rail station to the desert area for small groups.",
-          "Rent out vehicle recovery boards and mobile EV chargers for stranded drivers.",
-          "Hire out local drivers with 4x4 vehicles to travel between hotels and desert locations."
+          "Offer local 4x4 rides for travelers arriving in small sedans who need transport between hotels and desert spots in Liwa Village / Tal Moreeb.",
+          "Provide a late-night driver service for solo travelers and pairs moving around Madinat Zayed.",
+          "Run a direct weekend shuttle service connecting visitors to festival grounds or desert areas."
         ]
       },
       "ar": {
-        "title": "خدمات النقل ودعم المركبات في الصحراء",
-        "summary": "هذه بيانات مبكرة من ثماني امنيات فقط. طلب الزوار سائقين وخدمات نقل وألواح إنقاذ المركبات وشواحن السيارات الكهربائية.",
-        "price_idea": "تتراوح الأسعار من أقل من خمسين درهم وحتى خمسمائة درهم حسب الخدمة.",
-        "best_time_and_place": "معظم الطلبات تكون في أي وقت أو في الصباح في قرية ليوا أو تل مرعب ومدينة زايد.",
-        "watch_out": "كن مستعدا لتلبية طلبات النقل المتأخرة ليلا ومساعدة السيارات الصغيرة التي تصل بدون الدفع الرباعي.",
+        "title": "خدمات السائق المحلي والتنقل في الظفرة",
+        "summary": "تستند هذه الفكرة إلى بيانات مبكرة من 7 أمنيات فقط. وهي تركز على توفير خدمات النقل المحلي بين المدن والمناطق الصحراوية.",
+        "price_idea": "أظهرت الفئات المذكورة رغبة في دفع أقل من 50 درهم أو من 50 إلى 150 درهم للشخص، ومن 200 إلى 500 درهم للمجموعة.",
+        "best_time_and_place": "تركزت معظم الطلبات في قرية ليوا / تل مرعب ثم مدينة زايد. وتوزعت الأوقات بين الصباح والظهر والليل وفي أي وقت.",
+        "watch_out": "شملت الأمنيات الأفراد والمجموعات من شخصين فقط، لذا ركّز على الرحلات الصغيرة في البداية.",
         "start_small": [
-          "قدم خدمة نقل مباشرة من محطة القطار إلى المنطقة الصحراوية للمجموعات الصغيرة.",
-          "قم بتأجير ألواح إنقاذ المركبات وشواحن السيارات الكهربائية المتنقلة.",
-          "وفر سائقين محليين مع سيارات الدفع الرباعي للتنقل بين الفنادق والمواقع الصحراوية."
+          "قدّم رحلات بسيارات الدفع الرباعي للزوار القادمين بسيارات صغيرة والذين يحتاجون للتنقل بين الفنادق والمواقع الصحراوية في قرية ليوا / تل مرعب.",
+          "وفّر خدمة سائق في الأوقات المتأخرة من الليل للأفراد والأزواج في مدينة زايد.",
+          "شغّل خدمة حافلة نقل مباشرة في عطلة نهاية الأسبوع لنقل الزوار إلى أرض المهرجان أو الصحراء."
         ]
       }
     },
     {
-      "key": "9a94043b63a2",
-      "title": "Camel Feeding and Farm Animal Visits",
-      "count": 2,
-      "evidence": "early signal",
+      "key": "2f323d02fc98",
+      "title": "Date farm tours and local food experiences",
+      "count": 6,
+      "evidence": "emerging",
       "tags": [
         "farm_visits",
-        "kids_and_family"
+        "local_products",
+        "restaurant_and_catering",
+        "cafe_and_coffee",
+        "cultural_food"
       ],
       "en": {
-        "title": "Camel Feeding and Farm Animal Visits",
-        "summary": "This is early data from a small number of wishes. Families want to take children to a local camel farm in Ghayathi to feed camels up close and learn about them in the morning.",
-        "price_idea": "Wishes show a price band of Under AED 50 to AED 50 to 150.",
-        "best_time_and_place": "The best time is morning, and the place is Ghayathi.",
-        "watch_out": "Keep groups small with 3 to 5 visitors for safety.",
+        "title": "Date Farm Tours and Local Food Experiences",
+        "summary": "This idea focuses on date palm farm visits and local food experiences, gathered from early data across 6 wishes. It meets visitor interest in agritourism, farm products, and pre-booked picnic spots.",
+        "price_idea": "Per-person price choices were Under AED 50 (4 wishes) and AED 50 to 150 (1 wish). One wish selected a group price of AED 200 to 500.",
+        "best_time_and_place": "The most requested locations are Liwa Oasis villages, followed by On the road to Liwa and Liwa Village / Tal Moreeb. Morning is the preferred time, followed by evening.",
+        "watch_out": "Wishes came from small groups of 2 people or 3 to 5 people. Ensure your food orders and farm visits fit these smaller group sizes.",
         "start_small": [
-          "Prepare your farm space in Ghayathi for morning visits by groups of 3 to 5.",
-          "Gather safe feed so children can feed camels up close.",
-          "Plan a short talk to help kids learn about camels and farm animals."
+          "Host a guided morning tour of a date palm farm featuring local date tasting and fresh Arabic coffee.",
+          "Sell pre-packed desert picnic boxes featuring fresh camel milk laban and local khameer bread.",
+          "Set up a simple farm spot that guests can pre-book for an evening picnic."
         ]
       },
       "ar": {
-        "title": "إطعام الجمال زيارات حيوانات المزرعة",
-        "summary": "ترغب العائلات في اصطحاب الأطفال إلى مزرعة إبل محلية في غياثي لإطعام الجمال عن قرب والتعرف عليها في الصباح.",
-        "price_idea": "تظهر الطلبات نطاق أسعار من أقل من 50 درهماً إلى 50 و150 درهماً.",
-        "best_time_and_place": "الوقت الأفضل هو الصباح، والمكان هو غياثي.",
-        "watch_out": "اجعل المجموعات صغيرة لتضم 3 إلى 5 زوار لضمان السلامة.",
+        "title": "جولات مزارع النخيل وتجارب الأطعمة المحلية",
+        "summary": "تقدم هذه الفكرة جولات في مزارع النخيل وتجارب للأطعمة المحلية بناءً على بيانات أولية من 6 رغبات. وهي تلبي اهتمام الزوار بالسياحة الزراعية والمنتجات المحلية والنزهات.",
+        "price_idea": "تراوحت أسعار الفرد بين أقل من 50 درهم (4 رغبات) ومن 50 إلى 150 درهم (رغبة واحدة). كما سجلت رغبة واحدة سعراً للمجموعة بين 200 إلى 500 درهم.",
+        "best_time_and_place": "أكثر الأماكن طلباً هي قرى واحة ليوا، يليها على الطريق إلى ليوا وقرية ليوا / تل مرعب. وتعتبر فترة الصباح الأكثر تفضيلاً ثم المساء.",
+        "watch_out": "شملت الطلبات مجموعات صغيرة من شخصين أو 3 إلى 5 أشخاص. احرص على تجهيز الوجبات والجولات لتناسب هذه المجموعات الصغيرة.",
         "start_small": [
-          "جهز مساحة مزرعتك في غياثي لاستقبال زيارات الصباح لمجموعات تضم 3 إلى 5.",
-          "قم بتوفير طعام آمن لكي يتمكن الأطفال من إطعام الجمال عن قرب.",
-          "خطط لشرح قصير لمساعدة الأطفال على التعرف على الجمال."
+          "نظم جولة صباحية مصحوبة بمرشد في مزرعة نخيل لتذوق التمور المحلية مع القهوة العربية الطازجة.",
+          "وفّر صناديق نزهة صحراوية معبأة مسبقاً تحتوي على لبن إبل طازج وخبز الخمير.",
+          "جهز موقعاً بسيطاً في المزرعة ليستطيع الزوار حجز مكان للنزهة المسائية مسبقاً."
+        ]
+      }
+    },
+    {
+      "key": "11c1c9135197",
+      "title": "Traditional workshops and heritage classes",
+      "count": 6,
+      "evidence": "emerging",
+      "tags": [
+        "heritage_and_storytelling",
+        "tour_guide",
+        "crafts_and_souvenirs",
+        "events_and_entertainment",
+        "kids_and_family"
+      ],
+      "en": {
+        "title": "Traditional Crafts and Heritage Experiences",
+        "summary": "This content is based on early data from a small set of 6 wishes. Requests included traditional crafts, history tours, and storytelling.",
+        "price_idea": "Requested price bands are AED 50 to 150 per person, AED 150 to 300 per person, and AED 200 to 500 per group.",
+        "best_time_and_place": "The requested locations are Al Mughaira coast, Ghayathi, and Ruwais. Preferred times are morning, afternoon, and evening for solo guests, pairs, or groups of 3 to 5.",
+        "watch_out": "Be prepared to host different group sizes ranging from solo participants to groups of 3 to 5. Ensure tailored experiences like women-only options are clearly communicated.",
+        "start_small": [
+          "Offer a simple workshop for pottery or palm-frond weaving with local artisans at Al Mughaira coast, including women-only sessions.",
+          "Host a session about traditional pearling history where participants experience opening oysters with a professional diver.",
+          "Lead a small family day trip to explore historical monuments around Ghayathi or Ruwais."
+        ]
+      },
+      "ar": {
+        "title": "ورش الحرف التراثية والتجارب التاريخية",
+        "summary": "هذه المعلومات مبنية على بيانات أولية من عدد قليل يبلغ 6 رغبات. تناولت الطلبات الحرف اليدوية والتاريخ ورواية القصص.",
+        "price_idea": "فئات الأسعار المطلوبة هي 50 إلى 150 درهم للشخص، و150 إلى 300 درهم للشخص، و200 إلى 500 درهم للمجموعة.",
+        "best_time_and_place": "المواقع المطلوبة هي ساحل المغيرة وغياثي والرويس. الأوقات المفضلة هي الصباح والظهر والمساء للمشاركين الفرديين أو شخصين أو مجموعات من 3 إلى 5.",
+        "watch_out": "احرص على تقديم تجارب تناسب مختلف أحجام المجموعات من الفردي إلى المجموعات المكونة من 3 إلى 5 أفراد. اهتم بتوفير جلسات مخصصة للنساء فقط وفقاً للطلبات.",
+        "start_small": [
+          "قدم ورشة بسيطة لفخار أو غزل سعف النخل مع حرفيين محليين في ساحل المغيرة مع توفير حصص للنساء فقط.",
+          "نظم جلسة للتعريف بتاريخ الغوص على اللؤلؤ وتجربة فتح المحار مع غواص محترف.",
+          "استضف رحلة يومية عائلية قصيرة لاستكشاف المعالم التاريخية في غياثي أو الرويس."
         ]
       }
     }
