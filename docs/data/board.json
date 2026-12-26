@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-26T06:47:55+00:00",
-  "source_hash": "7cb3a0ad6eaa88e6",
+  "generated_at": "2026-12-26T13:48:40+00:00",
+  "source_hash": "6e1a476860c9875a",
   "note": "Early data from a small group of visitors. Indicative, not representative.",
   "visitor_stats": {
-    "wishes_with_id": 29,
-    "visitors": 23,
+    "wishes_with_id": 30,
+    "visitors": 24,
     "wishes_without_id": 35
   },
-  "repeats_not_counted": 0,
+  "repeats_not_counted": 1,
   "public_requests": [
     {
       "wish": "I wish for a roadside rest area with a shaded children's play area.",
@@ -21,15 +21,15 @@
     }
   ],
   "waiting_total": 6,
-  "total": 64,
+  "total": 65,
   "offers_total": 5,
   "offers_verified": 5,
   "offers_existing": 5,
   "offers_could_start": 0,
   "by_category": {
     "food_and_farm": 18,
+    "stay_and_camping": 12,
     "culture_and_heritage": 11,
-    "stay_and_camping": 11,
     "desert_and_adventure": 11,
     "transport_and_access": 7,
     "nature_and_wildlife": 2,
@@ -38,10 +38,10 @@
     "family_and_kids": 1
   },
   "by_tag": {
-    "equipment_rental": 16,
+    "equipment_rental": 17,
     "desert_activities": 11,
+    "camping_and_camps": 10,
     "tour_guide": 9,
-    "camping_and_camps": 9,
     "farm_visits": 8,
     "local_products": 8,
     "restaurant_and_catering": 8,
@@ -85,7 +85,7 @@
   },
   "by_place": {
     "Liwa Village / Tal Moreeb": 22,
-    "Liwa Oasis villages": 11,
+    "Liwa Oasis villages": 12,
     "Anywhere in Al Dhafra": 10,
     "Al Mughaira coast": 6,
     "Madinat Zayed": 6,
@@ -97,60 +97,14 @@
   "by_time": {
     "morning": 18,
     "evening": 15,
+    "night": 11,
     "anytime": 11,
-    "night": 10,
     "afternoon": 10
   },
   "themes": [
     {
-      "title": "Desert adventure and sandboarding activities",
-      "count": 9,
-      "offers": 1,
-      "offers_existing": 1,
-      "offers_could_start": 0,
-      "evidence": "strong",
-      "met": 5,
-      "checks": {
-        "volume": true,
-        "visitors": true,
-        "days": true,
-        "price": true,
-        "offers": true
-      },
-      "visitors": 5,
-      "wishes_with_visitor": 5,
-      "days": 5,
-      "priced": 9,
-      "waiting": 3,
-      "tags": {
-        "desert_activities": 7,
-        "equipment_rental": 6,
-        "tour_guide": 3,
-        "wellness_and_quiet": 1,
-        "transport_and_driver": 1
-      },
-      "places": {
-        "Liwa Village / Tal Moreeb": 8,
-        "Liwa Oasis villages": 1
-      },
-      "times": {
-        "evening": 4,
-        "morning": 3,
-        "afternoon": 2
-      },
-      "groups": {
-        "Solo": 4,
-        "2": 3,
-        "3 to 5": 2
-      },
-      "prices": {
-        "AED 50 to 150": 5,
-        "Under AED 50": 4
-      }
-    },
-    {
-      "title": "Roadside coffee and local food purchases",
-      "count": 8,
+      "title": "Date Farm Tours and Local Food Experiences",
+      "count": 16,
       "offers": 2,
       "offers_existing": 2,
       "offers_could_start": 0,
@@ -163,45 +117,47 @@
         "price": true,
         "offers": true
       },
-      "visitors": 5,
-      "wishes_with_visitor": 6,
-      "days": 5,
-      "priced": 7,
+      "visitors": 8,
+      "wishes_with_visitor": 9,
+      "days": 7,
+      "priced": 15,
       "waiting": 1,
       "tags": {
-        "local_products": 4,
-        "restaurant_and_catering": 4,
-        "cafe_and_coffee": 3,
-        "farm_visits": 2
+        "local_products": 8,
+        "restaurant_and_catering": 8,
+        "farm_visits": 6,
+        "cafe_and_coffee": 4,
+        "cultural_food": 3
       },
       "places": {
-        "Madinat Zayed": 2,
-        "Anywhere in Al Dhafra": 2,
-        "On the road to Liwa": 1
+        "Liwa Oasis villages": 6,
+        "Anywhere in Al Dhafra": 3,
+        "On the road to Liwa": 2
       },
       "times": {
-        "anytime": 3,
-        "morning": 2,
+        "morning": 6,
+        "evening": 4,
+        "anytime": 4,
         "afternoon": 1,
-        "evening": 1,
         "night": 1
       },
       "groups": {
-        "Solo": 4,
-        "3 to 5": 3,
-        "2": 1
+        "3 to 5": 6,
+        "Solo": 5,
+        "2": 4,
+        "6 or more": 1
       },
       "prices": {
-        "Under AED 50": 6,
-        "AED 50 to 150": 1,
+        "Under AED 50": 11,
+        "AED 50 to 150": 2,
         "Free only": 1
       }
     },
     {
-      "title": "Transportation and shuttle services",
-      "count": 7,
-      "offers": 2,
-      "offers_existing": 2,
+      "title": "Transportation and Vehicle Support Services",
+      "count": 9,
+      "offers": 3,
+      "offers_existing": 3,
       "offers_could_start": 0,
       "evidence": "strong",
       "met": 5,
@@ -212,40 +168,91 @@
         "price": true,
         "offers": true
       },
-      "visitors": 3,
-      "wishes_with_visitor": 3,
-      "days": 5,
-      "priced": 7,
-      "waiting": 0,
+      "visitors": 4,
+      "wishes_with_visitor": 4,
+      "days": 7,
+      "priced": 9,
+      "waiting": 1,
       "tags": {
-        "transport_and_driver": 6,
+        "transport_and_driver": 7,
+        "equipment_rental": 3,
         "public_service": 3,
-        "desert_activities": 1,
-        "other": 1,
-        "equipment_rental": 1
+        "desert_activities": 2,
+        "other": 1
       },
       "places": {
-        "Liwa Village / Tal Moreeb": 5,
-        "Madinat Zayed": 2
+        "Liwa Village / Tal Moreeb": 6,
+        "Madinat Zayed": 2,
+        "Liwa Oasis villages": 1
       },
       "times": {
         "anytime": 3,
-        "morning": 2,
+        "morning": 3,
         "night": 1,
+        "evening": 1,
         "afternoon": 1
       },
       "groups": {
-        "Solo": 4,
-        "2": 3
+        "Solo": 5,
+        "2": 4
       },
       "prices": {
-        "Under AED 50": 3,
-        "AED 50 to 150": 2
+        "Under AED 50": 4,
+        "AED 50 to 150": 3
       }
     },
     {
-      "title": "Traditional workshops and heritage classes",
-      "count": 6,
+      "title": "Photography and Cultural Heritage Exploration",
+      "count": 10,
+      "offers": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
+      "evidence": "emerging",
+      "met": 4,
+      "checks": {
+        "volume": true,
+        "visitors": true,
+        "days": true,
+        "price": true,
+        "offers": false
+      },
+      "visitors": 5,
+      "wishes_with_visitor": 6,
+      "days": 6,
+      "priced": 8,
+      "waiting": 0,
+      "tags": {
+        "heritage_and_storytelling": 6,
+        "tour_guide": 3,
+        "home_food_and_bnb": 2,
+        "cultural_food": 2,
+        "crafts_and_souvenirs": 2
+      },
+      "places": {
+        "Anywhere in Al Dhafra": 3,
+        "Ghayathi": 2,
+        "Liwa Oasis villages": 2
+      },
+      "times": {
+        "morning": 4,
+        "evening": 2,
+        "anytime": 2,
+        "afternoon": 2
+      },
+      "groups": {
+        "Solo": 5,
+        "3 to 5": 4,
+        "2": 1
+      },
+      "prices": {
+        "AED 50 to 150": 5,
+        "AED 150 to 300": 2,
+        "Free only": 1
+      }
+    },
+    {
+      "title": "Desert Adventure and Sandboarding Activities",
+      "count": 8,
       "offers": 0,
       "offers_existing": 0,
       "offers_could_start": 0,
@@ -260,40 +267,38 @@
       },
       "visitors": 5,
       "wishes_with_visitor": 5,
-      "days": 4,
-      "priced": 6,
-      "waiting": 0,
+      "days": 5,
+      "priced": 8,
+      "waiting": 2,
       "tags": {
-        "heritage_and_storytelling": 4,
+        "desert_activities": 7,
+        "equipment_rental": 4,
         "tour_guide": 3,
-        "crafts_and_souvenirs": 2,
-        "events_and_entertainment": 2,
+        "wellness_and_quiet": 1,
         "kids_and_family": 1
       },
       "places": {
-        "Al Mughaira coast": 2,
-        "Ghayathi": 1,
-        "Ruwais": 1
+        "Liwa Village / Tal Moreeb": 7,
+        "Madinat Zayed": 1
       },
       "times": {
-        "morning": 3,
-        "afternoon": 2,
-        "evening": 1
+        "evening": 3,
+        "afternoon": 3,
+        "morning": 2
       },
       "groups": {
+        "Solo": 3,
         "3 to 5": 3,
-        "Solo": 2,
-        "2": 1
+        "2": 2
       },
       "prices": {
-        "AED 50 to 150": 4,
-        "Not sure": 1,
-        "AED 150 to 300": 1
+        "AED 50 to 150": 5,
+        "Under AED 50": 3
       }
     },
     {
-      "title": "Date farm tours and local food experiences",
-      "count": 6,
+      "title": "Desert Camping and Beach Accommodation Rentals",
+      "count": 12,
       "offers": 0,
       "offers_existing": 0,
       "offers_could_start": 0,
@@ -308,58 +313,12 @@
       },
       "visitors": 2,
       "wishes_with_visitor": 2,
-      "days": 3,
-      "priced": 6,
+      "days": 5,
+      "priced": 11,
       "waiting": 0,
       "tags": {
-        "farm_visits": 4,
-        "local_products": 4,
-        "restaurant_and_catering": 2,
-        "cafe_and_coffee": 1,
-        "cultural_food": 1
-      },
-      "places": {
-        "Liwa Oasis villages": 3,
-        "On the road to Liwa": 1,
-        "Liwa Village / Tal Moreeb": 1
-      },
-      "times": {
-        "morning": 4,
-        "evening": 1,
-        "anytime": 1
-      },
-      "groups": {
-        "3 to 5": 3,
-        "2": 3
-      },
-      "prices": {
-        "Under AED 50": 4,
-        "AED 50 to 150": 1
-      }
-    },
-    {
-      "title": "Camping gear rentals and overnight desert setups",
-      "count": 11,
-      "offers": 0,
-      "offers_existing": 0,
-      "offers_could_start": 0,
-      "evidence": "emerging",
-      "met": 3,
-      "checks": {
-        "volume": true,
-        "visitors": false,
-        "days": true,
-        "price": true,
-        "offers": false
-      },
-      "visitors": 1,
-      "wishes_with_visitor": 1,
-      "days": 4,
-      "priced": 10,
-      "waiting": 0,
-      "tags": {
-        "camping_and_camps": 9,
-        "equipment_rental": 7,
+        "camping_and_camps": 10,
+        "equipment_rental": 8,
         "accommodation": 3,
         "public_service": 1,
         "other": 1
@@ -367,10 +326,10 @@
       "places": {
         "Liwa Village / Tal Moreeb": 5,
         "Anywhere in Al Dhafra": 3,
-        "Al Mughaira coast": 2
+        "Liwa Oasis villages": 2
       },
       "times": {
-        "night": 5,
+        "night": 6,
         "evening": 3,
         "anytime": 1,
         "morning": 1,
@@ -379,62 +338,17 @@
       "groups": {
         "3 to 5": 5,
         "6 or more": 3,
-        "2": 2,
+        "2": 3,
         "Solo": 1
       },
       "prices": {
-        "Under AED 50": 3,
+        "Under AED 50": 4,
         "AED 50 to 150": 3,
         "AED 150 to 400": 1
       }
     },
     {
-      "title": "Traditional cooking and local cuisine workshops",
-      "count": 4,
-      "offers": 0,
-      "offers_existing": 0,
-      "offers_could_start": 0,
-      "evidence": "early signal",
-      "met": 2,
-      "checks": {
-        "volume": false,
-        "visitors": false,
-        "days": true,
-        "price": true,
-        "offers": false
-      },
-      "visitors": 2,
-      "wishes_with_visitor": 2,
-      "days": 4,
-      "priced": 4,
-      "waiting": 0,
-      "tags": {
-        "cultural_food": 4,
-        "home_food_and_bnb": 3,
-        "restaurant_and_catering": 2,
-        "heritage_and_storytelling": 1
-      },
-      "places": {
-        "Liwa Oasis villages": 3,
-        "Ghayathi": 1
-      },
-      "times": {
-        "evening": 2,
-        "anytime": 1,
-        "morning": 1
-      },
-      "groups": {
-        "Solo": 3,
-        "6 or more": 1
-      },
-      "prices": {
-        "AED 50 to 150": 1,
-        "AED 150 to 300": 1,
-        "Under AED 50": 1
-      }
-    },
-    {
-      "title": "Bedouin stargazing and desert storytelling experiences",
+      "title": "Bedouin Stargazing and Desert Campfire Stories",
       "count": 3,
       "offers": 0,
       "offers_existing": 0,
@@ -478,7 +392,48 @@
       }
     },
     {
-      "title": "Pet sitting and dog boarding services",
+      "title": "Fishing and Wildlife Photography Tours",
+      "count": 2,
+      "offers": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
+      "evidence": "early signal",
+      "met": 2,
+      "checks": {
+        "volume": false,
+        "visitors": false,
+        "days": true,
+        "price": true,
+        "offers": false
+      },
+      "visitors": 1,
+      "wishes_with_visitor": 1,
+      "days": 2,
+      "priced": 2,
+      "waiting": 1,
+      "tags": {
+        "equipment_rental": 1,
+        "tour_guide": 1,
+        "kids_and_family": 1,
+        "photography_and_media": 1
+      },
+      "places": {
+        "Al Mughaira coast": 1,
+        "Liwa Village / Tal Moreeb": 1
+      },
+      "times": {
+        "evening": 2
+      },
+      "groups": {
+        "2": 2
+      },
+      "prices": {
+        "Under AED 50": 1,
+        "Not sure": 1
+      }
+    },
+    {
+      "title": "Pet Sitting and Animal Boarding",
       "count": 2,
       "offers": 0,
       "offers_existing": 0,
@@ -517,87 +472,7 @@
       }
     },
     {
-      "title": "Local photography and tour guide services",
-      "count": 3,
-      "offers": 0,
-      "offers_existing": 0,
-      "offers_could_start": 0,
-      "evidence": "early signal",
-      "met": 1,
-      "checks": {
-        "volume": false,
-        "visitors": false,
-        "days": true,
-        "price": false,
-        "offers": false
-      },
-      "visitors": 1,
-      "wishes_with_visitor": 1,
-      "days": 2,
-      "priced": 1,
-      "waiting": 1,
-      "tags": {
-        "photography_and_media": 2,
-        "visitor_information": 1,
-        "heritage_and_storytelling": 1
-      },
-      "places": {
-        "Anywhere in Al Dhafra": 2,
-        "Liwa Village / Tal Moreeb": 1
-      },
-      "times": {
-        "evening": 2,
-        "anytime": 1
-      },
-      "groups": {
-        "3 to 5": 1,
-        "Solo": 1,
-        "2": 1
-      },
-      "prices": {
-        "Free only": 1,
-        "Not sure": 1
-      }
-    },
-    {
-      "title": "Childrens dirt track and family facilities",
-      "count": 1,
-      "offers": 0,
-      "offers_existing": 0,
-      "offers_could_start": 0,
-      "evidence": "early signal",
-      "met": 1,
-      "checks": {
-        "volume": false,
-        "visitors": false,
-        "days": false,
-        "price": true,
-        "offers": false
-      },
-      "visitors": 1,
-      "wishes_with_visitor": 1,
-      "days": 1,
-      "priced": 1,
-      "waiting": 0,
-      "tags": {
-        "kids_and_family": 1,
-        "desert_activities": 1
-      },
-      "places": {
-        "Madinat Zayed": 1
-      },
-      "times": {
-        "afternoon": 1
-      },
-      "groups": {
-        "3 to 5": 1
-      },
-      "prices": {
-        "AED 50 to 150": 1
-      }
-    },
-    {
-      "title": "Camel feeding and farm visits",
+      "title": "Camel Feeding and Farm Animal Visits",
       "count": 2,
       "offers": 0,
       "offers_existing": 0,
@@ -635,7 +510,7 @@
       }
     },
     {
-      "title": "Handmade souvenirs and crafts shopping",
+      "title": "Handmade Souvenirs and Crafts",
       "count": 1,
       "offers": 0,
       "offers_existing": 0,
@@ -669,49 +544,11 @@
       "prices": {
         "Under AED 50": 1
       }
-    },
-    {
-      "title": "Fishing and coastal nature activities",
-      "count": 1,
-      "offers": 0,
-      "offers_existing": 0,
-      "offers_could_start": 0,
-      "evidence": "early signal",
-      "met": 1,
-      "checks": {
-        "volume": false,
-        "visitors": false,
-        "days": false,
-        "price": true,
-        "offers": false
-      },
-      "visitors": 0,
-      "wishes_with_visitor": 0,
-      "days": 1,
-      "priced": 1,
-      "waiting": 0,
-      "tags": {
-        "equipment_rental": 1,
-        "tour_guide": 1,
-        "kids_and_family": 1
-      },
-      "places": {
-        "Al Mughaira coast": 1
-      },
-      "times": {
-        "evening": 1
-      },
-      "groups": {
-        "2": 1
-      },
-      "prices": {
-        "Under AED 50": 1
-      }
     }
   ],
   "wishes": [
     {
-      "theme": "Date farm tours and local food experiences",
+      "theme": "Date Farm Tours and Local Food Experiences",
       "ref": "eca7ec274e",
       "offers": 0,
       "offers_verified": 0,
@@ -736,7 +573,7 @@
       "trip": null
     },
     {
-      "theme": "Bedouin stargazing and desert storytelling experiences",
+      "theme": "Bedouin Stargazing and Desert Campfire Stories",
       "ref": "4144d27e87",
       "offers": 0,
       "offers_verified": 0,
@@ -761,7 +598,7 @@
       "trip": null
     },
     {
-      "theme": "Camping gear rentals and overnight desert setups",
+      "theme": "Desert Camping and Beach Accommodation Rentals",
       "ref": "8a8eec290a",
       "offers": 0,
       "offers_verified": 0,
@@ -785,7 +622,7 @@
       "trip": null
     },
     {
-      "theme": "Camping gear rentals and overnight desert setups",
+      "theme": "Desert Camping and Beach Accommodation Rentals",
       "ref": "105ca4f3f1",
       "offers": 0,
       "offers_verified": 0,
@@ -809,7 +646,7 @@
       "trip": null
     },
     {
-      "theme": "Transportation and shuttle services",
+      "theme": "Transportation and Vehicle Support Services",
       "ref": "855a47cbd3",
       "offers": 1,
       "offers_verified": 1,
@@ -833,7 +670,7 @@
       "trip": null
     },
     {
-      "theme": "Camping gear rentals and overnight desert setups",
+      "theme": "Desert Camping and Beach Accommodation Rentals",
       "ref": "4c7cd04efc",
       "offers": 0,
       "offers_verified": 0,
@@ -857,7 +694,7 @@
       "trip": null
     },
     {
-      "theme": "Local photography and tour guide services",
+      "theme": "Photography and Cultural Heritage Exploration",
       "ref": "5a9455bde7",
       "offers": 0,
       "offers_verified": 0,
@@ -880,7 +717,7 @@
       "trip": null
     },
     {
-      "theme": "Local photography and tour guide services",
+      "theme": "Photography and Cultural Heritage Exploration",
       "ref": "fd03619554",
       "offers": 0,
       "offers_verified": 0,
@@ -904,7 +741,7 @@
       "trip": null
     },
     {
-      "theme": "Date farm tours and local food experiences",
+      "theme": "Date Farm Tours and Local Food Experiences",
       "ref": "ed0a72003c",
       "offers": 0,
       "offers_verified": 0,
@@ -928,7 +765,7 @@
       "trip": null
     },
     {
-      "theme": "Camping gear rentals and overnight desert setups",
+      "theme": "Desert Camping and Beach Accommodation Rentals",
       "ref": "29081f25c6",
       "offers": 0,
       "offers_verified": 0,
@@ -952,7 +789,7 @@
       "trip": null
     },
     {
-      "theme": "Camel feeding and farm visits",
+      "theme": "Camel Feeding and Farm Animal Visits",
       "ref": "31c62e4646",
       "offers": 0,
       "offers_verified": 0,
@@ -976,7 +813,7 @@
       "trip": null
     },
     {
-      "theme": "Desert adventure and sandboarding activities",
+      "theme": "Desert Adventure and Sandboarding Activities",
       "ref": "d0a0645912",
       "offers": 0,
       "offers_verified": 0,
@@ -1000,7 +837,7 @@
       "trip": null
     },
     {
-      "theme": "Camping gear rentals and overnight desert setups",
+      "theme": "Desert Camping and Beach Accommodation Rentals",
       "ref": "eacc576cd4",
       "offers": 0,
       "offers_verified": 0,
@@ -1024,7 +861,7 @@
       "trip": null
     },
     {
-      "theme": "Desert adventure and sandboarding activities",
+      "theme": "Transportation and Vehicle Support Services",
       "ref": "da7c3c0c76",
       "offers": 1,
       "offers_verified": 1,
@@ -1048,7 +885,7 @@
       "trip": null
     },
     {
-      "theme": "Camping gear rentals and overnight desert setups",
+      "theme": "Desert Camping and Beach Accommodation Rentals",
       "ref": "c87746eb7c",
       "offers": 0,
       "offers_verified": 0,
@@ -1072,7 +909,7 @@
       "trip": null
     },
     {
-      "theme": "Traditional cooking and local cuisine workshops",
+      "theme": "Photography and Cultural Heritage Exploration",
       "ref": "e56352739e",
       "offers": 0,
       "offers_verified": 0,
@@ -1096,7 +933,7 @@
       "trip": null
     },
     {
-      "theme": "Bedouin stargazing and desert storytelling experiences",
+      "theme": "Bedouin Stargazing and Desert Campfire Stories",
       "ref": "2271bc4cc9",
       "offers": 0,
       "offers_verified": 0,
@@ -1119,7 +956,7 @@
       "trip": null
     },
     {
-      "theme": "Roadside coffee and local food purchases",
+      "theme": "Date Farm Tours and Local Food Experiences",
       "ref": "3e86412544",
       "offers": 0,
       "offers_verified": 0,
@@ -1142,7 +979,7 @@
       "trip": null
     },
     {
-      "theme": "Camping gear rentals and overnight desert setups",
+      "theme": "Desert Camping and Beach Accommodation Rentals",
       "ref": "78cb8af872",
       "offers": 0,
       "offers_verified": 0,
@@ -1165,7 +1002,7 @@
       "trip": null
     },
     {
-      "theme": "Camel feeding and farm visits",
+      "theme": "Camel Feeding and Farm Animal Visits",
       "ref": "a7eacab8be",
       "offers": 0,
       "offers_verified": 0,
@@ -1189,7 +1026,7 @@
       "trip": null
     },
     {
-      "theme": "Camping gear rentals and overnight desert setups",
+      "theme": "Desert Camping and Beach Accommodation Rentals",
       "ref": "d91cb9bb69",
       "offers": 0,
       "offers_verified": 0,
@@ -1213,7 +1050,7 @@
       "trip": null
     },
     {
-      "theme": "Handmade souvenirs and crafts shopping",
+      "theme": "Handmade Souvenirs and Crafts",
       "ref": "fd8640018c",
       "offers": 0,
       "offers_verified": 0,
@@ -1236,7 +1073,7 @@
       "trip": null
     },
     {
-      "theme": "Date farm tours and local food experiences",
+      "theme": "Date Farm Tours and Local Food Experiences",
       "ref": "580bfcca6d",
       "offers": 0,
       "offers_verified": 0,
@@ -1260,7 +1097,7 @@
       "trip": null
     },
     {
-      "theme": "Camping gear rentals and overnight desert setups",
+      "theme": "Desert Camping and Beach Accommodation Rentals",
       "ref": "b38c5130ca",
       "offers": 0,
       "offers_verified": 0,
@@ -1284,7 +1121,7 @@
       "trip": null
     },
     {
-      "theme": "Transportation and shuttle services",
+      "theme": "Transportation and Vehicle Support Services",
       "ref": "c5a7316338",
       "offers": 1,
       "offers_verified": 1,
@@ -1307,7 +1144,7 @@
       "trip": null
     },
     {
-      "theme": "Traditional cooking and local cuisine workshops",
+      "theme": "Date Farm Tours and Local Food Experiences",
       "ref": "23bffacf32",
       "offers": 0,
       "offers_verified": 0,
@@ -1332,7 +1169,7 @@
       "trip": null
     },
     {
-      "theme": "Desert adventure and sandboarding activities",
+      "theme": "Desert Adventure and Sandboarding Activities",
       "ref": "dd480245e9",
       "offers": 0,
       "offers_verified": 0,
@@ -1357,7 +1194,7 @@
       "trip": null
     },
     {
-      "theme": "Roadside coffee and local food purchases",
+      "theme": "Date Farm Tours and Local Food Experiences",
       "ref": "83d848babd",
       "offers": 2,
       "offers_verified": 2,
@@ -1381,7 +1218,7 @@
       "trip": null
     },
     {
-      "theme": "Fishing and coastal nature activities",
+      "theme": "Fishing and Wildlife Photography Tours",
       "ref": "dc5fb548de",
       "offers": 0,
       "offers_verified": 0,
@@ -1406,7 +1243,7 @@
       "trip": null
     },
     {
-      "theme": "Transportation and shuttle services",
+      "theme": "Transportation and Vehicle Support Services",
       "ref": "5ba5c50077",
       "offers": 0,
       "offers_verified": 0,
@@ -1430,7 +1267,7 @@
       "trip": null
     },
     {
-      "theme": "Camping gear rentals and overnight desert setups",
+      "theme": "Desert Camping and Beach Accommodation Rentals",
       "ref": "64dc106577",
       "offers": 0,
       "offers_verified": 0,
@@ -1454,7 +1291,7 @@
       "trip": null
     },
     {
-      "theme": "Traditional workshops and heritage classes",
+      "theme": "Photography and Cultural Heritage Exploration",
       "ref": "ef2ea0267f",
       "offers": 0,
       "offers_verified": 0,
@@ -1478,7 +1315,7 @@
       "trip": null
     },
     {
-      "theme": "Transportation and shuttle services",
+      "theme": "Transportation and Vehicle Support Services",
       "ref": "d2247d0e4d",
       "offers": 0,
       "offers_verified": 0,
@@ -1502,7 +1339,7 @@
       "trip": null
     },
     {
-      "theme": "Desert adventure and sandboarding activities",
+      "theme": "Desert Adventure and Sandboarding Activities",
       "ref": "f2d2232902",
       "offers": 0,
       "offers_verified": 0,
@@ -1527,7 +1364,7 @@
       "trip": null
     },
     {
-      "theme": "Date farm tours and local food experiences",
+      "theme": "Date Farm Tours and Local Food Experiences",
       "ref": "277bd0d590",
       "offers": 0,
       "offers_verified": 0,
@@ -1552,7 +1389,7 @@
       "trip": null
     },
     {
-      "theme": "Transportation and shuttle services",
+      "theme": "Transportation and Vehicle Support Services",
       "ref": "8fdfd50f57",
       "offers": 0,
       "offers_verified": 0,
@@ -1576,7 +1413,7 @@
       "trip": "day_trip"
     },
     {
-      "theme": "Traditional workshops and heritage classes",
+      "theme": "Photography and Cultural Heritage Exploration",
       "ref": "c25ede4277",
       "offers": 0,
       "offers_verified": 0,
@@ -1600,7 +1437,7 @@
       "trip": "resident"
     },
     {
-      "theme": "Pet sitting and dog boarding services",
+      "theme": "Pet Sitting and Animal Boarding",
       "ref": "eabcf5a241",
       "offers": 0,
       "offers_verified": 0,
@@ -1623,7 +1460,7 @@
       "trip": "day_trip"
     },
     {
-      "theme": "Bedouin stargazing and desert storytelling experiences",
+      "theme": "Bedouin Stargazing and Desert Campfire Stories",
       "ref": "0935c01c41",
       "offers": 0,
       "offers_verified": 0,
@@ -1647,7 +1484,7 @@
       "trip": "overnight"
     },
     {
-      "theme": "Camping gear rentals and overnight desert setups",
+      "theme": "Desert Camping and Beach Accommodation Rentals",
       "ref": "e2bd171624",
       "offers": 0,
       "offers_verified": 0,
@@ -1671,7 +1508,7 @@
       "trip": "day_trip"
     },
     {
-      "theme": "Pet sitting and dog boarding services",
+      "theme": "Pet Sitting and Animal Boarding",
       "ref": "b7ee1943d7",
       "offers": 0,
       "offers_verified": 0,
@@ -1694,7 +1531,7 @@
       "trip": "day_trip"
     },
     {
-      "theme": "Traditional workshops and heritage classes",
+      "theme": "Photography and Cultural Heritage Exploration",
       "ref": "a8bc70fc97",
       "offers": 0,
       "offers_verified": 0,
@@ -1719,7 +1556,7 @@
       "trip": null
     },
     {
-      "theme": "Traditional cooking and local cuisine workshops",
+      "theme": "Photography and Cultural Heritage Exploration",
       "ref": "2ef11ff8c1",
       "offers": 0,
       "offers_verified": 0,
@@ -1744,7 +1581,7 @@
       "trip": null
     },
     {
-      "theme": "Desert adventure and sandboarding activities",
+      "theme": "Transportation and Vehicle Support Services",
       "ref": "80f7fc11a8",
       "offers": 0,
       "offers_verified": 0,
@@ -1768,7 +1605,7 @@
       "trip": "day_trip"
     },
     {
-      "theme": "Roadside coffee and local food purchases",
+      "theme": "Date Farm Tours and Local Food Experiences",
       "ref": "6b5c9460ba",
       "offers": 0,
       "offers_verified": 0,
@@ -1791,7 +1628,7 @@
       "trip": "day_trip"
     },
     {
-      "theme": "Desert adventure and sandboarding activities",
+      "theme": "Desert Adventure and Sandboarding Activities",
       "ref": "a478e17ba0",
       "offers": 0,
       "offers_verified": 0,
@@ -1815,7 +1652,7 @@
       "trip": "resident"
     },
     {
-      "theme": "Desert adventure and sandboarding activities",
+      "theme": "Desert Adventure and Sandboarding Activities",
       "ref": "c6231aeba5",
       "offers": 0,
       "offers_verified": 0,
@@ -1838,7 +1675,7 @@
       "trip": "day_trip"
     },
     {
-      "theme": "Roadside coffee and local food purchases",
+      "theme": "Date Farm Tours and Local Food Experiences",
       "ref": "0fb3f9427e",
       "offers": 0,
       "offers_verified": 0,
@@ -1862,7 +1699,7 @@
       "trip": "resident"
     },
     {
-      "theme": "Local photography and tour guide services",
+      "theme": "Fishing and Wildlife Photography Tours",
       "ref": "a42fbec3f7",
       "offers": 0,
       "offers_verified": 0,
@@ -1885,7 +1722,7 @@
       "trip": "day_trip"
     },
     {
-      "theme": "Transportation and shuttle services",
+      "theme": "Transportation and Vehicle Support Services",
       "ref": "837a02701b",
       "offers": 0,
       "offers_verified": 0,
@@ -1909,7 +1746,7 @@
       "trip": "day_trip"
     },
     {
-      "theme": "Desert adventure and sandboarding activities",
+      "theme": "Desert Adventure and Sandboarding Activities",
       "ref": "35ecfe77ac",
       "offers": 0,
       "offers_verified": 0,
@@ -1933,7 +1770,7 @@
       "trip": "day_trip"
     },
     {
-      "theme": "Date farm tours and local food experiences",
+      "theme": "Date Farm Tours and Local Food Experiences",
       "ref": "4d739a8c0d",
       "offers": 0,
       "offers_verified": 0,
@@ -1956,7 +1793,7 @@
       "trip": "day_trip"
     },
     {
-      "theme": "Desert adventure and sandboarding activities",
+      "theme": "Desert Adventure and Sandboarding Activities",
       "ref": "e85094721e",
       "offers": 0,
       "offers_verified": 0,
@@ -1979,7 +1816,7 @@
       "trip": "day_trip"
     },
     {
-      "theme": "Traditional cooking and local cuisine workshops",
+      "theme": "Date Farm Tours and Local Food Experiences",
       "ref": "770ac50581",
       "offers": 0,
       "offers_verified": 0,
@@ -2003,7 +1840,7 @@
       "trip": "overnight"
     },
     {
-      "theme": "Childrens dirt track and family facilities",
+      "theme": "Desert Adventure and Sandboarding Activities",
       "ref": "cf099daa1d",
       "offers": 0,
       "offers_verified": 0,
@@ -2027,7 +1864,7 @@
       "trip": "resident"
     },
     {
-      "theme": "Transportation and shuttle services",
+      "theme": "Transportation and Vehicle Support Services",
       "ref": "5e0ff16d2e",
       "offers": 0,
       "offers_verified": 0,
@@ -2050,7 +1887,7 @@
       "trip": "day_trip"
     },
     {
-      "theme": "Traditional workshops and heritage classes",
+      "theme": "Photography and Cultural Heritage Exploration",
       "ref": "eb3b3ba6a7",
       "offers": 0,
       "offers_verified": 0,
@@ -2074,7 +1911,7 @@
       "trip": "day_trip"
     },
     {
-      "theme": "Traditional workshops and heritage classes",
+      "theme": "Photography and Cultural Heritage Exploration",
       "ref": "646272865d",
       "offers": 0,
       "offers_verified": 0,
@@ -2098,7 +1935,7 @@
       "trip": "day_trip"
     },
     {
-      "theme": "Traditional workshops and heritage classes",
+      "theme": "Photography and Cultural Heritage Exploration",
       "ref": "ba18a7bea8",
       "offers": 0,
       "offers_verified": 0,
@@ -2121,7 +1958,7 @@
       "trip": "day_trip"
     },
     {
-      "theme": "Date farm tours and local food experiences",
+      "theme": "Date Farm Tours and Local Food Experiences",
       "ref": "ae1f38bd55",
       "offers": 0,
       "offers_verified": 0,
@@ -2144,7 +1981,7 @@
       "trip": "day_trip"
     },
     {
-      "theme": "Roadside coffee and local food purchases",
+      "theme": "Date Farm Tours and Local Food Experiences",
       "ref": "4aa1de0681",
       "offers": 0,
       "offers_verified": 0,
@@ -2168,7 +2005,7 @@
       "trip": null
     },
     {
-      "theme": "Roadside coffee and local food purchases",
+      "theme": "Date Farm Tours and Local Food Experiences",
       "ref": "d6a9eb6cf5",
       "offers": 0,
       "offers_verified": 0,
@@ -2192,7 +2029,7 @@
       "trip": "day_trip"
     },
     {
-      "theme": "Roadside coffee and local food purchases",
+      "theme": "Date Farm Tours and Local Food Experiences",
       "ref": "a40411fa67",
       "offers": 0,
       "offers_verified": 0,
@@ -2216,7 +2053,7 @@
       "trip": "day_trip"
     },
     {
-      "theme": "Roadside coffee and local food purchases",
+      "theme": "Date Farm Tours and Local Food Experiences",
       "ref": "a68122ad54",
       "offers": 0,
       "offers_verified": 0,
@@ -2237,6 +2074,30 @@
       "notify": false,
       "why": "too_expensive",
       "trip": "day_trip"
+    },
+    {
+      "theme": "Desert Camping and Beach Accommodation Rentals",
+      "ref": "7d2cc50417",
+      "offers": 0,
+      "offers_verified": 0,
+      "offers_existing": 0,
+      "offers_could_start": 0,
+      "wish": "Rent sleeping bags for a night in the desert.",
+      "category": "stay_and_camping",
+      "tags": [
+        "equipment_rental",
+        "camping_and_camps"
+      ],
+      "place": "Liwa Oasis villages",
+      "time": "night",
+      "group": "2",
+      "price_person": "Under AED 50",
+      "price_group": null,
+      "date": "2026-12-26",
+      "vh": "a48c60cd",
+      "notify": false,
+      "why": null,
+      "trip": null
     }
   ]
 }
