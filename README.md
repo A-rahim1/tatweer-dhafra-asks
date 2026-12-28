@@ -164,3 +164,4 @@ Pipeline (needs your own free Supabase project, set up with `supabase/schema.sql
 - `supabase/`: database structure and the offer-kind migration
 - `evidence/`: tester and business records, one folder each
 - `partnership/`: summary of local business engagement
+
