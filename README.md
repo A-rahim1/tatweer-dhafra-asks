@@ -13,7 +13,7 @@ A free, anonymous wish board that turns visitor wishes into ranked evidence loca
 </p>
 <p align="center">English and Arabic launch kits</p>
 
-| 66 | 24 | 5 | 4 | Free |
+| 65 | 24 | 5 | 4 | Free |
 |:---:|:---:|:---:|:---:|:---:|
 | wishes | visitor numbers | business offers | testers and businesses | open source, free hosting |
 
